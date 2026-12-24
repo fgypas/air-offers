@@ -1,0 +1,64 @@
+{
+  "id": "20261224-ber-chq-20270126",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "BER-CHQ-20270126",
+    "origin": "BER",
+    "destination": "CHQ",
+    "airline": "Ryanair",
+    "depart": "2027-01-26",
+    "return_date": "2027-02-03",
+    "price_eur": 127,
+    "typical_eur": 275,
+    "stops": 0,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Βερολίνο – Χανιά από 127 € με επιστροφή",
+      "summary": "Με επιστροφή με Ryanair, 26 Ιανουαρίου 2027 – 3 Φεβρουαρίου 2027: 54% κάτω από τη συνήθη τιμή των 275 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Βερολίνο προς Χανιά με Ryanair στα 127 €, περίπου 54% φθηνότερα από τα συνήθη 275 €.",
+        "Αναχώρηση: 26 Ιανουαρίου 2027. Επιστροφή: 3 Φεβρουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Berlin – Chania ab 127 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Ryanair, 26. Januar 2027 – 3. Februar 2027: 54 % unter dem üblichen Preis von 275 €.",
+      "paragraphs": [
+        "Mit Ryanair von Berlin nach Chania und zurück für 127 € – rund 54 % günstiger als die üblichen 275 €.",
+        "Hinflug: 26. Januar 2027. Rückflug: 3. Februar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Berlin – La Canée dès 127 € aller-retour",
+      "summary": "Aller-retour avec Ryanair, 26 janvier 2027 – 3 février 2027 : 54 % sous le prix habituel de 275 €.",
+      "paragraphs": [
+        "Un aller-retour Berlin – La Canée avec Ryanair à 127 €, environ 54 % de moins que les 275 € habituels.",
+        "Aller : 26 janvier 2027. Retour : 3 février 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Berlino – Chania da 127 € andata e ritorno",
+      "summary": "Andata e ritorno con Ryanair, 26 gennaio 2027 – 3 febbraio 2027: 54% in meno del solito prezzo di 275 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Berlino – Chania con Ryanair a 127 €, circa il 54% in meno dei soliti 275 €.",
+        "Andata: 26 gennaio 2027. Ritorno: 3 febbraio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Berlin to Chania from €127 return",
+      "summary": "Round trip with Ryanair, 26 January 2027 – 3 February 2027: 54% below the usual €275.",
+      "paragraphs": [
+        "Ryanair has a round trip from Berlin to Chania for €127, about 54% less than the usual €275.",
+        "Outbound: 26 January 2027. Return: 3 February 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}

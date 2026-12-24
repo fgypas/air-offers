@@ -1,0 +1,64 @@
+{
+  "id": "20261224-gva-lhr-20270302",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-LHR-20270302",
+    "origin": "GVA",
+    "destination": "LHR",
+    "airline": "Edelweiss",
+    "depart": "2027-03-02",
+    "return_date": "2027-03-16",
+    "price_eur": 70,
+    "typical_eur": 150,
+    "stops": 0,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Γενεύη – Λονδίνο από 70 € με επιστροφή",
+      "summary": "Με επιστροφή με Edelweiss, 2 Μαρτίου 2027 – 16 Μαρτίου 2027: 53% κάτω από τη συνήθη τιμή των 150 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Γενεύη προς Λονδίνο με Edelweiss στα 70 €, περίπου 53% φθηνότερα από τα συνήθη 150 €.",
+        "Αναχώρηση: 2 Μαρτίου 2027. Επιστροφή: 16 Μαρτίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Genf – London ab 70 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Edelweiss, 2. März 2027 – 16. März 2027: 53 % unter dem üblichen Preis von 150 €.",
+      "paragraphs": [
+        "Mit Edelweiss von Genf nach London und zurück für 70 € – rund 53 % günstiger als die üblichen 150 €.",
+        "Hinflug: 2. März 2027. Rückflug: 16. März 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Genève – Londres dès 70 € aller-retour",
+      "summary": "Aller-retour avec Edelweiss, 2 mars 2027 – 16 mars 2027 : 53 % sous le prix habituel de 150 €.",
+      "paragraphs": [
+        "Un aller-retour Genève – Londres avec Edelweiss à 70 €, environ 53 % de moins que les 150 € habituels.",
+        "Aller : 2 mars 2027. Retour : 16 mars 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Ginevra – Londra da 70 € andata e ritorno",
+      "summary": "Andata e ritorno con Edelweiss, 2 marzo 2027 – 16 marzo 2027: 53% in meno del solito prezzo di 150 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Ginevra – Londra con Edelweiss a 70 €, circa il 53% in meno dei soliti 150 €.",
+        "Andata: 2 marzo 2027. Ritorno: 16 marzo 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Geneva to London from €70 return",
+      "summary": "Round trip with Edelweiss, 2 March 2027 – 16 March 2027: 53% below the usual €150.",
+      "paragraphs": [
+        "Edelweiss has a round trip from Geneva to London for €70, about 53% less than the usual €150.",
+        "Outbound: 2 March 2027. Return: 16 March 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}

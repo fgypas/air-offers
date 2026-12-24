@@ -1,0 +1,64 @@
+{
+  "id": "20261224-skg-ist-20270429",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-IST-20270429",
+    "origin": "SKG",
+    "destination": "IST",
+    "airline": "Ryanair",
+    "depart": "2027-04-29",
+    "return_date": "2027-05-09",
+    "price_eur": 57,
+    "typical_eur": 119,
+    "stops": 0,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Κωνσταντινούπολη από 57 € με επιστροφή",
+      "summary": "Με επιστροφή με Ryanair, 29 Απριλίου 2027 – 9 Μαΐου 2027: 52% κάτω από τη συνήθη τιμή των 119 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Θεσσαλονίκη προς Κωνσταντινούπολη με Ryanair στα 57 €, περίπου 52% φθηνότερα από τα συνήθη 119 €.",
+        "Αναχώρηση: 29 Απριλίου 2027. Επιστροφή: 9 Μαΐου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Istanbul ab 57 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Ryanair, 29. April 2027 – 9. Mai 2027: 52 % unter dem üblichen Preis von 119 €.",
+      "paragraphs": [
+        "Mit Ryanair von Thessaloniki nach Istanbul und zurück für 57 € – rund 52 % günstiger als die üblichen 119 €.",
+        "Hinflug: 29. April 2027. Rückflug: 9. Mai 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Istanbul dès 57 € aller-retour",
+      "summary": "Aller-retour avec Ryanair, 29 avril 2027 – 9 mai 2027 : 52 % sous le prix habituel de 119 €.",
+      "paragraphs": [
+        "Un aller-retour Thessalonique – Istanbul avec Ryanair à 57 €, environ 52 % de moins que les 119 € habituels.",
+        "Aller : 29 avril 2027. Retour : 9 mai 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Istanbul da 57 € andata e ritorno",
+      "summary": "Andata e ritorno con Ryanair, 29 aprile 2027 – 9 maggio 2027: 52% in meno del solito prezzo di 119 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Salonicco – Istanbul con Ryanair a 57 €, circa il 52% in meno dei soliti 119 €.",
+        "Andata: 29 aprile 2027. Ritorno: 9 maggio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki to Istanbul from €57 return",
+      "summary": "Round trip with Ryanair, 29 April 2027 – 9 May 2027: 52% below the usual €119.",
+      "paragraphs": [
+        "Ryanair has a round trip from Thessaloniki to Istanbul for €57, about 52% less than the usual €119.",
+        "Outbound: 29 April 2027. Return: 9 May 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}

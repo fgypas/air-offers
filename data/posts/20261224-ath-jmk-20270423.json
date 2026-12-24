@@ -1,0 +1,64 @@
+{
+  "id": "20261224-ath-jmk-20270423",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "ATH-JMK-20270423",
+    "origin": "ATH",
+    "destination": "JMK",
+    "airline": "Aegean Airlines",
+    "depart": "2027-04-23",
+    "return_date": "2027-04-29",
+    "price_eur": 30,
+    "typical_eur": 64,
+    "stops": 0,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Αθήνα – Μύκονος από 30 € με επιστροφή",
+      "summary": "Με επιστροφή με Aegean Airlines, 23 Απριλίου 2027 – 29 Απριλίου 2027: 53% κάτω από τη συνήθη τιμή των 64 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Αθήνα προς Μύκονος με Aegean Airlines στα 30 €, περίπου 53% φθηνότερα από τα συνήθη 64 €.",
+        "Αναχώρηση: 23 Απριλίου 2027. Επιστροφή: 29 Απριλίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Athen – Mykonos ab 30 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Aegean Airlines, 23. April 2027 – 29. April 2027: 53 % unter dem üblichen Preis von 64 €.",
+      "paragraphs": [
+        "Mit Aegean Airlines von Athen nach Mykonos und zurück für 30 € – rund 53 % günstiger als die üblichen 64 €.",
+        "Hinflug: 23. April 2027. Rückflug: 29. April 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Athènes – Mykonos dès 30 € aller-retour",
+      "summary": "Aller-retour avec Aegean Airlines, 23 avril 2027 – 29 avril 2027 : 53 % sous le prix habituel de 64 €.",
+      "paragraphs": [
+        "Un aller-retour Athènes – Mykonos avec Aegean Airlines à 30 €, environ 53 % de moins que les 64 € habituels.",
+        "Aller : 23 avril 2027. Retour : 29 avril 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Atene – Mykonos da 30 € andata e ritorno",
+      "summary": "Andata e ritorno con Aegean Airlines, 23 aprile 2027 – 29 aprile 2027: 53% in meno del solito prezzo di 64 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Atene – Mykonos con Aegean Airlines a 30 €, circa il 53% in meno dei soliti 64 €.",
+        "Andata: 23 aprile 2027. Ritorno: 29 aprile 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Athens to Mykonos from €30 return",
+      "summary": "Round trip with Aegean Airlines, 23 April 2027 – 29 April 2027: 53% below the usual €64.",
+      "paragraphs": [
+        "Aegean Airlines has a round trip from Athens to Mykonos for €30, about 53% less than the usual €64.",
+        "Outbound: 23 April 2027. Return: 29 April 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}
