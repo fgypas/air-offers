@@ -139,6 +139,7 @@ const STRINGS: &[(&str, [&str; 5])] = &[
     ("grp_africa", ["Αφρική", "Afrika", "Afrique", "Africa", "Africa"]),
     ("grp_asia", ["Ασία", "Asien", "Asie", "Asia", "Asia"]),
     ("grp_americas", ["Αμερική", "Amerika", "Amériques", "Americhe", "Americas"]),
+    ("grp_oceania", ["Ωκεανία", "Ozeanien", "Océanie", "Oceania", "Oceania"]),
     ("choose_lang", ["Επιλέξτε γλώσσα", "Sprache wählen", "Choisissez votre langue", "Scegli la lingua", "Choose your language"]),
 ];
 

@@ -334,15 +334,34 @@ fn finder_page(lang: Lang, fares: &FareSet) -> String {
         from.push_str("</optgroup>");
     }
 
+    // Every place the current fares use.
+    let mut used: Vec<&'static places::Place> = fares
+        .fares
+        .iter()
+        .filter(|f| f.depart > fares.generated_on)
+        .flat_map(|f| [f.origin.as_str(), f.destination.as_str()])
+        .filter_map(places::find)
+        .collect();
+    used.sort_by_key(|p| p.code);
+    used.dedup_by_key(|p| p.code);
+    let destinations: Vec<&str> = fares.fares.iter().map(|f| f.destination.as_str()).collect();
+
     // "To": anywhere, a region, or one city.
+    let groups: Vec<Group> = Group::ALL
+        .into_iter()
+        .filter(|g| used.iter().any(|p| p.group == *g && destinations.contains(&p.code)))
+        .collect();
     let mut to = format!(r#"<option value="">{}</option><optgroup label="—">"#, esc(t(lang, "anywhere")));
-    for g in Group::ALL {
+    for &g in &groups {
         let _ = write!(to, r#"<option value="g:{}">{}</option>"#, g.key(), esc(group_label(lang, g)));
     }
     to.push_str("</optgroup>");
-    for g in Group::ALL {
+    for &g in &groups {
         let _ = write!(to, r#"<optgroup label="{}">"#, esc(group_label(lang, g)));
-        let mut cities: Vec<_> = PLACES.iter().filter(|p| p.group == g).collect();
+        let mut cities: Vec<_> = used
+            .iter()
+            .filter(|p| p.group == g && destinations.contains(&p.code))
+            .collect();
         cities.sort_by_key(|p| p.name(lang));
         for p in cities {
             let _ = write!(to, r#"<option value="{c}">{} ({c})</option>"#, esc(p.name(lang)), c = p.code);
@@ -354,7 +373,7 @@ fn finder_page(lang: Lang, fares: &FareSet) -> String {
         .map(|k| format!(r#"<option value="{}">{}</option>"#, &k[5..], esc(t(lang, k))))
         .concat();
 
-    let places_json: serde_json::Map<_, _> = PLACES
+    let places_json: serde_json::Map<_, _> = used
         .iter()
         .map(|p| (p.code.to_string(), serde_json::json!({ "n": p.name(lang), "g": p.group.key() })))
         .collect();

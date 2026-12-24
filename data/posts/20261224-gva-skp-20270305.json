@@ -1,0 +1,92 @@
+{
+  "id": "20261224-gva-skp-20270305",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-SKP-20270305",
+    "origin": "GVA",
+    "destination": "SKP",
+    "airline": "easyJet",
+    "depart": "2027-03-05",
+    "return_date": "2027-03-12",
+    "price_eur": 75,
+    "typical_eur": 222,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/GVA0503SKP12031?t=U218042282001804236300000135GVASKP18048438001804852800000150SKPGVA_1df356875b14aad367f3d7337d5ba583_6597&search_date=21122026&expected_price_uuid=01a29975-7fe4-8031-6621-bab5a8ffc85e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=glxUHF_NPwSdoiHfNoTXKQ&expected_price_source=share&expected_price_currency=eur&expected_price=75&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Γενεύη – Σκόπια από 75 € με επιστροφή",
+      "summary": "Με επιστροφή με easyJet, 5 Μαρτίου 2027 – 12 Μαρτίου 2027: 66% κάτω από τη συνήθη τιμή των 222 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Γενεύη προς Σκόπια με easyJet στα 75 €, περίπου 66% φθηνότερα από τα συνήθη 222 €.",
+        "Αναχώρηση: 5 Μαρτίου 2027. Επιστροφή: 12 Μαρτίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Genf – Skopie ab 75 € hin und zurück",
+      "summary": "Hin- und Rückflug mit easyJet, 5. März 2027 – 12. März 2027: 66 % unter dem üblichen Preis von 222 €.",
+      "paragraphs": [
+        "Mit easyJet von Genf nach Skopie und zurück für 75 € – rund 66 % günstiger als die üblichen 222 €.",
+        "Hinflug: 5. März 2027. Rückflug: 12. März 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Genève – Skopje dès 75 € aller-retour",
+      "summary": "Aller-retour avec easyJet, 5 mars 2027 – 12 mars 2027 : 66 % sous le prix habituel de 222 €.",
+      "paragraphs": [
+        "Un aller-retour Genève – Skopje avec easyJet à 75 €, environ 66 % de moins que les 222 € habituels.",
+        "Aller : 5 mars 2027. Retour : 12 mars 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Ginevra – Skopje da 75 € andata e ritorno",
+      "summary": "Andata e ritorno con easyJet, 5 marzo 2027 – 12 marzo 2027: 66% in meno del solito prezzo di 222 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Ginevra – Skopje con easyJet a 75 €, circa il 66% in meno dei soliti 222 €.",
+        "Andata: 5 marzo 2027. Ritorno: 12 marzo 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Geneva to Skopje from €75 return",
+      "summary": "Round trip with easyJet, 5 March 2027 – 12 March 2027: 66% below the usual €222.",
+      "paragraphs": [
+        "easyJet has a round trip from Geneva to Skopje for €75, about 66% less than the usual €222.",
+        "Outbound: 5 March 2027. Return: 12 March 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11
+    },
+    {
+      "code": "SKP",
+      "names": [
+        "Σκόπια",
+        "Skopie",
+        "Skopje",
+        "Skopje",
+        "Skopje"
+      ],
+      "group": "europe",
+      "lat": 42.005127,
+      "lon": 21.440756
+    }
+  ]
+}

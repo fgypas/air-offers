@@ -1,0 +1,92 @@
+{
+  "id": "20261224-zrh-cta-20270124",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "ZRH-CTA-20270124",
+    "origin": "ZRH",
+    "destination": "CTA",
+    "airline": "easyJet",
+    "depart": "2027-01-24",
+    "return_date": "2027-01-31",
+    "price_eur": 101,
+    "typical_eur": 211,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/ZRH2401CTA31011?t=U218008277001800873900000770ZRHFCOCTA18014364001801467300000515CTAFCOZRH_38f0455d02c123f9e6531b6b8355471c_8948&search_date=23122026&expected_price_uuid=01a2a4b5-eac2-8030-2ef2-35b862e9e36f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=d0BZwHokH5wnEBzG_MG57Q&expected_price_source=share&expected_price_currency=eur&expected_price=101&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Ζυρίχη – Κατάνια από 101 € με επιστροφή",
+      "summary": "Με επιστροφή με easyJet, 24 Ιανουαρίου 2027 – 31 Ιανουαρίου 2027: 52% κάτω από τη συνήθη τιμή των 211 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Ζυρίχη προς Κατάνια με easyJet στα 101 €, περίπου 52% φθηνότερα από τα συνήθη 211 €.",
+        "Αναχώρηση: 24 Ιανουαρίου 2027. Επιστροφή: 31 Ιανουαρίου 2027. 1 στάση.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Zürich – Catania ab 101 € hin und zurück",
+      "summary": "Hin- und Rückflug mit easyJet, 24. Januar 2027 – 31. Januar 2027: 52 % unter dem üblichen Preis von 211 €.",
+      "paragraphs": [
+        "Mit easyJet von Zürich nach Catania und zurück für 101 € – rund 52 % günstiger als die üblichen 211 €.",
+        "Hinflug: 24. Januar 2027. Rückflug: 31. Januar 2027. 1 Stopp.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Zurich – Catane dès 101 € aller-retour",
+      "summary": "Aller-retour avec easyJet, 24 janvier 2027 – 31 janvier 2027 : 52 % sous le prix habituel de 211 €.",
+      "paragraphs": [
+        "Un aller-retour Zurich – Catane avec easyJet à 101 €, environ 52 % de moins que les 211 € habituels.",
+        "Aller : 24 janvier 2027. Retour : 31 janvier 2027. 1 escale.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Zurigo – Catania da 101 € andata e ritorno",
+      "summary": "Andata e ritorno con easyJet, 24 gennaio 2027 – 31 gennaio 2027: 52% in meno del solito prezzo di 211 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Zurigo – Catania con easyJet a 101 €, circa il 52% in meno dei soliti 211 €.",
+        "Andata: 24 gennaio 2027. Ritorno: 31 gennaio 2027. 1 scalo.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Zurich to Catania from €101 return",
+      "summary": "Round trip with easyJet, 24 January 2027 – 31 January 2027: 52% below the usual €211.",
+      "paragraphs": [
+        "easyJet has a round trip from Zurich to Catania for €101, about 52% less than the usual €211.",
+        "Outbound: 24 January 2027. Return: 31 January 2027. 1 stop.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ZRH",
+      "names": [
+        "Ζυρίχη",
+        "Zürich",
+        "Zurich",
+        "Zurigo",
+        "Zurich"
+      ],
+      "group": "ch",
+      "lat": 47.46,
+      "lon": 8.55
+    },
+    {
+      "code": "CTA",
+      "names": [
+        "Κατάνια",
+        "Catania",
+        "Catane",
+        "Catania",
+        "Catania"
+      ],
+      "group": "europe",
+      "lat": 37.507777,
+      "lon": 15.083051
+    }
+  ]
+}

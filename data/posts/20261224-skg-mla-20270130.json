@@ -1,0 +1,92 @@
+{
+  "id": "20261224-skg-mla-20270130",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-MLA-20270130",
+    "origin": "SKG",
+    "destination": "MLA",
+    "airline": "Ryanair",
+    "depart": "2027-01-30",
+    "return_date": "2027-02-01",
+    "price_eur": 74,
+    "typical_eur": 183,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/SKG3001MLA01021?t=FR18013020001801304700000105SKGMLA18014778001801487400000100MLASKG_f1cbe6aba4b5d106add00a92b096030c_6494&search_date=23122026&expected_price_uuid=01a2a156-9b4b-8030-e854-a1b270cce544&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=n2rJfwC_cFGdB9K2Bw-NRw&expected_price_source=share&expected_price_currency=eur&expected_price=74&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Μάλτα από 74 € με επιστροφή",
+      "summary": "Με επιστροφή με Ryanair, 30 Ιανουαρίου 2027 – 1 Φεβρουαρίου 2027: 60% κάτω από τη συνήθη τιμή των 183 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Θεσσαλονίκη προς Μάλτα με Ryanair στα 74 €, περίπου 60% φθηνότερα από τα συνήθη 183 €.",
+        "Αναχώρηση: 30 Ιανουαρίου 2027. Επιστροφή: 1 Φεβρουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Valletta ab 74 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Ryanair, 30. Januar 2027 – 1. Februar 2027: 60 % unter dem üblichen Preis von 183 €.",
+      "paragraphs": [
+        "Mit Ryanair von Thessaloniki nach Valletta und zurück für 74 € – rund 60 % günstiger als die üblichen 183 €.",
+        "Hinflug: 30. Januar 2027. Rückflug: 1. Februar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Malte dès 74 € aller-retour",
+      "summary": "Aller-retour avec Ryanair, 30 janvier 2027 – 1 février 2027 : 60 % sous le prix habituel de 183 €.",
+      "paragraphs": [
+        "Un aller-retour Thessalonique – Malte avec Ryanair à 74 €, environ 60 % de moins que les 183 € habituels.",
+        "Aller : 30 janvier 2027. Retour : 1 février 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – La Valletta da 74 € andata e ritorno",
+      "summary": "Andata e ritorno con Ryanair, 30 gennaio 2027 – 1 febbraio 2027: 60% in meno del solito prezzo di 183 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Salonicco – La Valletta con Ryanair a 74 €, circa il 60% in meno dei soliti 183 €.",
+        "Andata: 30 gennaio 2027. Ritorno: 1 febbraio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki to Malta from €74 return",
+      "summary": "Round trip with Ryanair, 30 January 2027 – 1 February 2027: 60% below the usual €183.",
+      "paragraphs": [
+        "Ryanair has a round trip from Thessaloniki to Malta for €74, about 60% less than the usual €183.",
+        "Outbound: 30 January 2027. Return: 1 February 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97
+    },
+    {
+      "code": "MLA",
+      "names": [
+        "Μάλτα",
+        "Valletta",
+        "Malte",
+        "La Valletta",
+        "Malta"
+      ],
+      "group": "europe",
+      "lat": 35.849877,
+      "lon": 14.495359
+    }
+  ]
+}

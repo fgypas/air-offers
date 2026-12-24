@@ -44,6 +44,9 @@ pub struct FareSet {
     /// True when the prices are made up, so the site says so.
     pub sample: bool,
     pub fares: Vec<Fare>,
+    /// Places the fares use that are not built in.
+    #[serde(default)]
+    pub places: Vec<crate::places::PlaceInfo>,
 }
 
 /// A source of fares. A real one (Travelpayouts, Duffel, …) implements this next to

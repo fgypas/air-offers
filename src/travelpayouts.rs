@@ -10,18 +10,48 @@ use chrono::{Datelike, Months, NaiveDate};
 use serde::Deserialize;
 
 use crate::fares::Fare;
-use crate::places::{Group, OriginKind, Place, PLACES};
+use crate::i18n::Lang;
+use crate::places::{self, Group, OriginKind, Place, PlaceInfo, PLACES};
 
 const ENDPOINT: &str = "https://api.travelpayouts.com/aviasales/v3/prices_for_dates";
 const BOOKING_HOST: &str = "https://www.aviasales.com";
 /// How many months ahead to look, counting the current one.
 const MONTHS_AHEAD: u32 = 6;
+/// How many fares to keep per route: the cheapest ones.
+const PER_ROUTE: usize = 5;
+
+/// A city's names and position, from the Travelpayouts city lists.
+#[derive(Clone, Debug)]
+pub struct City {
+    pub names: [String; 5],
+    pub country: String,
+    pub lat: f64,
+    pub lon: f64,
+}
+
+#[derive(Deserialize)]
+struct CityEntry {
+    code: String,
+    name: Option<String>,
+    #[serde(default)]
+    name_translations: HashMap<String, String>,
+    country_code: Option<String>,
+    coordinates: Option<Coordinates>,
+}
+
+#[derive(Deserialize)]
+struct Coordinates {
+    lat: f64,
+    lon: f64,
+}
 
 pub struct Travelpayouts {
     http: reqwest::Client,
     token: String,
     /// Your Travelpayouts partner id, added to booking links so bookings earn commission.
     marker: Option<String>,
+    /// City code -> names in the site languages.
+    cities: HashMap<String, City>,
 }
 
 #[derive(Deserialize)]
@@ -54,11 +84,64 @@ impl Travelpayouts {
             .user_agent("air-offers-site")
             .build()
             .expect("HTTP client");
-        Travelpayouts { http, token, marker }
+        Travelpayouts { http, token, marker, cities: HashMap::new() }
     }
 
-    /// Cheapest round trips from every searched airport, for the next months.
-    pub async fn fetch(&self, today: NaiveDate) -> Result<Vec<Fare>, String> {
+    /// Loads the city names in each site language, so every destination can be named.
+    pub async fn load_cities(&mut self) -> Result<(), String> {
+        let mut cities: HashMap<String, City> = HashMap::new();
+        for lang in Lang::ALL {
+            let url = format!("https://api.travelpayouts.com/data/{}/cities.json", lang.code());
+            let body = self
+                .http
+                .get(&url)
+                .send()
+                .await
+                .and_then(|r| r.error_for_status())
+                .map_err(|e| format!("city names ({}): {}", lang.code(), e.without_url()))?
+                .text()
+                .await
+                .map_err(|e| e.without_url().to_string())?;
+            let entries: Vec<CityEntry> =
+                serde_json::from_str(&body).map_err(|e| format!("city names ({}): {e}", lang.code()))?;
+            for e in entries {
+                let english = e.name_translations.get("en").cloned();
+                let Some(name) = e.name.or(english.clone()).filter(|n| !n.trim().is_empty()) else {
+                    continue;
+                };
+                let city = cities.entry(e.code.clone()).or_insert_with(|| City {
+                    names: Default::default(),
+                    country: e.country_code.clone().unwrap_or_default(),
+                    lat: e.coordinates.as_ref().map_or(0.0, |c| c.lat),
+                    lon: e.coordinates.as_ref().map_or(0.0, |c| c.lon),
+                });
+                city.names[lang.index()] = name;
+                // Keep an English name for languages whose list lacks the city.
+                if let Some(en) = english {
+                    if city.names[Lang::En.index()].is_empty() {
+                        city.names[Lang::En.index()] = en;
+                    }
+                }
+            }
+        }
+        // Fill gaps with the English name.
+        for city in cities.values_mut() {
+            let fallback = city.names[Lang::En.index()].clone();
+            for name in city.names.iter_mut().filter(|n| n.is_empty()) {
+                name.clone_from(&fallback);
+            }
+        }
+        cities.retain(|_, c| c.names.iter().all(|n| !n.is_empty()));
+        if cities.is_empty() {
+            return Err("the city name lists are empty".into());
+        }
+        self.cities = cities;
+        Ok(())
+    }
+
+    /// Cheapest round trips from every searched airport, for the next months, and the
+    /// places they go to that are not built in.
+    pub async fn fetch(&self, today: NaiveDate) -> Result<(Vec<Fare>, Vec<PlaceInfo>), String> {
         let start = today.with_day(1).unwrap_or(today);
         let months: Vec<String> = (0..MONTHS_AHEAD)
             .filter_map(|i| start.checked_add_months(Months::new(i)))
@@ -95,9 +178,30 @@ impl Travelpayouts {
         if failures == calls {
             return Err(format!("every Travelpayouts request failed; last error: {last_error}"));
         }
-        let mut fares: Vec<Fare> = fares.into_values().collect();
+        // Keep the cheapest few per route, so the finder stays small.
+        let mut by_route: HashMap<(String, String), Vec<Fare>> = HashMap::new();
+        for fare in fares.into_values() {
+            by_route.entry((fare.origin.clone(), fare.destination.clone())).or_default().push(fare);
+        }
+        let mut fares: Vec<Fare> = by_route
+            .into_values()
+            .flat_map(|mut route| {
+                route.sort_by_key(|f| f.price_eur);
+                route.truncate(PER_ROUTE);
+                route
+            })
+            .collect();
         fares.sort_by(|a, b| a.id.cmp(&b.id));
-        Ok(fares)
+
+        let mut codes: Vec<&str> = fares
+            .iter()
+            .flat_map(|f| [f.origin.as_str(), f.destination.as_str()])
+            .filter(|c| !places::is_builtin(c))
+            .collect();
+        codes.sort_unstable();
+        codes.dedup();
+        let extra = codes.into_iter().map(|c| places::get(c).info()).collect();
+        Ok((fares, extra))
     }
 
     async fn query(&self, origin: &str, month: &str) -> Result<Vec<Item>, String> {
@@ -133,7 +237,9 @@ impl Travelpayouts {
         let origin = resolve(item.origin_airport.as_deref())
             .or_else(|| resolve(item.origin.as_deref()))
             .unwrap_or(searched);
-        let dest = resolve(item.destination_airport.as_deref()).or_else(|| resolve(item.destination.as_deref()))?;
+        let dest = resolve(item.destination_airport.as_deref())
+            .or_else(|| resolve(item.destination.as_deref()))
+            .or_else(|| self.city_place(item.destination.as_deref()?))?;
         if origin.code == dest.code {
             return None;
         }
@@ -166,6 +272,24 @@ impl Travelpayouts {
             stops,
             booking_url,
         })
+    }
+
+    /// A destination that is not built in, named from the city lists.
+    fn city_place(&self, code: &str) -> Option<&'static Place> {
+        let city = self.cities.get(code)?;
+        Some(places::register(&PlaceInfo {
+            code: code.to_string(),
+            names: city.names.clone(),
+            group: Group::for_country(&city.country).key().to_string(),
+            lat: city.lat,
+            lon: city.lon,
+        }))
+    }
+
+    #[cfg(test)]
+    pub fn with_cities(mut self, cities: HashMap<String, City>) -> Self {
+        self.cities = cities;
+        self
     }
 
     fn booking_url(&self, link: &str) -> String {
@@ -301,6 +425,29 @@ mod tests {
             fare.booking_url.as_deref(),
             Some("https://www.aviasales.com/search/ATH0302LON10021?t=abc&marker=12345")
         );
+    }
+
+    #[test]
+    fn names_cities_from_the_lists() {
+        let tirana = City {
+            names: ["Τίρανα", "Tirana", "Tirana", "Tirana", "Tirana"].map(String::from),
+            country: "AL".into(),
+            lat: 41.3,
+            lon: 19.8,
+        };
+        let tp = Travelpayouts::new("t".into(), None).with_cities(HashMap::from([("TIA".to_string(), tirana)]));
+        let today = NaiveDate::from_ymd_opt(2026, 12, 24).unwrap();
+        let fare = tp
+            .to_fare(
+                &item(r#"{"origin":"ATH","destination":"TIA","destination_airport":"TIA","price":49,
+                  "departure_at":"2027-02-12T15:50:00+02:00","return_at":"2027-02-14T06:50:00+01:00"}"#),
+                crate::places::get("ATH"),
+                today,
+            )
+            .unwrap();
+        let place = crate::places::get(&fare.destination);
+        assert_eq!(place.name(Lang::El), "Τίρανα");
+        assert_eq!(place.group, Group::Europe);
     }
 
     #[test]

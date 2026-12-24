@@ -68,6 +68,9 @@ pub struct Post {
     /// A copy of the fare, so the post still reads right after the fares refresh.
     pub fare: Fare,
     pub texts: PostTexts,
+    /// The fare's origin and destination, so the post can be shown on its own.
+    #[serde(default)]
+    pub places: Vec<crate::places::PlaceInfo>,
 }
 
 impl Post {

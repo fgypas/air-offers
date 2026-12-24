@@ -1,0 +1,92 @@
+{
+  "id": "20261224-her-cdg-20270114",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "HER-CDG-20270114",
+    "origin": "HER",
+    "destination": "CDG",
+    "airline": "Transavia",
+    "depart": "2027-01-14",
+    "return_date": "2027-01-21",
+    "price_eur": 104,
+    "typical_eur": 186,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/HER1401PAR21011?t=TO17999328001799943000000230HERORY18005175001800534000000215ORYHER_de23712fdf1fe9d0dc478d8db34a72f5_9197&search_date=23122026&expected_price_uuid=01a2a4aa-f6a3-8031-26ca-0363d56954bc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=5qMSpdHMo2JzK0u-SyPEgA&expected_price_source=share&expected_price_currency=eur&expected_price=104&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Ηράκλειο – Παρίσι από 104 € με επιστροφή",
+      "summary": "Με επιστροφή με Transavia, 14 Ιανουαρίου 2027 – 21 Ιανουαρίου 2027: 44% κάτω από τη συνήθη τιμή των 186 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Ηράκλειο προς Παρίσι με Transavia στα 104 €, περίπου 44% φθηνότερα από τα συνήθη 186 €.",
+        "Αναχώρηση: 14 Ιανουαρίου 2027. Επιστροφή: 21 Ιανουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Heraklion – Paris ab 104 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Transavia, 14. Januar 2027 – 21. Januar 2027: 44 % unter dem üblichen Preis von 186 €.",
+      "paragraphs": [
+        "Mit Transavia von Heraklion nach Paris und zurück für 104 € – rund 44 % günstiger als die üblichen 186 €.",
+        "Hinflug: 14. Januar 2027. Rückflug: 21. Januar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Héraklion – Paris dès 104 € aller-retour",
+      "summary": "Aller-retour avec Transavia, 14 janvier 2027 – 21 janvier 2027 : 44 % sous le prix habituel de 186 €.",
+      "paragraphs": [
+        "Un aller-retour Héraklion – Paris avec Transavia à 104 €, environ 44 % de moins que les 186 € habituels.",
+        "Aller : 14 janvier 2027. Retour : 21 janvier 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Heraklion – Parigi da 104 € andata e ritorno",
+      "summary": "Andata e ritorno con Transavia, 14 gennaio 2027 – 21 gennaio 2027: 44% in meno del solito prezzo di 186 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Heraklion – Parigi con Transavia a 104 €, circa il 44% in meno dei soliti 186 €.",
+        "Andata: 14 gennaio 2027. Ritorno: 21 gennaio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Heraklion to Paris from €104 return",
+      "summary": "Round trip with Transavia, 14 January 2027 – 21 January 2027: 44% below the usual €186.",
+      "paragraphs": [
+        "Transavia has a round trip from Heraklion to Paris for €104, about 44% less than the usual €186.",
+        "Outbound: 14 January 2027. Return: 21 January 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "HER",
+      "names": [
+        "Ηράκλειο",
+        "Heraklion",
+        "Héraklion",
+        "Heraklion",
+        "Heraklion"
+      ],
+      "group": "gr",
+      "lat": 35.34,
+      "lon": 25.18
+    },
+    {
+      "code": "CDG",
+      "names": [
+        "Παρίσι",
+        "Paris",
+        "Paris",
+        "Parigi",
+        "Paris"
+      ],
+      "group": "europe",
+      "lat": 49.01,
+      "lon": 2.55
+    }
+  ]
+}

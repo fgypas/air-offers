@@ -1,0 +1,92 @@
+{
+  "id": "20261224-bsl-vlc-20270426",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-VLC-20270426",
+    "origin": "BSL",
+    "destination": "VLC",
+    "airline": "easyJet",
+    "depart": "2027-04-26",
+    "return_date": "2027-05-05",
+    "price_eur": 66,
+    "typical_eur": 221,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/BSL2604VLC05051?t=DS18087396001808747400000130BSLVLC18095088001809516600000130VLCBSL_50527f68bde2f598ee94972c0727ee20_5831&search_date=23122026&expected_price_uuid=01a2a256-6d4a-8040-6227-b657eccc4f63&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_9eggtYpUkylOFyVRWpU2Q&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=66&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Βαλένθια από 66 € με επιστροφή",
+      "summary": "Με επιστροφή με easyJet, 26 Απριλίου 2027 – 5 Μαΐου 2027: 70% κάτω από τη συνήθη τιμή των 221 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Βασιλεία προς Βαλένθια με easyJet στα 66 €, περίπου 70% φθηνότερα από τα συνήθη 221 €.",
+        "Αναχώρηση: 26 Απριλίου 2027. Επιστροφή: 5 Μαΐου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Basel – Valencia ab 66 € hin und zurück",
+      "summary": "Hin- und Rückflug mit easyJet, 26. April 2027 – 5. Mai 2027: 70 % unter dem üblichen Preis von 221 €.",
+      "paragraphs": [
+        "Mit easyJet von Basel nach Valencia und zurück für 66 € – rund 70 % günstiger als die üblichen 221 €.",
+        "Hinflug: 26. April 2027. Rückflug: 5. Mai 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Valence dès 66 € aller-retour",
+      "summary": "Aller-retour avec easyJet, 26 avril 2027 – 5 mai 2027 : 70 % sous le prix habituel de 221 €.",
+      "paragraphs": [
+        "Un aller-retour Bâle – Valence avec easyJet à 66 €, environ 70 % de moins que les 221 € habituels.",
+        "Aller : 26 avril 2027. Retour : 5 mai 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Valencia da 66 € andata e ritorno",
+      "summary": "Andata e ritorno con easyJet, 26 aprile 2027 – 5 maggio 2027: 70% in meno del solito prezzo di 221 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Basilea – Valencia con easyJet a 66 €, circa il 70% in meno dei soliti 221 €.",
+        "Andata: 26 aprile 2027. Ritorno: 5 maggio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Basel to Valencia from €66 return",
+      "summary": "Round trip with easyJet, 26 April 2027 – 5 May 2027: 70% below the usual €221.",
+      "paragraphs": [
+        "easyJet has a round trip from Basel to Valencia for €66, about 70% less than the usual €221.",
+        "Outbound: 26 April 2027. Return: 5 May 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53
+    },
+    {
+      "code": "VLC",
+      "names": [
+        "Βαλένθια",
+        "Valencia",
+        "Valence",
+        "Valencia",
+        "Valencia"
+      ],
+      "group": "europe",
+      "lat": 39.469807,
+      "lon": -0.376277
+    }
+  ]
+}

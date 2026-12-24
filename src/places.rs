@@ -1,5 +1,9 @@
 //! Airports and destinations, with city names in the five site languages.
 
+use std::sync::RwLock;
+
+use serde::{Deserialize, Serialize};
+
 use crate::i18n::Lang;
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
@@ -11,6 +15,7 @@ pub enum Group {
     Africa,
     Asia,
     Americas,
+    Oceania,
 }
 
 impl Group {
@@ -23,10 +28,35 @@ impl Group {
             Group::Africa => "africa",
             Group::Asia => "asia",
             Group::Americas => "americas",
+            Group::Oceania => "oceania",
         }
     }
 
-    pub const ALL: [Group; 7] = [
+    pub fn from_key(key: &str) -> Option<Group> {
+        Group::ALL.into_iter().find(|g| g.key() == key)
+    }
+
+    /// The site's region for an ISO country code.
+    pub fn for_country(cc: &str) -> Group {
+        const EUROPE: &str = "AL AD AM AT AZ BA BE BG BY CY CZ DE DK EE ES FI FO FR GB GE GI HR HU IE IS IT LI LT LU LV MC MD ME MK MT NL NO PL PT RO RS RU SE SI SK SM TR UA VA XK";
+        const MIDDLE_EAST: &str = "AE BH IL IQ IR JO KW LB OM PS QA SA SY YE";
+        const AFRICA: &str = "AO BF BI BJ BW CD CF CG CI CM CV DJ DZ EG ER ET GA GH GM GN GQ GW KE KM LR LS LY MA MG ML MR MU MW MZ NA NE NG RE RW SC SD SL SN SO SS ST SZ TD TG TN TZ UG YT ZA ZM ZW";
+        const AMERICAS: &str = "AG AI AR AW BB BM BO BQ BR BS BZ CA CL CO CR CU CW DM DO EC GD GF GP GT GY HN HT JM KN KY LC MQ MX NI PA PE PR PY SR SV SX TC TT US UY VC VE VG VI";
+        const OCEANIA: &str = "AU CK FJ FM GU KI MH MP NC NR NU NZ PF PG PW SB TO TV VU WF WS";
+        let has = |list: &str| list.split(' ').any(|c| c == cc);
+        match cc {
+            "GR" => Group::Greece,
+            "CH" => Group::Switzerland,
+            _ if has(EUROPE) => Group::Europe,
+            _ if has(MIDDLE_EAST) => Group::MiddleEast,
+            _ if has(AFRICA) => Group::Africa,
+            _ if has(AMERICAS) => Group::Americas,
+            _ if has(OCEANIA) => Group::Oceania,
+            _ => Group::Asia,
+        }
+    }
+
+    pub const ALL: [Group; 8] = [
         Group::Greece,
         Group::Switzerland,
         Group::Europe,
@@ -34,6 +64,7 @@ impl Group {
         Group::Africa,
         Group::Asia,
         Group::Americas,
+        Group::Oceania,
     ];
 }
 
@@ -122,11 +153,67 @@ pub const PLACES: &[Place] = &[
     place!("YYZ", ["Τορόντο", "Toronto", "Toronto", "Toronto", "Toronto"], Americas, 43.68, -79.63, No),
 ];
 
-pub fn get(code: &str) -> &'static Place {
+/// A place as stored in the data files, for cities that are not in `PLACES`.
+#[derive(Serialize, Deserialize, Clone, Debug)]
+pub struct PlaceInfo {
+    pub code: String,
+    /// Names in the order of `Lang::ALL`: el, de, fr, it, en.
+    pub names: [String; 5],
+    /// A `Group::key`.
+    pub group: String,
+    pub lat: f64,
+    pub lon: f64,
+}
+
+/// Places added at run time, from fetched fares and saved posts.
+static EXTRA: RwLock<Vec<&'static Place>> = RwLock::new(Vec::new());
+
+fn leak(s: &str) -> &'static str {
+    Box::leak(s.to_string().into_boxed_str())
+}
+
+/// Makes a place known to `get` and `all`. A place already known keeps its first entry.
+pub fn register(info: &PlaceInfo) -> &'static Place {
+    if let Some(p) = find(&info.code) {
+        return p;
+    }
+    let place: &'static Place = Box::leak(Box::new(Place {
+        code: leak(&info.code),
+        names: [0, 1, 2, 3, 4].map(|i| leak(&info.names[i])),
+        group: Group::from_key(&info.group).unwrap_or(Group::Asia),
+        lat: info.lat,
+        lon: info.lon,
+        origin: OriginKind::None,
+    }));
+    EXTRA.write().expect("places lock").push(place);
+    place
+}
+
+pub fn find(code: &str) -> Option<&'static Place> {
     PLACES
         .iter()
         .find(|p| p.code == code)
-        .unwrap_or_else(|| panic!("unknown airport code {code}"))
+        .or_else(|| EXTRA.read().expect("places lock").iter().copied().find(|p| p.code == code))
+}
+
+pub fn get(code: &str) -> &'static Place {
+    find(code).unwrap_or_else(|| panic!("unknown place code {code}"))
+}
+
+pub fn is_builtin(code: &str) -> bool {
+    PLACES.iter().any(|p| p.code == code)
+}
+
+impl Place {
+    pub fn info(&self) -> PlaceInfo {
+        PlaceInfo {
+            code: self.code.to_string(),
+            names: self.names.map(str::to_string),
+            group: self.group.key().to_string(),
+            lat: self.lat,
+            lon: self.lon,
+        }
+    }
 }
 
 /// Great-circle distance in km.

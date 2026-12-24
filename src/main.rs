@@ -87,7 +87,9 @@ async fn fetch() -> Res {
     let set = match setting("TRAVELPAYOUTS_TOKEN", ".travelpayouts-token") {
         Some(token) => {
             let marker = setting("TRAVELPAYOUTS_MARKER", ".travelpayouts-marker");
-            let mut fares = Travelpayouts::new(token, marker).fetch(today).await?;
+            let mut tp = Travelpayouts::new(token, marker);
+            tp.load_cities().await?;
+            let (mut fares, places) = tp.fetch(today).await?;
             let mut history: History = match fs::read_to_string(HISTORY_FILE) {
                 Ok(json) => serde_json::from_str(&json).map_err(|e| format!("{HISTORY_FILE}: {e}"))?,
                 Err(_) => History::default(),
@@ -97,7 +99,7 @@ async fn fetch() -> Res {
             fs::create_dir_all("data").map_err(|e| e.to_string())?;
             let json = serde_json::to_string_pretty(&history).map_err(|e| e.to_string())?;
             fs::write(HISTORY_FILE, json).map_err(|e| format!("{HISTORY_FILE}: {e}"))?;
-            FareSet { generated_on: today, source: "travelpayouts".into(), sample: false, fares }
+            FareSet { generated_on: today, source: "travelpayouts".into(), sample: false, fares, places }
         }
         None => {
             let provider = SampleProvider;
@@ -107,6 +109,7 @@ async fn fetch() -> Res {
                 source: provider.name().into(),
                 sample: provider.is_sample(),
                 fares,
+                places: Vec::new(),
             }
         }
     };
@@ -120,7 +123,11 @@ async fn fetch() -> Res {
 fn load_fares() -> Res<FareSet> {
     let json = fs::read_to_string(FARES_FILE)
         .map_err(|e| format!("{FARES_FILE}: {e} (run `air-offers fetch` first)"))?;
-    serde_json::from_str(&json).map_err(|e| format!("{FARES_FILE}: {e}"))
+    let set: FareSet = serde_json::from_str(&json).map_err(|e| format!("{FARES_FILE}: {e}"))?;
+    for info in &set.places {
+        places::register(info);
+    }
+    Ok(set)
 }
 
 fn load_posts() -> Res<Vec<Post>> {
@@ -133,7 +140,10 @@ fn load_posts() -> Res<Vec<Post>> {
         let path = entry.map_err(|e| e.to_string())?.path();
         if path.extension().is_some_and(|x| x == "json") {
             let json = fs::read_to_string(&path).map_err(|e| e.to_string())?;
-            let post = serde_json::from_str(&json).map_err(|e| format!("{}: {e}", path.display()))?;
+            let post: Post = serde_json::from_str(&json).map_err(|e| format!("{}: {e}", path.display()))?;
+            for info in &post.places {
+                places::register(info);
+            }
             posts.push(post);
         }
     }
@@ -196,6 +206,7 @@ async fn write(max: usize, no_ai: bool) -> Res {
             written_by: by,
             fare: fare.clone(),
             texts,
+            places: [&fare.origin, &fare.destination].map(|c| places::get(c).info()).to_vec(),
         };
         let path = format!("{POSTS_DIR}/{}.json", post.id);
         let json = serde_json::to_string_pretty(&post).map_err(|e| e.to_string())?;
