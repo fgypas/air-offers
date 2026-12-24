@@ -1,0 +1,64 @@
+{
+  "id": "20261221-her-jfk-20270402",
+  "written_on": "2026-12-21",
+  "written_by": "template",
+  "fare": {
+    "id": "HER-JFK-20270402",
+    "origin": "HER",
+    "destination": "JFK",
+    "airline": "Emirates",
+    "depart": "2027-04-02",
+    "return_date": "2027-04-14",
+    "price_eur": 318,
+    "typical_eur": 701,
+    "stops": 1,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Ηράκλειο – Νέα Υόρκη από 318 € με επιστροφή",
+      "summary": "Με επιστροφή με Emirates, 2 Απριλίου 2027 – 14 Απριλίου 2027: 55% κάτω από τη συνήθη τιμή των 701 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Ηράκλειο προς Νέα Υόρκη με Emirates στα 318 €, περίπου 55% φθηνότερα από τα συνήθη 701 €.",
+        "Αναχώρηση: 2 Απριλίου 2027. Επιστροφή: 14 Απριλίου 2027. 1 στάση.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Heraklion – New York ab 318 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Emirates, 2. April 2027 – 14. April 2027: 55 % unter dem üblichen Preis von 701 €.",
+      "paragraphs": [
+        "Mit Emirates von Heraklion nach New York und zurück für 318 € – rund 55 % günstiger als die üblichen 701 €.",
+        "Hinflug: 2. April 2027. Rückflug: 14. April 2027. 1 Stopp.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Héraklion – New York dès 318 € aller-retour",
+      "summary": "Aller-retour avec Emirates, 2 avril 2027 – 14 avril 2027 : 55 % sous le prix habituel de 701 €.",
+      "paragraphs": [
+        "Un aller-retour Héraklion – New York avec Emirates à 318 €, environ 55 % de moins que les 701 € habituels.",
+        "Aller : 2 avril 2027. Retour : 14 avril 2027. 1 escale.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Heraklion – New York da 318 € andata e ritorno",
+      "summary": "Andata e ritorno con Emirates, 2 aprile 2027 – 14 aprile 2027: 55% in meno del solito prezzo di 701 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Heraklion – New York con Emirates a 318 €, circa il 55% in meno dei soliti 701 €.",
+        "Andata: 2 aprile 2027. Ritorno: 14 aprile 2027. 1 scalo.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Heraklion to New York from €318 return",
+      "summary": "Round trip with Emirates, 2 April 2027 – 14 April 2027: 55% below the usual €701.",
+      "paragraphs": [
+        "Emirates has a round trip from Heraklion to New York for €318, about 55% less than the usual €701.",
+        "Outbound: 2 April 2027. Return: 14 April 2027. 1 stop.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}

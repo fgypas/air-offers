@@ -1,0 +1,64 @@
+{
+  "id": "20261221-zrh-prg-20270507",
+  "written_on": "2026-12-21",
+  "written_by": "template",
+  "fare": {
+    "id": "ZRH-PRG-20270507",
+    "origin": "ZRH",
+    "destination": "PRG",
+    "airline": "Aegean Airlines",
+    "depart": "2027-05-07",
+    "return_date": "2027-05-12",
+    "price_eur": 55,
+    "typical_eur": 121,
+    "stops": 0,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Ζυρίχη – Πράγα από 55 € με επιστροφή",
+      "summary": "Με επιστροφή με Aegean Airlines, 7 Μαΐου 2027 – 12 Μαΐου 2027: 55% κάτω από τη συνήθη τιμή των 121 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Ζυρίχη προς Πράγα με Aegean Airlines στα 55 €, περίπου 55% φθηνότερα από τα συνήθη 121 €.",
+        "Αναχώρηση: 7 Μαΐου 2027. Επιστροφή: 12 Μαΐου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Zürich – Prag ab 55 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Aegean Airlines, 7. Mai 2027 – 12. Mai 2027: 55 % unter dem üblichen Preis von 121 €.",
+      "paragraphs": [
+        "Mit Aegean Airlines von Zürich nach Prag und zurück für 55 € – rund 55 % günstiger als die üblichen 121 €.",
+        "Hinflug: 7. Mai 2027. Rückflug: 12. Mai 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Zurich – Prague dès 55 € aller-retour",
+      "summary": "Aller-retour avec Aegean Airlines, 7 mai 2027 – 12 mai 2027 : 55 % sous le prix habituel de 121 €.",
+      "paragraphs": [
+        "Un aller-retour Zurich – Prague avec Aegean Airlines à 55 €, environ 55 % de moins que les 121 € habituels.",
+        "Aller : 7 mai 2027. Retour : 12 mai 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Zurigo – Praga da 55 € andata e ritorno",
+      "summary": "Andata e ritorno con Aegean Airlines, 7 maggio 2027 – 12 maggio 2027: 55% in meno del solito prezzo di 121 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Zurigo – Praga con Aegean Airlines a 55 €, circa il 55% in meno dei soliti 121 €.",
+        "Andata: 7 maggio 2027. Ritorno: 12 maggio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Zurich to Prague from €55 return",
+      "summary": "Round trip with Aegean Airlines, 7 May 2027 – 12 May 2027: 55% below the usual €121.",
+      "paragraphs": [
+        "Aegean Airlines has a round trip from Zurich to Prague for €55, about 55% less than the usual €121.",
+        "Outbound: 7 May 2027. Return: 12 May 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}

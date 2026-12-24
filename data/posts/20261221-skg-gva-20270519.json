@@ -1,0 +1,64 @@
+{
+  "id": "20261221-skg-gva-20270519",
+  "written_on": "2026-12-21",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-GVA-20270519",
+    "origin": "SKG",
+    "destination": "GVA",
+    "airline": "Edelweiss",
+    "depart": "2027-05-19",
+    "return_date": "2027-05-23",
+    "price_eur": 103,
+    "typical_eur": 225,
+    "stops": 0,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Γενεύη από 103 € με επιστροφή",
+      "summary": "Με επιστροφή με Edelweiss, 19 Μαΐου 2027 – 23 Μαΐου 2027: 54% κάτω από τη συνήθη τιμή των 225 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Θεσσαλονίκη προς Γενεύη με Edelweiss στα 103 €, περίπου 54% φθηνότερα από τα συνήθη 225 €.",
+        "Αναχώρηση: 19 Μαΐου 2027. Επιστροφή: 23 Μαΐου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Genf ab 103 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Edelweiss, 19. Mai 2027 – 23. Mai 2027: 54 % unter dem üblichen Preis von 225 €.",
+      "paragraphs": [
+        "Mit Edelweiss von Thessaloniki nach Genf und zurück für 103 € – rund 54 % günstiger als die üblichen 225 €.",
+        "Hinflug: 19. Mai 2027. Rückflug: 23. Mai 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Genève dès 103 € aller-retour",
+      "summary": "Aller-retour avec Edelweiss, 19 mai 2027 – 23 mai 2027 : 54 % sous le prix habituel de 225 €.",
+      "paragraphs": [
+        "Un aller-retour Thessalonique – Genève avec Edelweiss à 103 €, environ 54 % de moins que les 225 € habituels.",
+        "Aller : 19 mai 2027. Retour : 23 mai 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Ginevra da 103 € andata e ritorno",
+      "summary": "Andata e ritorno con Edelweiss, 19 maggio 2027 – 23 maggio 2027: 54% in meno del solito prezzo di 225 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Salonicco – Ginevra con Edelweiss a 103 €, circa il 54% in meno dei soliti 225 €.",
+        "Andata: 19 maggio 2027. Ritorno: 23 maggio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki to Geneva from €103 return",
+      "summary": "Round trip with Edelweiss, 19 May 2027 – 23 May 2027: 54% below the usual €225.",
+      "paragraphs": [
+        "Edelweiss has a round trip from Thessaloniki to Geneva for €103, about 54% less than the usual €225.",
+        "Outbound: 19 May 2027. Return: 23 May 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}

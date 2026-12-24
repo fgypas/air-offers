@@ -1,0 +1,64 @@
+{
+  "id": "20261220-gva-mxp-20270214",
+  "written_on": "2026-12-20",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-MXP-20270214",
+    "origin": "GVA",
+    "destination": "MXP",
+    "airline": "Edelweiss",
+    "depart": "2027-02-14",
+    "return_date": "2027-02-18",
+    "price_eur": 39,
+    "typical_eur": 86,
+    "stops": 1,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Γενεύη – Μιλάνο από 39 € με επιστροφή",
+      "summary": "Με επιστροφή με Edelweiss, 14 Φεβρουαρίου 2027 – 18 Φεβρουαρίου 2027: 55% κάτω από τη συνήθη τιμή των 86 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Γενεύη προς Μιλάνο με Edelweiss στα 39 €, περίπου 55% φθηνότερα από τα συνήθη 86 €.",
+        "Αναχώρηση: 14 Φεβρουαρίου 2027. Επιστροφή: 18 Φεβρουαρίου 2027. 1 στάση.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Genf – Mailand ab 39 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Edelweiss, 14. Februar 2027 – 18. Februar 2027: 55 % unter dem üblichen Preis von 86 €.",
+      "paragraphs": [
+        "Mit Edelweiss von Genf nach Mailand und zurück für 39 € – rund 55 % günstiger als die üblichen 86 €.",
+        "Hinflug: 14. Februar 2027. Rückflug: 18. Februar 2027. 1 Stopp.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Genève – Milan dès 39 € aller-retour",
+      "summary": "Aller-retour avec Edelweiss, 14 février 2027 – 18 février 2027 : 55 % sous le prix habituel de 86 €.",
+      "paragraphs": [
+        "Un aller-retour Genève – Milan avec Edelweiss à 39 €, environ 55 % de moins que les 86 € habituels.",
+        "Aller : 14 février 2027. Retour : 18 février 2027. 1 escale.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Ginevra – Milano da 39 € andata e ritorno",
+      "summary": "Andata e ritorno con Edelweiss, 14 febbraio 2027 – 18 febbraio 2027: 55% in meno del solito prezzo di 86 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Ginevra – Milano con Edelweiss a 39 €, circa il 55% in meno dei soliti 86 €.",
+        "Andata: 14 febbraio 2027. Ritorno: 18 febbraio 2027. 1 scalo.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Geneva to Milan from €39 return",
+      "summary": "Round trip with Edelweiss, 14 February 2027 – 18 February 2027: 55% below the usual €86.",
+      "paragraphs": [
+        "Edelweiss has a round trip from Geneva to Milan for €39, about 55% less than the usual €86.",
+        "Outbound: 14 February 2027. Return: 18 February 2027. 1 stop.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}

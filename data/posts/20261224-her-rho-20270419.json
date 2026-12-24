@@ -1,0 +1,64 @@
+{
+  "id": "20261224-her-rho-20270419",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "HER-RHO-20270419",
+    "origin": "HER",
+    "destination": "RHO",
+    "airline": "Aegean Airlines",
+    "depart": "2027-04-19",
+    "return_date": "2027-05-03",
+    "price_eur": 36,
+    "typical_eur": 79,
+    "stops": 0,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Ηράκλειο – Ρόδος από 36 € με επιστροφή",
+      "summary": "Με επιστροφή με Aegean Airlines, 19 Απριλίου 2027 – 3 Μαΐου 2027: 54% κάτω από τη συνήθη τιμή των 79 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Ηράκλειο προς Ρόδος με Aegean Airlines στα 36 €, περίπου 54% φθηνότερα από τα συνήθη 79 €.",
+        "Αναχώρηση: 19 Απριλίου 2027. Επιστροφή: 3 Μαΐου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Heraklion – Rhodos ab 36 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Aegean Airlines, 19. April 2027 – 3. Mai 2027: 54 % unter dem üblichen Preis von 79 €.",
+      "paragraphs": [
+        "Mit Aegean Airlines von Heraklion nach Rhodos und zurück für 36 € – rund 54 % günstiger als die üblichen 79 €.",
+        "Hinflug: 19. April 2027. Rückflug: 3. Mai 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Héraklion – Rhodes dès 36 € aller-retour",
+      "summary": "Aller-retour avec Aegean Airlines, 19 avril 2027 – 3 mai 2027 : 54 % sous le prix habituel de 79 €.",
+      "paragraphs": [
+        "Un aller-retour Héraklion – Rhodes avec Aegean Airlines à 36 €, environ 54 % de moins que les 79 € habituels.",
+        "Aller : 19 avril 2027. Retour : 3 mai 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Heraklion – Rodi da 36 € andata e ritorno",
+      "summary": "Andata e ritorno con Aegean Airlines, 19 aprile 2027 – 3 maggio 2027: 54% in meno del solito prezzo di 79 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Heraklion – Rodi con Aegean Airlines a 36 €, circa il 54% in meno dei soliti 79 €.",
+        "Andata: 19 aprile 2027. Ritorno: 3 maggio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Heraklion to Rhodes from €36 return",
+      "summary": "Round trip with Aegean Airlines, 19 April 2027 – 3 May 2027: 54% below the usual €79.",
+      "paragraphs": [
+        "Aegean Airlines has a round trip from Heraklion to Rhodes for €36, about 54% less than the usual €79.",
+        "Outbound: 19 April 2027. Return: 3 May 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}

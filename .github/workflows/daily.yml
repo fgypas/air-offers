@@ -1,0 +1,75 @@
+# Every day: fetch fares, write posts about new deals, build the site, deploy it to GitHub Pages.
+# Also runs on every push to main, and by hand from the Actions tab ("Run workflow").
+name: Daily site
+
+on:
+  schedule:
+    - cron: "15 5 * * *" # 05:15 UTC: 07:15 in Greece, 06:15 in Switzerland (winter time)
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write # to save the new posts back to the repository
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Test
+        run: cargo test --locked
+
+      - name: Find the site address
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Fetch fares, write posts, build the site
+        run: cargo run --locked --release -- all
+        env:
+          # Repository secret: real fares. Without it, the site uses labelled sample data.
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+          # Repository variable: your partner id, so bookings through the site earn commission.
+          TRAVELPAYOUTS_MARKER: ${{ vars.TRAVELPAYOUTS_MARKER }}
+          # Optional repository secret. Without it, posts use plain templates instead of Claude.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # The custom domain once it is set up, otherwise the github.io address.
+          SITE_URL: ${{ vars.SITE_URL || steps.pages.outputs.base_url }}
+
+      - name: Save new posts and price history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/posts
+          if [ -f data/history.json ]; then git add data/history.json; fi
+          if git diff --cached --quiet; then
+            echo "Nothing new to save."
+          else
+            git commit -m "Posts for $(date -u +%F)"
+            git push
+          fi
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,64 @@
+{
+  "id": "20261220-ams-gva-20270216",
+  "written_on": "2026-12-20",
+  "written_by": "template",
+  "fare": {
+    "id": "AMS-GVA-20270216",
+    "origin": "AMS",
+    "destination": "GVA",
+    "airline": "KLM",
+    "depart": "2027-02-16",
+    "return_date": "2027-02-24",
+    "price_eur": 64,
+    "typical_eur": 142,
+    "stops": 0,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Άμστερνταμ – Γενεύη από 64 € με επιστροφή",
+      "summary": "Με επιστροφή με KLM, 16 Φεβρουαρίου 2027 – 24 Φεβρουαρίου 2027: 55% κάτω από τη συνήθη τιμή των 142 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Άμστερνταμ προς Γενεύη με KLM στα 64 €, περίπου 55% φθηνότερα από τα συνήθη 142 €.",
+        "Αναχώρηση: 16 Φεβρουαρίου 2027. Επιστροφή: 24 Φεβρουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Amsterdam – Genf ab 64 € hin und zurück",
+      "summary": "Hin- und Rückflug mit KLM, 16. Februar 2027 – 24. Februar 2027: 55 % unter dem üblichen Preis von 142 €.",
+      "paragraphs": [
+        "Mit KLM von Amsterdam nach Genf und zurück für 64 € – rund 55 % günstiger als die üblichen 142 €.",
+        "Hinflug: 16. Februar 2027. Rückflug: 24. Februar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Amsterdam – Genève dès 64 € aller-retour",
+      "summary": "Aller-retour avec KLM, 16 février 2027 – 24 février 2027 : 55 % sous le prix habituel de 142 €.",
+      "paragraphs": [
+        "Un aller-retour Amsterdam – Genève avec KLM à 64 €, environ 55 % de moins que les 142 € habituels.",
+        "Aller : 16 février 2027. Retour : 24 février 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Amsterdam – Ginevra da 64 € andata e ritorno",
+      "summary": "Andata e ritorno con KLM, 16 febbraio 2027 – 24 febbraio 2027: 55% in meno del solito prezzo di 142 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Amsterdam – Ginevra con KLM a 64 €, circa il 55% in meno dei soliti 142 €.",
+        "Andata: 16 febbraio 2027. Ritorno: 24 febbraio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Amsterdam to Geneva from €64 return",
+      "summary": "Round trip with KLM, 16 February 2027 – 24 February 2027: 55% below the usual €142.",
+      "paragraphs": [
+        "KLM has a round trip from Amsterdam to Geneva for €64, about 55% less than the usual €142.",
+        "Outbound: 16 February 2027. Return: 24 February 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}

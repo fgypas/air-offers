@@ -1,0 +1,64 @@
+{
+  "id": "20261221-bsl-cfu-20270117",
+  "written_on": "2026-12-21",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-CFU-20270117",
+    "origin": "BSL",
+    "destination": "CFU",
+    "airline": "easyJet",
+    "depart": "2027-01-17",
+    "return_date": "2027-01-27",
+    "price_eur": 95,
+    "typical_eur": 210,
+    "stops": 1,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Κέρκυρα από 95 € με επιστροφή",
+      "summary": "Με επιστροφή με easyJet, 17 Ιανουαρίου 2027 – 27 Ιανουαρίου 2027: 55% κάτω από τη συνήθη τιμή των 210 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Βασιλεία προς Κέρκυρα με easyJet στα 95 €, περίπου 55% φθηνότερα από τα συνήθη 210 €.",
+        "Αναχώρηση: 17 Ιανουαρίου 2027. Επιστροφή: 27 Ιανουαρίου 2027. 1 στάση.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Basel – Korfu ab 95 € hin und zurück",
+      "summary": "Hin- und Rückflug mit easyJet, 17. Januar 2027 – 27. Januar 2027: 55 % unter dem üblichen Preis von 210 €.",
+      "paragraphs": [
+        "Mit easyJet von Basel nach Korfu und zurück für 95 € – rund 55 % günstiger als die üblichen 210 €.",
+        "Hinflug: 17. Januar 2027. Rückflug: 27. Januar 2027. 1 Stopp.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Corfou dès 95 € aller-retour",
+      "summary": "Aller-retour avec easyJet, 17 janvier 2027 – 27 janvier 2027 : 55 % sous le prix habituel de 210 €.",
+      "paragraphs": [
+        "Un aller-retour Bâle – Corfou avec easyJet à 95 €, environ 55 % de moins que les 210 € habituels.",
+        "Aller : 17 janvier 2027. Retour : 27 janvier 2027. 1 escale.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Corfù da 95 € andata e ritorno",
+      "summary": "Andata e ritorno con easyJet, 17 gennaio 2027 – 27 gennaio 2027: 55% in meno del solito prezzo di 210 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Basilea – Corfù con easyJet a 95 €, circa il 55% in meno dei soliti 210 €.",
+        "Andata: 17 gennaio 2027. Ritorno: 27 gennaio 2027. 1 scalo.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Basel to Corfu from €95 return",
+      "summary": "Round trip with easyJet, 17 January 2027 – 27 January 2027: 55% below the usual €210.",
+      "paragraphs": [
+        "easyJet has a round trip from Basel to Corfu for €95, about 55% less than the usual €210.",
+        "Outbound: 17 January 2027. Return: 27 January 2027. 1 stop.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}

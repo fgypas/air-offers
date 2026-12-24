@@ -1,0 +1,512 @@
+//! Builds the static site: one folder per language, with the offers, a page per post and
+//! the deal finder.
+
+use std::fmt::Write as _;
+use std::fs;
+use std::path::Path;
+use std::sync::OnceLock;
+
+use crate::fares::{Fare, FareSet};
+use crate::i18n::{self, fmt_date, fmt_eur, stops_text, t, Lang};
+use crate::places::{self, Group, OriginKind, PLACES};
+use crate::writer::Post;
+
+/// The site's public address, without a trailing slash: SITE_URL, or air-offers.com.
+pub fn site_url() -> &'static str {
+    static URL: OnceLock<String> = OnceLock::new();
+    URL.get_or_init(|| {
+        std::env::var("SITE_URL")
+            .ok()
+            .filter(|u| !u.trim().is_empty())
+            .map(|u| u.trim().trim_end_matches('/').to_string())
+            .unwrap_or_else(|| "https://air-offers.com".to_string())
+    })
+}
+
+/// The Travelpayouts site script, as their account gives it: it verifies the site and
+/// tracks affiliate links. Goes into every page's <head>.
+const TRAVELPAYOUTS_SCRIPT: &str = r#"<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+  (function () {
+      var script = document.createElement("script");
+      script.async = 1;
+      script.setAttribute("data-cmp-ab","2");
+      script.src = 'https://emrldtp.cc/NjI0MjE0.js?t=624214';
+      document.head.appendChild(script);
+  })();
+</script>"#;
+
+/// How many offers the home page lists.
+const HOME_LIMIT: usize = 30;
+/// How many offers each feed carries.
+const FEED_LIMIT: usize = 50;
+
+const FAVICON: &str = r##"<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#0d5eaf"/><path fill="#fff" d="M51 28.5 36 26 26 10h-5l5 16-11 1.5-4-5H7l3 9.5-3 9.5h4l4-5L26 38l-5 16h5l10-16 15-2.5c2.5-.4 2.5-6.6 0-7Z"/><circle cx="50" cy="50" r="9" fill="#d52b1e"/><path fill="#fff" d="M48.5 44h3v4.5H56v3h-4.5V56h-3v-4.5H44v-3h4.5Z"/></svg>"##;
+
+const STYLE: &str = include_str!("../assets/style.css");
+const SITE_JS: &str = include_str!("../assets/site.js");
+const FINDER_JS: &str = include_str!("../assets/finder.js");
+
+pub fn build(fares: &FareSet, posts: &[Post], out: &Path) -> std::io::Result<usize> {
+    if out.exists() {
+        fs::remove_dir_all(out)?;
+    }
+    fs::create_dir_all(out.join("assets"))?;
+    fs::write(out.join("assets/style.css"), STYLE)?;
+    fs::write(out.join("assets/site.js"), SITE_JS)?;
+    fs::write(out.join("assets/finder.js"), FINDER_JS)?;
+    fs::write(out.join("index.html"), language_chooser())?;
+    fs::write(out.join("favicon.svg"), FAVICON)?;
+    fs::write(out.join("404.html"), not_found_page())?;
+    fs::write(
+        out.join("robots.txt"),
+        format!("User-agent: *\nAllow: /\nSitemap: {}/sitemap.xml\n", site_url()),
+    )?;
+    // Not a Jekyll site: serve the files as they are.
+    fs::write(out.join(".nojekyll"), "")?;
+
+    // Newest first; offers that have already departed drop off the list.
+    let mut listed: Vec<&Post> = posts
+        .iter()
+        .filter(|p| p.fare.depart > fares.generated_on)
+        .collect();
+    listed.sort_by(|a, b| {
+        b.written_on
+            .cmp(&a.written_on)
+            .then(b.fare.discount_pct().cmp(&a.fare.discount_pct()))
+    });
+
+    let mut pages = 1;
+    let mut sitemap = vec![String::new()];
+    for lang in Lang::ALL {
+        let dir = out.join(lang.code());
+        fs::create_dir_all(dir.join("offers"))?;
+        let home = &listed[..listed.len().min(HOME_LIMIT)];
+        fs::write(dir.join("index.html"), home_page(lang, fares, home))?;
+        fs::write(dir.join("finder.html"), finder_page(lang, fares))?;
+        fs::write(dir.join("feed.xml"), feed(lang, &listed[..listed.len().min(FEED_LIMIT)]))?;
+        sitemap.push(format!("{}/index.html", lang.code()));
+        sitemap.push(format!("{}/finder.html", lang.code()));
+        pages += 2;
+        for post in posts {
+            let rel = format!("offers/{}.html", post.id);
+            fs::write(dir.join(&rel), post_page(lang, fares, post, &rel))?;
+            pages += 1;
+        }
+        for post in &listed {
+            sitemap.push(format!("{}/offers/{}.html", lang.code(), post.id));
+        }
+    }
+    let urls: String = sitemap
+        .iter()
+        .map(|rel| format!("  <url><loc>{}/{}</loc></url>\n", site_url(), esc(rel)))
+        .collect();
+    fs::write(
+        out.join("sitemap.xml"),
+        format!("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n{urls}</urlset>\n"),
+    )?;
+    Ok(pages)
+}
+
+fn esc(s: &str) -> String {
+    let mut out = String::with_capacity(s.len());
+    for c in s.chars() {
+        match c {
+            '&' => out.push_str("&amp;"),
+            '<' => out.push_str("&lt;"),
+            '>' => out.push_str("&gt;"),
+            '"' => out.push_str("&quot;"),
+            '\'' => out.push_str("&#39;"),
+            c => out.push(c),
+        }
+    }
+    out
+}
+
+/// JSON that is safe inside a <script> element.
+fn script_json(value: &serde_json::Value) -> String {
+    value.to_string().replace("</", "<\\/")
+}
+
+/// The page frame. `rel` is the page's path inside its language folder.
+fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &str, body: &str) -> String {
+    let root = "../".repeat(rel.matches('/').count() + 1);
+    let code = lang.code();
+    let site = site_url();
+    let mut alternates = String::new();
+    let mut switcher = String::new();
+    for other in Lang::ALL {
+        let o = other.code();
+        let _ = write!(alternates, r#"<link rel="alternate" hreflang="{o}" href="{site}/{o}/{rel}">"#);
+        let current = if other == lang { r#" aria-current="true""# } else { "" };
+        let _ = write!(
+            switcher,
+            r#"<a href="{root}{o}/{rel}" hreflang="{o}" lang="{o}" data-lang="{o}"{current}>{}</a>"#,
+            o.to_uppercase()
+        );
+    }
+    let banner = if fares.sample {
+        format!(r#"<div class="banner" role="note">{}</div>"#, esc(t(lang, "sample_banner")))
+    } else {
+        String::new()
+    };
+    let updated = t(lang, "updated").replace("{d}", &fmt_date(lang, fares.generated_on));
+    format!(
+        r#"<!DOCTYPE html>
+<html lang="{code}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title} · Air Offers</title>
+<meta name="description" content="{description}">
+<link rel="canonical" href="{site}/{code}/{rel}">
+{alternates}
+<link rel="alternate" hreflang="x-default" href="{site}/">
+<link rel="alternate" type="application/rss+xml" title="Air Offers ({code})" href="{root}{code}/feed.xml">
+<link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Air Offers">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{description}">
+<meta property="og:url" content="{site}/{code}/{rel}">
+<meta property="og:locale" content="{locale}">
+<link rel="stylesheet" href="{root}assets/style.css">
+{TRAVELPAYOUTS_SCRIPT}
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="{root}{code}/index.html">air-offers<span>.com</span></a>
+  <nav>
+    <a href="{root}{code}/index.html">{offers}</a>
+    <a href="{root}{code}/finder.html">{finder}</a>
+  </nav>
+  <div class="langs">{switcher}</div>
+</header>
+{banner}
+<main>
+{body}
+</main>
+<footer>
+  <p>{footer} · {updated}</p>
+</footer>
+<script src="{root}assets/site.js"></script>
+</body>
+</html>
+"#,
+        title = esc(title),
+        description = esc(description),
+        offers = esc(t(lang, "nav_offers")),
+        finder = esc(t(lang, "nav_finder")),
+        footer = esc(t(lang, "footer")),
+        updated = esc(&updated),
+        locale = lang.locale(),
+    )
+}
+
+fn route(lang: Lang, fare: &Fare) -> String {
+    format!(
+        "{} → {}",
+        esc(places::get(&fare.origin).name(lang)),
+        esc(places::get(&fare.destination).name(lang))
+    )
+}
+
+fn home_page(lang: Lang, fares: &FareSet, posts: &[&Post]) -> String {
+    let mut body = format!(
+        r#"<section class="hero">
+  <h1>{tagline}</h1>
+  <a class="button" href="finder.html">{find_more}</a>
+</section>
+<h2>{latest}</h2>
+"#,
+        tagline = esc(t(lang, "tagline")),
+        find_more = esc(t(lang, "find_more")),
+        latest = esc(t(lang, "latest")),
+    );
+    if posts.is_empty() {
+        let _ = write!(body, r#"<p class="empty">{}</p>"#, esc(t(lang, "no_posts")));
+    } else {
+        body.push_str(r#"<div class="cards">"#);
+        for post in posts {
+            let text = post.texts.get(lang);
+            let _ = write!(
+                body,
+                r#"
+<a class="card post" href="offers/{id}.html">
+  <div class="route">{route}</div>
+  <h3>{title}</h3>
+  <p>{summary}</p>
+  <div class="price">{price} <span class="badge">−{disc}%</span></div>
+</a>"#,
+                id = esc(&post.id),
+                route = route(lang, &post.fare),
+                title = esc(&text.title),
+                summary = esc(&text.summary),
+                price = esc(&fmt_eur(lang, post.fare.price_eur)),
+                disc = post.fare.discount_pct(),
+            );
+        }
+        body.push_str("\n</div>");
+    }
+    page(lang, fares, "index.html", t(lang, "nav_offers"), t(lang, "tagline"), &body)
+}
+
+fn post_page(lang: Lang, fares: &FareSet, post: &Post, rel: &str) -> String {
+    let text = post.texts.get(lang);
+    let fare = &post.fare;
+    let booking = match &fare.booking_url {
+        Some(url) => format!(
+            r#"<a class="button" href="{}" rel="nofollow sponsored noopener" target="_blank">{}</a>"#,
+            esc(url),
+            esc(t(lang, "book"))
+        ),
+        None => format!(r#"<p class="muted">{}</p>"#, esc(t(lang, "not_bookable"))),
+    };
+    let paragraphs: String = text
+        .paragraphs
+        .iter()
+        .filter(|p| !p.trim().is_empty())
+        .map(|p| format!("<p>{}</p>\n", esc(p)))
+        .collect();
+    let ai_note = if post.by_ai() {
+        format!(r#"<p class="muted small">{}</p>"#, esc(t(lang, "written_ai")))
+    } else {
+        String::new()
+    };
+    let body = format!(
+        r#"<article class="post-page">
+<p class="crumbs"><a href="../index.html">← {all}</a></p>
+<h1>{title}</h1>
+<p class="lead">{summary}</p>
+<div class="farebox">
+  <div class="route">{route}</div>
+  <div class="price big">{price} <span class="badge">−{disc}%</span></div>
+  <div class="muted">{round_trip} · {usually}</div>
+  <dl>
+    <dt>{l_dep}</dt><dd>{dep}</dd>
+    <dt>{l_ret}</dt><dd>{ret}</dd>
+    <dt>{l_air}</dt><dd>{airline}</dd>
+    <dt>✈</dt><dd>{stops}</dd>
+  </dl>
+  {booking}
+</div>
+{paragraphs}{ai_note}
+</article>"#,
+        all = esc(t(lang, "all_offers")),
+        title = esc(&text.title),
+        summary = esc(&text.summary),
+        route = route(lang, fare),
+        price = esc(&fmt_eur(lang, fare.price_eur)),
+        disc = fare.discount_pct(),
+        round_trip = esc(t(lang, "round_trip")),
+        usually = esc(&t(lang, "usually").replace("{p}", &fmt_eur(lang, fare.typical_eur))),
+        l_dep = esc(t(lang, "depart")),
+        dep = esc(&fmt_date(lang, fare.depart)),
+        l_ret = esc(t(lang, "return")),
+        ret = esc(&fmt_date(lang, fare.return_date)),
+        l_air = esc(t(lang, "airline")),
+        airline = esc(&fare.airline),
+        stops = esc(&stops_text(lang, fare.stops)),
+    );
+    page(lang, fares, rel, &text.title, &text.summary, &body)
+}
+
+fn group_label(lang: Lang, group: Group) -> &'static str {
+    t(lang, &format!("grp_{}", group.key()))
+}
+
+fn finder_page(lang: Lang, fares: &FareSet) -> String {
+    // "From": home airports first, by country, then the world airports.
+    let mut from = format!(r#"<option value="">{}</option>"#, esc(t(lang, "any_airport")));
+    let origin_groups = [
+        (t(lang, "grp_gr"), Some(Group::Greece)),
+        (t(lang, "grp_ch"), Some(Group::Switzerland)),
+        (t(lang, "grp_world"), None),
+    ];
+    for (label, group) in origin_groups {
+        let _ = write!(from, r#"<optgroup label="{}">"#, esc(label));
+        for p in PLACES.iter().filter(|p| match group {
+            Some(g) => p.origin == OriginKind::Home && p.group == g,
+            None => p.origin == OriginKind::World,
+        }) {
+            let selected = if p.code == lang.default_origin() { " selected" } else { "" };
+            let _ = write!(from, r#"<option value="{c}"{selected}>{} ({c})</option>"#, esc(p.name(lang)), c = p.code);
+        }
+        from.push_str("</optgroup>");
+    }
+
+    // "To": anywhere, a region, or one city.
+    let mut to = format!(r#"<option value="">{}</option><optgroup label="—">"#, esc(t(lang, "anywhere")));
+    for g in Group::ALL {
+        let _ = write!(to, r#"<option value="g:{}">{}</option>"#, g.key(), esc(group_label(lang, g)));
+    }
+    to.push_str("</optgroup>");
+    for g in Group::ALL {
+        let _ = write!(to, r#"<optgroup label="{}">"#, esc(group_label(lang, g)));
+        let mut cities: Vec<_> = PLACES.iter().filter(|p| p.group == g).collect();
+        cities.sort_by_key(|p| p.name(lang));
+        for p in cities {
+            let _ = write!(to, r#"<option value="{c}">{} ({c})</option>"#, esc(p.name(lang)), c = p.code);
+        }
+        to.push_str("</optgroup>");
+    }
+
+    let sorts = ["sort_price", "sort_discount", "sort_date"]
+        .map(|k| format!(r#"<option value="{}">{}</option>"#, &k[5..], esc(t(lang, k))))
+        .concat();
+
+    let places_json: serde_json::Map<_, _> = PLACES
+        .iter()
+        .map(|p| (p.code.to_string(), serde_json::json!({ "n": p.name(lang), "g": p.group.key() })))
+        .collect();
+    let fares_json: Vec<_> = fares
+        .fares
+        .iter()
+        .filter(|f| f.depart > fares.generated_on)
+        .map(|f| {
+            serde_json::json!({
+                "o": f.origin, "d": f.destination, "a": f.airline,
+                "dep": f.depart, "ret": f.return_date,
+                "p": f.price_eur, "u": f.typical_eur, "off": f.discount_pct(),
+                "s": f.stops, "url": f.booking_url,
+            })
+        })
+        .collect();
+    let data = serde_json::json!({
+        "lang": lang.code(),
+        "today": fares.generated_on,
+        "strings": i18n::all_strings(lang),
+        "places": places_json,
+        "fares": fares_json,
+    });
+
+    let body = format!(
+        r#"<h1>{title}</h1>
+<p class="lead">{intro}</p>
+<form id="finder" class="finder" onsubmit="return false">
+  <label>{l_from}<select name="from">{from}</select></label>
+  <label>{l_to}<select name="to">{to}</select></label>
+  <label>{l_max} <output name="maxOut"></output><input type="range" name="max" min="30" max="1500" step="10" value="1500"></label>
+  <label>{l_month}<select name="month"><option value="">{any_month}</option></select></label>
+  <label>{l_sort}<select name="sort">{sorts}</select></label>
+  <label class="check"><input type="checkbox" name="direct"> {direct}</label>
+</form>
+<p id="count" class="muted" aria-live="polite"></p>
+<div id="results" class="cards"></div>
+<script type="application/json" id="finder-data">{data}</script>
+<script src="../assets/finder.js"></script>"#,
+        title = esc(t(lang, "nav_finder")),
+        intro = esc(t(lang, "finder_intro")),
+        l_from = esc(t(lang, "from")),
+        l_to = esc(t(lang, "to")),
+        l_max = esc(t(lang, "max_price")),
+        l_month = esc(t(lang, "month")),
+        any_month = esc(t(lang, "any_month")),
+        l_sort = esc(t(lang, "sort")),
+        direct = esc(t(lang, "direct_only")),
+        data = script_json(&data),
+    );
+    page(lang, fares, "finder.html", t(lang, "nav_finder"), t(lang, "finder_intro"), &body)
+}
+
+fn language_chooser() -> String {
+    let links: String = Lang::ALL
+        .iter()
+        .map(|l| {
+            format!(
+                r#"<a class="card" href="{c}/index.html" lang="{c}" data-lang="{c}"><b>{}</b><span>{}</span></a>"#,
+                l.native_name(),
+                esc(t(*l, "tagline")),
+                c = l.code()
+            )
+        })
+        .collect();
+    format!(
+        r#"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Air Offers</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+{TRAVELPAYOUTS_SCRIPT}
+<script>
+  (function () {{
+    var langs = ["el", "de", "fr", "it", "en"];
+    var saved = null;
+    try {{ saved = localStorage.getItem("lang"); }} catch (e) {{}}
+    var wanted = (navigator.languages || [navigator.language || ""]).map(function (l) {{ return l.slice(0, 2); }});
+    var lang = langs.indexOf(saved) >= 0 ? saved : wanted.filter(function (l) {{ return langs.indexOf(l) >= 0; }})[0];
+    if (lang) location.replace(lang + "/index.html");
+  }})();
+</script>
+</head>
+<body>
+<header class="top"><span class="brand">air-offers<span>.com</span></span></header>
+<main>
+<h1>{choose}</h1>
+<div class="cards">{links}</div>
+</main>
+<script src="assets/site.js"></script>
+</body>
+</html>
+"#,
+        choose = Lang::ALL.map(|l| t(l, "choose_lang")).join(" · "),
+    )
+}
+
+/// An RSS feed of the newest offers in one language.
+fn feed(lang: Lang, posts: &[&Post]) -> String {
+    let site = site_url();
+    let code = lang.code();
+    let items: String = posts
+        .iter()
+        .map(|post| {
+            let text = post.texts.get(lang);
+            let url = format!("{site}/{code}/offers/{}.html", post.id);
+            let date = post
+                .written_on
+                .and_hms_opt(6, 0, 0)
+                .map(|d| d.and_utc().to_rfc2822())
+                .unwrap_or_default();
+            format!(
+                "<item><title>{}</title><link>{url}</link><guid>{url}</guid><pubDate>{date}</pubDate><description>{}</description></item>\n",
+                esc(&text.title),
+                esc(&text.summary),
+                url = esc(&url),
+            )
+        })
+        .collect();
+    format!(
+        "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel>\n<title>Air Offers</title>\n<link>{site}/{code}/index.html</link>\n<description>{}</description>\n<language>{code}</language>\n{items}</channel></rss>\n",
+        esc(t(lang, "tagline")),
+    )
+}
+
+/// GitHub Pages serves this for any missing path, so it uses absolute links and inline style.
+fn not_found_page() -> String {
+    let site = site_url();
+    let links: String = Lang::ALL
+        .iter()
+        .map(|l| format!(r#"<a href="{site}/{c}/index.html" lang="{c}">{}</a>"#, l.native_name(), c = l.code()))
+        .collect::<Vec<_>>()
+        .join(" · ");
+    format!(
+        r#"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 · Air Offers</title>
+{TRAVELPAYOUTS_SCRIPT}
+<style>body{{font-family:system-ui,sans-serif;color:#14213d;background:#f6f8fb;text-align:center;padding:4rem 1rem}}a{{color:#0d5eaf}}b{{color:#d52b1e}}</style>
+</head>
+<body>
+<h1>air-offers<b>.com</b></h1>
+<p>404 · Η σελίδα δεν βρέθηκε · Seite nicht gefunden · Page introuvable · Pagina non trovata · Page not found</p>
+<p>{links}</p>
+</body>
+</html>
+"#
+    )
+}

@@ -1,0 +1,64 @@
+{
+  "id": "20261220-bsl-ist-20270206",
+  "written_on": "2026-12-20",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-IST-20270206",
+    "origin": "BSL",
+    "destination": "IST",
+    "airline": "Helvetic Airways",
+    "depart": "2027-02-06",
+    "return_date": "2027-02-11",
+    "price_eur": 118,
+    "typical_eur": 254,
+    "stops": 1,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Κωνσταντινούπολη από 118 € με επιστροφή",
+      "summary": "Με επιστροφή με Helvetic Airways, 6 Φεβρουαρίου 2027 – 11 Φεβρουαρίου 2027: 54% κάτω από τη συνήθη τιμή των 254 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Βασιλεία προς Κωνσταντινούπολη με Helvetic Airways στα 118 €, περίπου 54% φθηνότερα από τα συνήθη 254 €.",
+        "Αναχώρηση: 6 Φεβρουαρίου 2027. Επιστροφή: 11 Φεβρουαρίου 2027. 1 στάση.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Basel – Istanbul ab 118 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Helvetic Airways, 6. Februar 2027 – 11. Februar 2027: 54 % unter dem üblichen Preis von 254 €.",
+      "paragraphs": [
+        "Mit Helvetic Airways von Basel nach Istanbul und zurück für 118 € – rund 54 % günstiger als die üblichen 254 €.",
+        "Hinflug: 6. Februar 2027. Rückflug: 11. Februar 2027. 1 Stopp.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Istanbul dès 118 € aller-retour",
+      "summary": "Aller-retour avec Helvetic Airways, 6 février 2027 – 11 février 2027 : 54 % sous le prix habituel de 254 €.",
+      "paragraphs": [
+        "Un aller-retour Bâle – Istanbul avec Helvetic Airways à 118 €, environ 54 % de moins que les 254 € habituels.",
+        "Aller : 6 février 2027. Retour : 11 février 2027. 1 escale.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Istanbul da 118 € andata e ritorno",
+      "summary": "Andata e ritorno con Helvetic Airways, 6 febbraio 2027 – 11 febbraio 2027: 54% in meno del solito prezzo di 254 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Basilea – Istanbul con Helvetic Airways a 118 €, circa il 54% in meno dei soliti 254 €.",
+        "Andata: 6 febbraio 2027. Ritorno: 11 febbraio 2027. 1 scalo.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Basel to Istanbul from €118 return",
+      "summary": "Round trip with Helvetic Airways, 6 February 2027 – 11 February 2027: 54% below the usual €254.",
+      "paragraphs": [
+        "Helvetic Airways has a round trip from Basel to Istanbul for €118, about 54% less than the usual €254.",
+        "Outbound: 6 February 2027. Return: 11 February 2027. 1 stop.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}

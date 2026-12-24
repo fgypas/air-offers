@@ -1,0 +1,6 @@
+/target
+/dist
+/data/fares.json
+.travelpayouts-token
+.travelpayouts-marker
+.env*

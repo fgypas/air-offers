@@ -1,0 +1,64 @@
+{
+  "id": "20261224-mxp-zrh-20270212",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "MXP-ZRH-20270212",
+    "origin": "MXP",
+    "destination": "ZRH",
+    "airline": "easyJet",
+    "depart": "2027-02-12",
+    "return_date": "2027-02-26",
+    "price_eur": 39,
+    "typical_eur": 84,
+    "stops": 0,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Μιλάνο – Ζυρίχη από 39 € με επιστροφή",
+      "summary": "Με επιστροφή με easyJet, 12 Φεβρουαρίου 2027 – 26 Φεβρουαρίου 2027: 54% κάτω από τη συνήθη τιμή των 84 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Μιλάνο προς Ζυρίχη με easyJet στα 39 €, περίπου 54% φθηνότερα από τα συνήθη 84 €.",
+        "Αναχώρηση: 12 Φεβρουαρίου 2027. Επιστροφή: 26 Φεβρουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Mailand – Zürich ab 39 € hin und zurück",
+      "summary": "Hin- und Rückflug mit easyJet, 12. Februar 2027 – 26. Februar 2027: 54 % unter dem üblichen Preis von 84 €.",
+      "paragraphs": [
+        "Mit easyJet von Mailand nach Zürich und zurück für 39 € – rund 54 % günstiger als die üblichen 84 €.",
+        "Hinflug: 12. Februar 2027. Rückflug: 26. Februar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Milan – Zurich dès 39 € aller-retour",
+      "summary": "Aller-retour avec easyJet, 12 février 2027 – 26 février 2027 : 54 % sous le prix habituel de 84 €.",
+      "paragraphs": [
+        "Un aller-retour Milan – Zurich avec easyJet à 39 €, environ 54 % de moins que les 84 € habituels.",
+        "Aller : 12 février 2027. Retour : 26 février 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Milano – Zurigo da 39 € andata e ritorno",
+      "summary": "Andata e ritorno con easyJet, 12 febbraio 2027 – 26 febbraio 2027: 54% in meno del solito prezzo di 84 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Milano – Zurigo con easyJet a 39 €, circa il 54% in meno dei soliti 84 €.",
+        "Andata: 12 febbraio 2027. Ritorno: 26 febbraio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Milan to Zurich from €39 return",
+      "summary": "Round trip with easyJet, 12 February 2027 – 26 February 2027: 54% below the usual €84.",
+      "paragraphs": [
+        "easyJet has a round trip from Milan to Zurich for €39, about 54% less than the usual €84.",
+        "Outbound: 12 February 2027. Return: 26 February 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}
