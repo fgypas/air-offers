@@ -1,0 +1,92 @@
+{
+  "id": "20261224-skg-fco-20270118",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-FCO-20270118",
+    "origin": "SKG",
+    "destination": "FCO",
+    "airline": "Ryanair",
+    "depart": "2027-01-18",
+    "return_date": "2027-01-22",
+    "price_eur": 64,
+    "typical_eur": 138,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/SKG1801ROM22011?t=FR18002901001800293400000115SKGFCO18005982001800608100000105FCOSKG_aa3091b77ed3842cd1068b0a475922fb_5658&search_date=24122026&expected_price_uuid=01a2a7e2-71bf-8030-6fb3-7ce0f4a47292&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1WL9LI94sJIO9NMgbca2OA&expected_price_source=share&expected_price_currency=eur&expected_price=64&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Ρώμη από 64 € με επιστροφή",
+      "summary": "Με επιστροφή με Ryanair, 18 Ιανουαρίου 2027 – 22 Ιανουαρίου 2027: 54% κάτω από τη συνήθη τιμή των 138 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Θεσσαλονίκη προς Ρώμη με Ryanair στα 64 €, περίπου 54% φθηνότερα από τα συνήθη 138 €.",
+        "Αναχώρηση: 18 Ιανουαρίου 2027. Επιστροφή: 22 Ιανουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Rom ab 64 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Ryanair, 18. Januar 2027 – 22. Januar 2027: 54 % unter dem üblichen Preis von 138 €.",
+      "paragraphs": [
+        "Mit Ryanair von Thessaloniki nach Rom und zurück für 64 € – rund 54 % günstiger als die üblichen 138 €.",
+        "Hinflug: 18. Januar 2027. Rückflug: 22. Januar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Rome dès 64 € aller-retour",
+      "summary": "Aller-retour avec Ryanair, 18 janvier 2027 – 22 janvier 2027 : 54 % sous le prix habituel de 138 €.",
+      "paragraphs": [
+        "Un aller-retour Thessalonique – Rome avec Ryanair à 64 €, environ 54 % de moins que les 138 € habituels.",
+        "Aller : 18 janvier 2027. Retour : 22 janvier 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Roma da 64 € andata e ritorno",
+      "summary": "Andata e ritorno con Ryanair, 18 gennaio 2027 – 22 gennaio 2027: 54% in meno del solito prezzo di 138 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Salonicco – Roma con Ryanair a 64 €, circa il 54% in meno dei soliti 138 €.",
+        "Andata: 18 gennaio 2027. Ritorno: 22 gennaio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki to Rome from €64 return",
+      "summary": "Round trip with Ryanair, 18 January 2027 – 22 January 2027: 54% below the usual €138.",
+      "paragraphs": [
+        "Ryanair has a round trip from Thessaloniki to Rome for €64, about 54% less than the usual €138.",
+        "Outbound: 18 January 2027. Return: 22 January 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97
+    },
+    {
+      "code": "FCO",
+      "names": [
+        "Ρώμη",
+        "Rom",
+        "Rome",
+        "Roma",
+        "Rome"
+      ],
+      "group": "europe",
+      "lat": 41.8,
+      "lon": 12.25
+    }
+  ]
+}

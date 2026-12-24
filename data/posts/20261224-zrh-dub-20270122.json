@@ -1,0 +1,92 @@
+{
+  "id": "20261224-zrh-dub-20270122",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "ZRH-DUB-20270122",
+    "origin": "ZRH",
+    "destination": "DUB",
+    "airline": "EI",
+    "depart": "2027-01-22",
+    "return_date": "2027-01-26",
+    "price_eur": 92,
+    "typical_eur": 162,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/ZRH2201DUB26011?t=EI18006492001800654300000145ZRHDUB18009465001800959100000150DUBZRH_41a200dd56856e1add9c96a99332511f_8103&search_date=22122026&expected_price_uuid=01a29f27-6413-8031-2ff7-5d2b50d1bb58&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DJl0LVPSSXNpbkHsa-jq2Q&expected_price_source=share&expected_price_currency=eur&expected_price=92&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Ζυρίχη – Δουβλίνο από 92 € με επιστροφή",
+      "summary": "Με επιστροφή με EI, 22 Ιανουαρίου 2027 – 26 Ιανουαρίου 2027: 43% κάτω από τη συνήθη τιμή των 162 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Ζυρίχη προς Δουβλίνο με EI στα 92 €, περίπου 43% φθηνότερα από τα συνήθη 162 €.",
+        "Αναχώρηση: 22 Ιανουαρίου 2027. Επιστροφή: 26 Ιανουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Zürich – Dublin ab 92 € hin und zurück",
+      "summary": "Hin- und Rückflug mit EI, 22. Januar 2027 – 26. Januar 2027: 43 % unter dem üblichen Preis von 162 €.",
+      "paragraphs": [
+        "Mit EI von Zürich nach Dublin und zurück für 92 € – rund 43 % günstiger als die üblichen 162 €.",
+        "Hinflug: 22. Januar 2027. Rückflug: 26. Januar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Zurich – Dublin dès 92 € aller-retour",
+      "summary": "Aller-retour avec EI, 22 janvier 2027 – 26 janvier 2027 : 43 % sous le prix habituel de 162 €.",
+      "paragraphs": [
+        "Un aller-retour Zurich – Dublin avec EI à 92 €, environ 43 % de moins que les 162 € habituels.",
+        "Aller : 22 janvier 2027. Retour : 26 janvier 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Zurigo – Dublino da 92 € andata e ritorno",
+      "summary": "Andata e ritorno con EI, 22 gennaio 2027 – 26 gennaio 2027: 43% in meno del solito prezzo di 162 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Zurigo – Dublino con EI a 92 €, circa il 43% in meno dei soliti 162 €.",
+        "Andata: 22 gennaio 2027. Ritorno: 26 gennaio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Zurich to Dublin from €92 return",
+      "summary": "Round trip with EI, 22 January 2027 – 26 January 2027: 43% below the usual €162.",
+      "paragraphs": [
+        "EI has a round trip from Zurich to Dublin for €92, about 43% less than the usual €162.",
+        "Outbound: 22 January 2027. Return: 26 January 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ZRH",
+      "names": [
+        "Ζυρίχη",
+        "Zürich",
+        "Zurich",
+        "Zurigo",
+        "Zurich"
+      ],
+      "group": "ch",
+      "lat": 47.46,
+      "lon": 8.55
+    },
+    {
+      "code": "DUB",
+      "names": [
+        "Δουβλίνο",
+        "Dublin",
+        "Dublin",
+        "Dublino",
+        "Dublin"
+      ],
+      "group": "europe",
+      "lat": 53.349905,
+      "lon": -6.260267
+    }
+  ]
+}

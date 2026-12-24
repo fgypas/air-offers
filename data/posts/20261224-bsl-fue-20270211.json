@@ -1,0 +1,92 @@
+{
+  "id": "20261224-bsl-fue-20270211",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-FUE-20270211",
+    "origin": "BSL",
+    "destination": "FUE",
+    "airline": "easyJet",
+    "depart": "2027-02-11",
+    "return_date": "2027-02-18",
+    "price_eur": 103,
+    "typical_eur": 271,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/BSL1102FUE18021?t=U218023454001802357700000265BSLFUE18029652001802983800000250FUEBSL_ab40c5fb5f2ca8c768c202d1c2fc2234_9117&search_date=22122026&expected_price_uuid=01a29c59-855b-8030-2d2b-d5588283fbce&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-E9xHtcnScpynSJgoBOXhQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=103&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Puerto del Rosario από 103 € με επιστροφή",
+      "summary": "Με επιστροφή με easyJet, 11 Φεβρουαρίου 2027 – 18 Φεβρουαρίου 2027: 62% κάτω από τη συνήθη τιμή των 271 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Βασιλεία προς Puerto del Rosario με easyJet στα 103 €, περίπου 62% φθηνότερα από τα συνήθη 271 €.",
+        "Αναχώρηση: 11 Φεβρουαρίου 2027. Επιστροφή: 18 Φεβρουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Basel – Fuerteventura ab 103 € hin und zurück",
+      "summary": "Hin- und Rückflug mit easyJet, 11. Februar 2027 – 18. Februar 2027: 62 % unter dem üblichen Preis von 271 €.",
+      "paragraphs": [
+        "Mit easyJet von Basel nach Fuerteventura und zurück für 103 € – rund 62 % günstiger als die üblichen 271 €.",
+        "Hinflug: 11. Februar 2027. Rückflug: 18. Februar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Fuerteventura dès 103 € aller-retour",
+      "summary": "Aller-retour avec easyJet, 11 février 2027 – 18 février 2027 : 62 % sous le prix habituel de 271 €.",
+      "paragraphs": [
+        "Un aller-retour Bâle – Fuerteventura avec easyJet à 103 €, environ 62 % de moins que les 271 € habituels.",
+        "Aller : 11 février 2027. Retour : 18 février 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Fuerteventura da 103 € andata e ritorno",
+      "summary": "Andata e ritorno con easyJet, 11 febbraio 2027 – 18 febbraio 2027: 62% in meno del solito prezzo di 271 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Basilea – Fuerteventura con easyJet a 103 €, circa il 62% in meno dei soliti 271 €.",
+        "Andata: 11 febbraio 2027. Ritorno: 18 febbraio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Basel to Puerto del Rosario from €103 return",
+      "summary": "Round trip with easyJet, 11 February 2027 – 18 February 2027: 62% below the usual €271.",
+      "paragraphs": [
+        "easyJet has a round trip from Basel to Puerto del Rosario for €103, about 62% less than the usual €271.",
+        "Outbound: 11 February 2027. Return: 18 February 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53
+    },
+    {
+      "code": "FUE",
+      "names": [
+        "Puerto del Rosario",
+        "Fuerteventura",
+        "Fuerteventura",
+        "Fuerteventura",
+        "Puerto del Rosario"
+      ],
+      "group": "europe",
+      "lat": 28.500476,
+      "lon": -13.862747
+    }
+  ]
+}

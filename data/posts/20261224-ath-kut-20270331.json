@@ -1,0 +1,92 @@
+{
+  "id": "20261224-ath-kut-20270331",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "ATH-KUT-20270331",
+    "origin": "ATH",
+    "destination": "KUT",
+    "airline": "Wizz Air",
+    "depart": "2027-03-31",
+    "return_date": "2027-04-07",
+    "price_eur": 70,
+    "typical_eur": 137,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/ATH3103KUT07041?t=W618064821001806495000000155ATHKUT18070776001807084500000175KUTATH_d2d0c64b3fd151d0bd1782541d429519_6180&search_date=22122026&expected_price_uuid=01a29e40-daec-8031-2731-beb122996194&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lkLeC_teyFGACaKBXudOMg&expected_price_source=share&expected_price_currency=eur&expected_price=70&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Αθήνα – Κουτάισι από 70 € με επιστροφή",
+      "summary": "Με επιστροφή με Wizz Air, 31 Μαρτίου 2027 – 7 Απριλίου 2027: 49% κάτω από τη συνήθη τιμή των 137 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Αθήνα προς Κουτάισι με Wizz Air στα 70 €, περίπου 49% φθηνότερα από τα συνήθη 137 €.",
+        "Αναχώρηση: 31 Μαρτίου 2027. Επιστροφή: 7 Απριλίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Athen – Kutaissi ab 70 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Wizz Air, 31. März 2027 – 7. April 2027: 49 % unter dem üblichen Preis von 137 €.",
+      "paragraphs": [
+        "Mit Wizz Air von Athen nach Kutaissi und zurück für 70 € – rund 49 % günstiger als die üblichen 137 €.",
+        "Hinflug: 31. März 2027. Rückflug: 7. April 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Athènes – Koutaïssi dès 70 € aller-retour",
+      "summary": "Aller-retour avec Wizz Air, 31 mars 2027 – 7 avril 2027 : 49 % sous le prix habituel de 137 €.",
+      "paragraphs": [
+        "Un aller-retour Athènes – Koutaïssi avec Wizz Air à 70 €, environ 49 % de moins que les 137 € habituels.",
+        "Aller : 31 mars 2027. Retour : 7 avril 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Atene – Kutaisi da 70 € andata e ritorno",
+      "summary": "Andata e ritorno con Wizz Air, 31 marzo 2027 – 7 aprile 2027: 49% in meno del solito prezzo di 137 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Atene – Kutaisi con Wizz Air a 70 €, circa il 49% in meno dei soliti 137 €.",
+        "Andata: 31 marzo 2027. Ritorno: 7 aprile 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Athens to Kutaisi from €70 return",
+      "summary": "Round trip with Wizz Air, 31 March 2027 – 7 April 2027: 49% below the usual €137.",
+      "paragraphs": [
+        "Wizz Air has a round trip from Athens to Kutaisi for €70, about 49% less than the usual €137.",
+        "Outbound: 31 March 2027. Return: 7 April 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ATH",
+      "names": [
+        "Αθήνα",
+        "Athen",
+        "Athènes",
+        "Atene",
+        "Athens"
+      ],
+      "group": "gr",
+      "lat": 37.94,
+      "lon": 23.94
+    },
+    {
+      "code": "KUT",
+      "names": [
+        "Κουτάισι",
+        "Kutaissi",
+        "Koutaïssi",
+        "Kutaisi",
+        "Kutaisi"
+      ],
+      "group": "europe",
+      "lat": 42.266343,
+      "lon": 42.718059
+    }
+  ]
+}

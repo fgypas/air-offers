@@ -1,0 +1,92 @@
+{
+  "id": "20261224-cdg-gva-20270311",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "CDG-GVA-20270311",
+    "origin": "CDG",
+    "destination": "GVA",
+    "airline": "easyJet",
+    "depart": "2027-03-11",
+    "return_date": "2027-03-12",
+    "price_eur": 83,
+    "typical_eur": 144,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/PAR1103GVA12031?t=U218047985001804802400000065ORYGVA18048780001804882200000070GVAORY_04b831b24656f0c98b4a985c3db68f85_7384&search_date=18122026&expected_price_uuid=01a287bf-7657-8031-255d-1549282b4e8a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NoJwZ2azyikxcPe0Po-WWQ&expected_price_source=share&expected_price_currency=eur&expected_price=83&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Παρίσι – Γενεύη από 83 € με επιστροφή",
+      "summary": "Με επιστροφή με easyJet, 11 Μαρτίου 2027 – 12 Μαρτίου 2027: 42% κάτω από τη συνήθη τιμή των 144 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Παρίσι προς Γενεύη με easyJet στα 83 €, περίπου 42% φθηνότερα από τα συνήθη 144 €.",
+        "Αναχώρηση: 11 Μαρτίου 2027. Επιστροφή: 12 Μαρτίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Paris – Genf ab 83 € hin und zurück",
+      "summary": "Hin- und Rückflug mit easyJet, 11. März 2027 – 12. März 2027: 42 % unter dem üblichen Preis von 144 €.",
+      "paragraphs": [
+        "Mit easyJet von Paris nach Genf und zurück für 83 € – rund 42 % günstiger als die üblichen 144 €.",
+        "Hinflug: 11. März 2027. Rückflug: 12. März 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Paris – Genève dès 83 € aller-retour",
+      "summary": "Aller-retour avec easyJet, 11 mars 2027 – 12 mars 2027 : 42 % sous le prix habituel de 144 €.",
+      "paragraphs": [
+        "Un aller-retour Paris – Genève avec easyJet à 83 €, environ 42 % de moins que les 144 € habituels.",
+        "Aller : 11 mars 2027. Retour : 12 mars 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Parigi – Ginevra da 83 € andata e ritorno",
+      "summary": "Andata e ritorno con easyJet, 11 marzo 2027 – 12 marzo 2027: 42% in meno del solito prezzo di 144 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Parigi – Ginevra con easyJet a 83 €, circa il 42% in meno dei soliti 144 €.",
+        "Andata: 11 marzo 2027. Ritorno: 12 marzo 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Paris to Geneva from €83 return",
+      "summary": "Round trip with easyJet, 11 March 2027 – 12 March 2027: 42% below the usual €144.",
+      "paragraphs": [
+        "easyJet has a round trip from Paris to Geneva for €83, about 42% less than the usual €144.",
+        "Outbound: 11 March 2027. Return: 12 March 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "CDG",
+      "names": [
+        "Παρίσι",
+        "Paris",
+        "Paris",
+        "Parigi",
+        "Paris"
+      ],
+      "group": "europe",
+      "lat": 49.01,
+      "lon": 2.55
+    },
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11
+    }
+  ]
+}
