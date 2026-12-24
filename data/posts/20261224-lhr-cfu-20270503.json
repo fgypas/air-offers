@@ -1,0 +1,64 @@
+{
+  "id": "20261224-lhr-cfu-20270503",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "LHR-CFU-20270503",
+    "origin": "LHR",
+    "destination": "CFU",
+    "airline": "British Airways",
+    "depart": "2027-05-03",
+    "return_date": "2027-05-06",
+    "price_eur": 127,
+    "typical_eur": 275,
+    "stops": 0,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Λονδίνο – Κέρκυρα από 127 € με επιστροφή",
+      "summary": "Με επιστροφή με British Airways, 3 Μαΐου 2027 – 6 Μαΐου 2027: 54% κάτω από τη συνήθη τιμή των 275 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Λονδίνο προς Κέρκυρα με British Airways στα 127 €, περίπου 54% φθηνότερα από τα συνήθη 275 €.",
+        "Αναχώρηση: 3 Μαΐου 2027. Επιστροφή: 6 Μαΐου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "London – Korfu ab 127 € hin und zurück",
+      "summary": "Hin- und Rückflug mit British Airways, 3. Mai 2027 – 6. Mai 2027: 54 % unter dem üblichen Preis von 275 €.",
+      "paragraphs": [
+        "Mit British Airways von London nach Korfu und zurück für 127 € – rund 54 % günstiger als die üblichen 275 €.",
+        "Hinflug: 3. Mai 2027. Rückflug: 6. Mai 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Londres – Corfou dès 127 € aller-retour",
+      "summary": "Aller-retour avec British Airways, 3 mai 2027 – 6 mai 2027 : 54 % sous le prix habituel de 275 €.",
+      "paragraphs": [
+        "Un aller-retour Londres – Corfou avec British Airways à 127 €, environ 54 % de moins que les 275 € habituels.",
+        "Aller : 3 mai 2027. Retour : 6 mai 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Londra – Corfù da 127 € andata e ritorno",
+      "summary": "Andata e ritorno con British Airways, 3 maggio 2027 – 6 maggio 2027: 54% in meno del solito prezzo di 275 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Londra – Corfù con British Airways a 127 €, circa il 54% in meno dei soliti 275 €.",
+        "Andata: 3 maggio 2027. Ritorno: 6 maggio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "London to Corfu from €127 return",
+      "summary": "Round trip with British Airways, 3 May 2027 – 6 May 2027: 54% below the usual €275.",
+      "paragraphs": [
+        "British Airways has a round trip from London to Corfu for €127, about 54% less than the usual €275.",
+        "Outbound: 3 May 2027. Return: 6 May 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}

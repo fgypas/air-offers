@@ -1,0 +1,64 @@
+{
+  "id": "20261224-bsl-lca-20270525",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-LCA-20270525",
+    "origin": "BSL",
+    "destination": "LCA",
+    "airline": "Helvetic Airways",
+    "depart": "2027-05-25",
+    "return_date": "2027-06-07",
+    "price_eur": 149,
+    "typical_eur": 322,
+    "stops": 0,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Λάρνακα από 149 € με επιστροφή",
+      "summary": "Με επιστροφή με Helvetic Airways, 25 Μαΐου 2027 – 7 Ιουνίου 2027: 54% κάτω από τη συνήθη τιμή των 322 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Βασιλεία προς Λάρνακα με Helvetic Airways στα 149 €, περίπου 54% φθηνότερα από τα συνήθη 322 €.",
+        "Αναχώρηση: 25 Μαΐου 2027. Επιστροφή: 7 Ιουνίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Basel – Larnaka ab 149 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Helvetic Airways, 25. Mai 2027 – 7. Juni 2027: 54 % unter dem üblichen Preis von 322 €.",
+      "paragraphs": [
+        "Mit Helvetic Airways von Basel nach Larnaka und zurück für 149 € – rund 54 % günstiger als die üblichen 322 €.",
+        "Hinflug: 25. Mai 2027. Rückflug: 7. Juni 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Larnaca dès 149 € aller-retour",
+      "summary": "Aller-retour avec Helvetic Airways, 25 mai 2027 – 7 juin 2027 : 54 % sous le prix habituel de 322 €.",
+      "paragraphs": [
+        "Un aller-retour Bâle – Larnaca avec Helvetic Airways à 149 €, environ 54 % de moins que les 322 € habituels.",
+        "Aller : 25 mai 2027. Retour : 7 juin 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Larnaca da 149 € andata e ritorno",
+      "summary": "Andata e ritorno con Helvetic Airways, 25 maggio 2027 – 7 giugno 2027: 54% in meno del solito prezzo di 322 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Basilea – Larnaca con Helvetic Airways a 149 €, circa il 54% in meno dei soliti 322 €.",
+        "Andata: 25 maggio 2027. Ritorno: 7 giugno 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Basel to Larnaca from €149 return",
+      "summary": "Round trip with Helvetic Airways, 25 May 2027 – 7 June 2027: 54% below the usual €322.",
+      "paragraphs": [
+        "Helvetic Airways has a round trip from Basel to Larnaca for €149, about 54% less than the usual €322.",
+        "Outbound: 25 May 2027. Return: 7 June 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}

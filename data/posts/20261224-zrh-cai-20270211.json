@@ -1,0 +1,64 @@
+{
+  "id": "20261224-zrh-cai-20270211",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "ZRH-CAI-20270211",
+    "origin": "ZRH",
+    "destination": "CAI",
+    "airline": "Aegean Airlines",
+    "depart": "2027-02-11",
+    "return_date": "2027-02-23",
+    "price_eur": 153,
+    "typical_eur": 337,
+    "stops": 0,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Ζυρίχη – Κάιρο από 153 € με επιστροφή",
+      "summary": "Με επιστροφή με Aegean Airlines, 11 Φεβρουαρίου 2027 – 23 Φεβρουαρίου 2027: 55% κάτω από τη συνήθη τιμή των 337 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Ζυρίχη προς Κάιρο με Aegean Airlines στα 153 €, περίπου 55% φθηνότερα από τα συνήθη 337 €.",
+        "Αναχώρηση: 11 Φεβρουαρίου 2027. Επιστροφή: 23 Φεβρουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Zürich – Kairo ab 153 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Aegean Airlines, 11. Februar 2027 – 23. Februar 2027: 55 % unter dem üblichen Preis von 337 €.",
+      "paragraphs": [
+        "Mit Aegean Airlines von Zürich nach Kairo und zurück für 153 € – rund 55 % günstiger als die üblichen 337 €.",
+        "Hinflug: 11. Februar 2027. Rückflug: 23. Februar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Zurich – Le Caire dès 153 € aller-retour",
+      "summary": "Aller-retour avec Aegean Airlines, 11 février 2027 – 23 février 2027 : 55 % sous le prix habituel de 337 €.",
+      "paragraphs": [
+        "Un aller-retour Zurich – Le Caire avec Aegean Airlines à 153 €, environ 55 % de moins que les 337 € habituels.",
+        "Aller : 11 février 2027. Retour : 23 février 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Zurigo – Il Cairo da 153 € andata e ritorno",
+      "summary": "Andata e ritorno con Aegean Airlines, 11 febbraio 2027 – 23 febbraio 2027: 55% in meno del solito prezzo di 337 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Zurigo – Il Cairo con Aegean Airlines a 153 €, circa il 55% in meno dei soliti 337 €.",
+        "Andata: 11 febbraio 2027. Ritorno: 23 febbraio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Zurich to Cairo from €153 return",
+      "summary": "Round trip with Aegean Airlines, 11 February 2027 – 23 February 2027: 55% below the usual €337.",
+      "paragraphs": [
+        "Aegean Airlines has a round trip from Zurich to Cairo for €153, about 55% less than the usual €337.",
+        "Outbound: 11 February 2027. Return: 23 February 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}

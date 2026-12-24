@@ -1,0 +1,64 @@
+{
+  "id": "20261224-skg-chq-20270227",
+  "written_on": "2026-12-24",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-CHQ-20270227",
+    "origin": "SKG",
+    "destination": "CHQ",
+    "airline": "Aegean Airlines",
+    "depart": "2027-02-27",
+    "return_date": "2027-03-03",
+    "price_eur": 50,
+    "typical_eur": 106,
+    "stops": 0,
+    "booking_url": null
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Χανιά από 50 € με επιστροφή",
+      "summary": "Με επιστροφή με Aegean Airlines, 27 Φεβρουαρίου 2027 – 3 Μαρτίου 2027: 53% κάτω από τη συνήθη τιμή των 106 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Θεσσαλονίκη προς Χανιά με Aegean Airlines στα 50 €, περίπου 53% φθηνότερα από τα συνήθη 106 €.",
+        "Αναχώρηση: 27 Φεβρουαρίου 2027. Επιστροφή: 3 Μαρτίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Chania ab 50 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Aegean Airlines, 27. Februar 2027 – 3. März 2027: 53 % unter dem üblichen Preis von 106 €.",
+      "paragraphs": [
+        "Mit Aegean Airlines von Thessaloniki nach Chania und zurück für 50 € – rund 53 % günstiger als die üblichen 106 €.",
+        "Hinflug: 27. Februar 2027. Rückflug: 3. März 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – La Canée dès 50 € aller-retour",
+      "summary": "Aller-retour avec Aegean Airlines, 27 février 2027 – 3 mars 2027 : 53 % sous le prix habituel de 106 €.",
+      "paragraphs": [
+        "Un aller-retour Thessalonique – La Canée avec Aegean Airlines à 50 €, environ 53 % de moins que les 106 € habituels.",
+        "Aller : 27 février 2027. Retour : 3 mars 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Chania da 50 € andata e ritorno",
+      "summary": "Andata e ritorno con Aegean Airlines, 27 febbraio 2027 – 3 marzo 2027: 53% in meno del solito prezzo di 106 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Salonicco – Chania con Aegean Airlines a 50 €, circa il 53% in meno dei soliti 106 €.",
+        "Andata: 27 febbraio 2027. Ritorno: 3 marzo 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki to Chania from €50 return",
+      "summary": "Round trip with Aegean Airlines, 27 February 2027 – 3 March 2027: 53% below the usual €106.",
+      "paragraphs": [
+        "Aegean Airlines has a round trip from Thessaloniki to Chania for €50, about 53% less than the usual €106.",
+        "Outbound: 27 February 2027. Return: 3 March 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  }
+}
