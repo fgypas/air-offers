@@ -57,6 +57,9 @@ sample fares are used and the site shows a "sample" banner. A full fetch takes a
   `assets/` need no cache handling. New asset links must use `{v}` too.
 - Booking links carry the Travelpayouts marker and `rel="nofollow sponsored noopener"`.
 - The Travelpayouts Drive script (`TRAVELPAYOUTS_SCRIPT`) stays in the `<head>` of every page.
+- Google AdSense (`ADSENSE_SCRIPT`, Auto ads) is in the `<head>` of every page, and `ads.txt`
+  is written at the root. Ads must never imitate booking buttons or sit inside fare cards. The
+  About page's privacy and "how the site is paid for" sections must stay accurate about both.
 
 ## Checking a change
 

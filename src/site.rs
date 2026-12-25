@@ -29,6 +29,14 @@ pub fn site_url() -> &'static str {
 
 /// The Travelpayouts site script, as their account gives it: it verifies the site and
 /// tracks affiliate links. Goes into every page's <head>.
+/// Google AdSense, publisher ca-pub-5441764367815214. Ads are placed by Auto ads, set up in
+/// the AdSense dashboard, which also runs the consent message for EU, UK and Swiss visitors.
+const ADSENSE_SCRIPT: &str = r#"<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5441764367815214"
+     crossorigin="anonymous"></script>"#;
+
+/// ads.txt: declares Google as authorised to sell ads on the site.
+const ADS_TXT: &str = "google.com, pub-5441764367815214, DIRECT, f08c47fec0942fa0\n";
+
 const TRAVELPAYOUTS_SCRIPT: &str = r#"<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
   (function () {
       var script = document.createElement("script");
@@ -78,6 +86,7 @@ pub fn build(fares: &FareSet, all_posts: &[Post], history: &History, out: &Path)
         out.join("robots.txt"),
         format!("User-agent: *\nAllow: /\nSitemap: {}/sitemap.xml\n", site_url()),
     )?;
+    fs::write(out.join("ads.txt"), ADS_TXT)?;
     // Not a Jekyll site: serve the files as they are.
     fs::write(out.join(".nojekyll"), "")?;
     write_finder_data(fares, out)?;
@@ -218,6 +227,7 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
 <meta property="og:locale" content="{locale}">
 <link rel="stylesheet" href="{root}assets/style.css?v={v}">
 {TRAVELPAYOUTS_SCRIPT}
+{ADSENSE_SCRIPT}
 </head>
 <body>
 <header class="top">
@@ -545,6 +555,7 @@ fn language_chooser() -> String {
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css?v={v}">
 {TRAVELPAYOUTS_SCRIPT}
+{ADSENSE_SCRIPT}
 <script>
   (function () {{
     var langs = ["el", "de", "fr", "it", "en"];
@@ -614,6 +625,7 @@ fn not_found_page() -> String {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>404 · Air Offers</title>
 {TRAVELPAYOUTS_SCRIPT}
+{ADSENSE_SCRIPT}
 <style>body{{font-family:system-ui,sans-serif;color:#14213d;background:#f6f8fb;text-align:center;padding:4rem 1rem}}a{{color:#0d5eaf}}b{{color:#d52b1e}}</style>
 </head>
 <body>
