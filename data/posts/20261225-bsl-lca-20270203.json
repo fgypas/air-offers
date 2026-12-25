@@ -1,0 +1,94 @@
+{
+  "id": "20261225-bsl-lca-20270203",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-LCA-20270203",
+    "origin": "BSL",
+    "destination": "LCA",
+    "airline": "Wizz Air",
+    "depart": "2027-02-03",
+    "return_date": "2027-02-14",
+    "price_eur": 125,
+    "typical_eur": 219,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/BSL0302LCA14021?t=W418016407001801732800001475BSLOTPLCA18025998001802704200001800LCAOTPBSL_4edf849bea7dd54750feabbfde2eeb9a_10959&search_date=24122026&expected_price_uuid=01a2a829-2ba1-8031-2b2b-233cf4dae404&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MN75xT5fWBjtn5bBHYEnMg&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=125&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Λάρνακα με επιστροφή μόνο 125 €",
+      "summary": "Ταξίδι 11 νύχτες με την Wizz Air, 3 – 14 Φεβ 2027: 125 € αντί για τα συνηθισμένα 219 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Βασιλεία – Λάρνακα με την Wizz Air στα 125 €. Συνήθως η διαδρομή κοστίζει γύρω στα 219 €, άρα είναι 43% φθηνότερα.",
+        "Αναχώρηση την Τετάρτη 3 Φεβρουαρίου 2027 και επιστροφή την Κυριακή 14 Φεβρουαρίου 2027 – 11 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Basel – Larnaka retour für nur 125 €",
+      "summary": "11 Nächte unterwegs mit Wizz Air, 3. – 14. Feb. 2027: 125 € statt der üblichen 219 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Basel nach Larnaka mit Wizz Air für 125 € gefunden. Normalerweise kostet die Strecke rund 219 € – das sind 43 % weniger.",
+        "Hinflug am Mittwoch, 3. Februar 2027, Rückflug am Sonntag, 14. Februar 2027 – 11 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Larnaca aller-retour pour seulement 125 €",
+      "summary": "Un voyage de 11 nuits avec Wizz Air, 3 – 14 févr. 2027 : 125 € au lieu des 219 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Bâle – Larnaca avec Wizz Air à 125 €. D’habitude, cette ligne coûte environ 219 € : c’est 43 % de moins.",
+        "Départ le mercredi 3 février 2027, retour le dimanche 14 février 2027 – 11 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Larnaca andata e ritorno a soli 125 €",
+      "summary": "Un viaggio di 11 notti con Wizz Air, 3 – 14 feb 2027: 125 € invece dei soliti 219 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Basilea – Larnaca con Wizz Air a 125 €. Di solito la tratta costa circa 219 €: il 43% in meno.",
+        "Partenza mercoledì 3 febbraio 2027, ritorno domenica 14 febbraio 2027 – 11 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Basel to Larnaca and back for just €125",
+      "summary": "11 nights away with Wizz Air, 3 – 14 Feb 2027: €125 instead of the usual €219.",
+      "paragraphs": [
+        "We found a round trip from Basel to Larnaca with Wizz Air for €125. This route usually costs around €219, so that's 43% less.",
+        "You'd fly out on Wednesday 3 February 2027 and come back on Sunday 14 February 2027 – 11 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "LCA",
+      "names": [
+        "Λάρνακα",
+        "Larnaka",
+        "Larnaca",
+        "Larnaca",
+        "Larnaca"
+      ],
+      "group": "europe",
+      "lat": 34.88,
+      "lon": 33.62,
+      "country": "CY"
+    }
+  ]
+}

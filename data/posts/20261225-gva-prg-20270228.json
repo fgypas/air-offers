@@ -1,0 +1,94 @@
+{
+  "id": "20261225-gva-prg-20270228",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-PRG-20270228",
+    "origin": "GVA",
+    "destination": "PRG",
+    "airline": "easyJet",
+    "depart": "2027-02-28",
+    "return_date": "2027-03-07",
+    "price_eur": 108,
+    "typical_eur": 177,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/GVA2802PRG07031?t=W918038283001803834000000095GVAPRG18044610001804498500000625PRGLGWLTNGVA_7a268615324dada32f847b0585d8a414_9486&search_date=23122026&expected_price_uuid=01a2a2fe-5a55-8030-6d74-0153f5180bf5&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cc9WYgoXkMIPjbmlp1onnQ&expected_price_source=share&expected_price_currency=eur&expected_price=108&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Φθηνές πτήσεις Γενεύη – Πράγα από 108 €",
+      "summary": "Ταξίδι 7 νύχτες με την easyJet, 28 Φεβ – 7 Μαρ 2027: 108 € αντί για τα συνηθισμένα 177 €.",
+      "paragraphs": [
+        "Η διαδρομή Γενεύη – Πράγα κοστίζει συνήθως γύρω στα 177 €. Αυτή τη στιγμή η easyJet έχει εισιτήριο με επιστροφή στα 108 € – 39% λιγότερο.",
+        "Αναχώρηση την Κυριακή 28 Φεβρουαρίου 2027 και επιστροφή την Κυριακή 7 Μαρτίου 2027 – 7 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Günstig von Genf nach Prag: ab 108 €",
+      "summary": "7 Nächte unterwegs mit easyJet, 28. Feb. – 7. März 2027: 108 € statt der üblichen 177 €.",
+      "paragraphs": [
+        "Die Strecke Genf – Prag kostet meist um die 177 €. Gerade bietet easyJet einen Hin- und Rückflug für 108 € an – 39 % günstiger.",
+        "Hinflug am Sonntag, 28. Februar 2027, Rückflug am Sonntag, 7. März 2027 – 7 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Vols pas chers Genève – Prague dès 108 €",
+      "summary": "Un voyage de 7 nuits avec easyJet, 28 févr. – 7 mars 2027 : 108 € au lieu des 177 € habituels.",
+      "paragraphs": [
+        "La ligne Genève – Prague coûte généralement autour de 177 €. En ce moment, easyJet propose un aller-retour à 108 €, soit 39 % de moins.",
+        "Départ le dimanche 28 février 2027, retour le dimanche 7 mars 2027 – 7 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Voli economici Ginevra – Praga da 108 €",
+      "summary": "Un viaggio di 7 notti con easyJet, 28 feb – 7 mar 2027: 108 € invece dei soliti 177 €.",
+      "paragraphs": [
+        "La tratta Ginevra – Praga costa in genere intorno ai 177 €. In questo momento easyJet offre un volo di andata e ritorno a 108 €, il 39% in meno.",
+        "Partenza domenica 28 febbraio 2027, ritorno domenica 7 marzo 2027 – 7 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Cheap flights from Geneva to Prague from €108",
+      "summary": "7 nights away with easyJet, 28 Feb – 7 Mar 2027: €108 instead of the usual €177.",
+      "paragraphs": [
+        "Flights between Geneva and Prague usually cost around €177. Right now easyJet has a round trip for €108 – 39% less.",
+        "You'd fly out on Sunday 28 February 2027 and come back on Sunday 7 March 2027 – 7 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "PRG",
+      "names": [
+        "Πράγα",
+        "Prag",
+        "Prague",
+        "Praga",
+        "Prague"
+      ],
+      "group": "europe",
+      "lat": 50.1,
+      "lon": 14.26,
+      "country": "CZ"
+    }
+  ]
+}

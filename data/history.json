@@ -5035,7 +5035,7 @@
       },
       {
         "date": "2026-12-25",
-        "median_eur": 272
+        "median_eur": 279
       }
     ],
     "SKG-BER": [
@@ -5514,6 +5514,12 @@
       {
         "date": "2026-12-25",
         "median_eur": 219
+      }
+    ],
+    "SKG-OMS": [
+      {
+        "date": "2026-12-25",
+        "median_eur": 1354
       }
     ],
     "SKG-OPO": [
@@ -7249,7 +7255,7 @@
       },
       {
         "date": "2026-12-25",
-        "median_eur": 164
+        "median_eur": 169
       }
     ],
     "ZRH-RVN": [
