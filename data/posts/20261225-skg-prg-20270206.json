@@ -1,0 +1,94 @@
+{
+  "id": "20261225-skg-prg-20270206",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-PRG-20270206",
+    "origin": "SKG",
+    "destination": "PRG",
+    "airline": "Wizz Air",
+    "depart": "2027-02-06",
+    "return_date": "2027-02-08",
+    "price_eur": 124,
+    "typical_eur": 195,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/SKG0602PRG08021?t=W618019071001801943700000670SKGBUDPRG18020727001802094000000295PRGBUDSKG_c09db7cfa2d5b53ab0fae0bc7d041111_10896&search_date=23122026&expected_price_uuid=01a2a2ff-c672-8031-6a92-b45c12da734b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=t3cEANb2MIqKkIon8F1khQ&expected_price_source=share&expected_price_currency=eur&expected_price=124&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Πράγα με επιστροφή μόνο 124 €",
+      "summary": "Ένα μεγάλο Σαββατοκύριακο με την Wizz Air, 6 – 8 Φεβ 2027: 124 € αντί για τα συνηθισμένα 195 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Θεσσαλονίκη – Πράγα με την Wizz Air στα 124 €. Συνήθως η διαδρομή κοστίζει γύρω στα 195 €, άρα είναι 36% φθηνότερα.",
+        "Αναχώρηση το Σάββατο 6 Φεβρουαρίου 2027 και επιστροφή την Δευτέρα 8 Φεβρουαρίου 2027 – 2 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Prag retour für nur 124 €",
+      "summary": "Ein verlängertes Wochenende mit Wizz Air, 6. – 8. Feb. 2027: 124 € statt der üblichen 195 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Thessaloniki nach Prag mit Wizz Air für 124 € gefunden. Normalerweise kostet die Strecke rund 195 € – das sind 36 % weniger.",
+        "Hinflug am Samstag, 6. Februar 2027, Rückflug am Montag, 8. Februar 2027 – 2 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Prague aller-retour pour seulement 124 €",
+      "summary": "Un week-end prolongé avec Wizz Air, 6 – 8 févr. 2027 : 124 € au lieu des 195 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Thessalonique – Prague avec Wizz Air à 124 €. D’habitude, cette ligne coûte environ 195 € : c’est 36 % de moins.",
+        "Départ le samedi 6 février 2027, retour le lundi 8 février 2027 – 2 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Praga andata e ritorno a soli 124 €",
+      "summary": "Un weekend lungo con Wizz Air, 6 – 8 feb 2027: 124 € invece dei soliti 195 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Salonicco – Praga con Wizz Air a 124 €. Di solito la tratta costa circa 195 €: il 36% in meno.",
+        "Partenza sabato 6 febbraio 2027, ritorno lunedì 8 febbraio 2027 – 2 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki to Prague and back for just €124",
+      "summary": "A long weekend with Wizz Air, 6 – 8 Feb 2027: €124 instead of the usual €195.",
+      "paragraphs": [
+        "We found a round trip from Thessaloniki to Prague with Wizz Air for €124. This route usually costs around €195, so that's 36% less.",
+        "You'd fly out on Saturday 6 February 2027 and come back on Monday 8 February 2027 – 2 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    },
+    {
+      "code": "PRG",
+      "names": [
+        "Πράγα",
+        "Prag",
+        "Prague",
+        "Praga",
+        "Prague"
+      ],
+      "group": "europe",
+      "lat": 50.1,
+      "lon": 14.26,
+      "country": "CZ"
+    }
+  ]
+}

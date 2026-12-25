@@ -1,0 +1,94 @@
+{
+  "id": "20261225-bsl-cph-20270214",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-CPH-20270214",
+    "origin": "BSL",
+    "destination": "CPH",
+    "airline": "easyJet",
+    "depart": "2027-02-14",
+    "return_date": "2027-02-18",
+    "price_eur": 92,
+    "typical_eur": 167,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/BSL1402CPH18021?t=U218026163001802622900000110BSLCPH18029817001802988300000110CPHBSL_fc91af21f6252a8987fb6c339bd7be4b_8163&search_date=24122026&expected_price_uuid=01a2a740-4800-8040-2c81-c4f1be3639e4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ali74P-KdfzBoRtQkUqSdA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=92&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Κοπεγχάγη: 92 € με επιστροφή, 45% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 4 νύχτες με την easyJet, 14 – 18 Φεβ 2027: 92 € αντί για τα συνηθισμένα 167 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για χειμώνα, αυτή η τιμή αξίζει μια ματιά: Βασιλεία – Κοπεγχάγη και πίσω με 92 €, ενώ συνήθως κοστίζει περίπου 167 €.",
+        "Αναχώρηση την Κυριακή 14 Φεβρουαρίου 2027 και επιστροφή την Πέμπτη 18 Φεβρουαρίου 2027 – 4 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Basel – Kopenhagen: 92 € retour, 45 % unter dem üblichen Preis",
+      "summary": "4 Nächte unterwegs mit easyJet, 14. – 18. Feb. 2027: 92 € statt der üblichen 167 €.",
+      "paragraphs": [
+        "Falls Sie für den Winter eine Reise planen, lohnt sich ein Blick: Basel – Kopenhagen und zurück für 92 €, sonst kostet die Strecke etwa 167 €.",
+        "Hinflug am Sonntag, 14. Februar 2027, Rückflug am Donnerstag, 18. Februar 2027 – 4 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Copenhague : 92 € aller-retour, 45 % sous le prix habituel",
+      "summary": "Un voyage de 4 nuits avec easyJet, 14 – 18 févr. 2027 : 92 € au lieu des 167 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir cet hiver, ce prix mérite un coup d’œil : Bâle – Copenhague aller-retour pour 92 €, alors que la ligne coûte d’habitude environ 167 €.",
+        "Départ le dimanche 14 février 2027, retour le jeudi 18 février 2027 – 4 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Copenaghen: 92 € andata e ritorno, il 45% sotto il solito prezzo",
+      "summary": "Un viaggio di 4 notti con easyJet, 14 – 18 feb 2027: 92 € invece dei soliti 167 €.",
+      "paragraphs": [
+        "Se pensavi di partire quest’inverno, questo prezzo merita un’occhiata: Basilea – Copenaghen andata e ritorno a 92 €, mentre di solito la tratta costa circa 167 €.",
+        "Partenza domenica 14 febbraio 2027, ritorno giovedì 18 febbraio 2027 – 4 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Basel – Copenhagen: €92 return, 45% under the usual price",
+      "summary": "4 nights away with easyJet, 14 – 18 Feb 2027: €92 instead of the usual €167.",
+      "paragraphs": [
+        "If you've been thinking about a trip this winter, this one is worth a look: Basel to Copenhagen and back for €92, when the route usually costs about €167.",
+        "You'd fly out on Sunday 14 February 2027 and come back on Thursday 18 February 2027 – 4 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "CPH",
+      "names": [
+        "Κοπεγχάγη",
+        "Kopenhagen",
+        "Copenhague",
+        "Copenaghen",
+        "Copenhagen"
+      ],
+      "group": "europe",
+      "lat": 55.62,
+      "lon": 12.65,
+      "country": "DK"
+    }
+  ]
+}
