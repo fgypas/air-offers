@@ -49,6 +49,17 @@ const STYLE: &str = include_str!("../assets/style.css");
 const SITE_JS: &str = include_str!("../assets/site.js");
 const FINDER_JS: &str = include_str!("../assets/finder.js");
 
+/// A short fingerprint of the stylesheet and scripts, added to their links, so a page always
+/// loads the versions it was built with rather than an older copy from the browser's cache.
+fn asset_version() -> String {
+    // FNV-1a: stable across builds and Rust versions.
+    let mut h: u32 = 0x811c_9dc5;
+    for b in [STYLE, SITE_JS, FINDER_JS].concat().bytes() {
+        h = (h ^ u32::from(b)).wrapping_mul(0x0100_0193);
+    }
+    format!("{h:08x}")
+}
+
 pub fn build(fares: &FareSet, all_posts: &[Post], history: &History, out: &Path) -> std::io::Result<usize> {
     let posts = all_posts;
     let routes = routes::collect(fares, history);
@@ -160,6 +171,7 @@ fn script_json(value: &serde_json::Value) -> String {
 
 /// The page frame. `rel` is the page's path inside its language folder.
 pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &str, body: &str) -> String {
+    let v = asset_version();
     let root = "../".repeat(rel.matches('/').count() + 1);
     let code = lang.code();
     let site = site_url();
@@ -200,7 +212,7 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
 <meta property="og:description" content="{description}">
 <meta property="og:url" content="{site}/{code}/{rel}">
 <meta property="og:locale" content="{locale}">
-<link rel="stylesheet" href="{root}assets/style.css">
+<link rel="stylesheet" href="{root}assets/style.css?v={v}">
 {TRAVELPAYOUTS_SCRIPT}
 </head>
 <body>
@@ -224,7 +236,7 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
   <p>{footer} · {updated}</p>
   <p class="small">{advisory}</p>
 </footer>
-<script src="{root}assets/site.js"></script>
+<script src="{root}assets/site.js?v={v}"></script>
 </body>
 </html>
 "#,
@@ -402,6 +414,7 @@ fn group_label(lang: Lang, group: Group) -> &'static str {
 }
 
 fn finder_page(lang: Lang, fares: &FareSet) -> String {
+    let v = asset_version();
     // "From": home airports first, by country, then the world airports.
     let mut from = format!(r#"<option value="">{}</option>"#, esc(t(lang, "any_airport")));
     let origin_groups = [
@@ -479,7 +492,7 @@ fn finder_page(lang: Lang, fares: &FareSet) -> String {
 <p id="count" class="muted" aria-live="polite"></p>
 <div id="results" class="cards"></div>
 <script type="application/json" id="finder-data">{data}</script>
-<script src="../assets/finder.js"></script>"#,
+<script src="../assets/finder.js?v={v}"></script>"#,
         title = esc(t(lang, "nav_finder")),
         intro = esc(t(lang, "finder_intro")),
         l_from = esc(t(lang, "from")),
@@ -495,6 +508,7 @@ fn finder_page(lang: Lang, fares: &FareSet) -> String {
 }
 
 fn language_chooser() -> String {
+    let v = asset_version();
     let links: String = Lang::ALL
         .iter()
         .map(|l| {
@@ -514,7 +528,7 @@ fn language_chooser() -> String {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Air Offers</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v={v}">
 {TRAVELPAYOUTS_SCRIPT}
 <script>
   (function () {{
@@ -533,7 +547,7 @@ fn language_chooser() -> String {
 <h1>{choose}</h1>
 <div class="cards">{links}</div>
 </main>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v={v}"></script>
 </body>
 </html>
 "#,
