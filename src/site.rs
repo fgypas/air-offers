@@ -227,6 +227,7 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
 <meta property="og:locale" content="{locale}">
 <link rel="stylesheet" href="{root}assets/style.css?v={v}">
 {TRAVELPAYOUTS_SCRIPT}
+<meta name="google-adsense-account" content="ca-pub-5441764367815214">
 {ADSENSE_SCRIPT}
 </head>
 <body>
@@ -555,6 +556,7 @@ fn language_chooser() -> String {
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css?v={v}">
 {TRAVELPAYOUTS_SCRIPT}
+<meta name="google-adsense-account" content="ca-pub-5441764367815214">
 {ADSENSE_SCRIPT}
 <script>
   (function () {{
@@ -625,6 +627,7 @@ fn not_found_page() -> String {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>404 · Air Offers</title>
 {TRAVELPAYOUTS_SCRIPT}
+<meta name="google-adsense-account" content="ca-pub-5441764367815214">
 {ADSENSE_SCRIPT}
 <style>body{{font-family:system-ui,sans-serif;color:#14213d;background:#f6f8fb;text-align:center;padding:4rem 1rem}}a{{color:#0d5eaf}}b{{color:#d52b1e}}</style>
 </head>
