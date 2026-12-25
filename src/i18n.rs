@@ -215,6 +215,30 @@ pub fn fmt_date(lang: Lang, d: NaiveDate) -> String {
     }
 }
 
+const SHORT_MONTHS: [[&str; 12]; 5] = [
+    ["Ιαν", "Φεβ", "Μαρ", "Απρ", "Μαΐ", "Ιουν", "Ιουλ", "Αυγ", "Σεπ", "Οκτ", "Νοε", "Δεκ"],
+    ["Jan.", "Feb.", "März", "Apr.", "Mai", "Juni", "Juli", "Aug.", "Sept.", "Okt.", "Nov.", "Dez."],
+    ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."],
+    ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"],
+    ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+];
+
+/// A short date range: "14 – 17 Feb 2027", "28 Jan – 3 Feb 2027".
+pub fn fmt_range(lang: Lang, a: NaiveDate, b: NaiveDate) -> String {
+    let m = |d: NaiveDate| SHORT_MONTHS[lang.index()][d.month0() as usize];
+    let day = |d: NaiveDate| match lang {
+        Lang::De => format!("{}.", d.day()),
+        _ => d.day().to_string(),
+    };
+    if a.year() != b.year() {
+        format!("{} {} {} – {} {} {}", day(a), m(a), a.year(), day(b), m(b), b.year())
+    } else if a.month() != b.month() {
+        format!("{} {} – {} {} {}", day(a), m(a), day(b), m(b), b.year())
+    } else {
+        format!("{} – {} {} {}", day(a), day(b), m(b), b.year())
+    }
+}
+
 pub fn fmt_eur(lang: Lang, amount: u32) -> String {
     match lang {
         Lang::En => format!("€{amount}"),

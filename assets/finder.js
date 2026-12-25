@@ -78,19 +78,34 @@
     date: function (a, b) { return a.dep < b.dep ? -1 : a.dep > b.dep ? 1 : a.p - b.p; }
   };
 
+  var range = new Intl.DateTimeFormat(data.lang, { day: "numeric", month: "short", year: "numeric" });
+  function when(f) {
+    var a = date(f.dep), b = date(f.ret);
+    return range.formatRange ? range.formatRange(a, b) : day.format(a) + " – " + range.format(b);
+  }
+
   function card(f) {
-    var c = el("article", "card fare");
+    var group = (data.places[f.d] || {}).g || "europe";
+    var c = el("article", "card fare g-" + group);
     var route = el("a", "route", name(f.o) + " → " + name(f.d));
     route.href = "flights/" + f.o.toLowerCase() + "-" + f.d.toLowerCase() + ".html";
     c.appendChild(route);
-    var price = el("div", "price", money.format(f.p) + " ");
-    if (f.off > 0) price.appendChild(el("span", "badge", "−" + f.off + "%"));
-    c.appendChild(price);
-    c.appendChild(el("div", "muted", s.usually.replace("{p}", money.format(f.u))));
-    c.appendChild(el("div", "meta",
-      day.format(date(f.dep)) + " – " + day.format(date(f.ret)) + " · " + stops(f.s) + " · " + f.a));
+    var row = el("div", "price-row");
+    row.appendChild(el("span", "price", money.format(f.p)));
+    if (f.off >= 5) {
+      var was = el("s", "was", money.format(f.u));
+      was.title = s.usually.replace("{p}", money.format(f.u));
+      row.appendChild(was);
+    }
+    if (f.off >= 10) row.appendChild(el("span", "badge", "−" + f.off + "%"));
+    c.appendChild(row);
+    c.appendChild(el("div", "when", when(f)));
+    var tags = el("div", "tags");
+    tags.appendChild(el("span", "", stops(f.s)));
+    tags.appendChild(el("span", "", f.a));
+    c.appendChild(tags);
     if (f.url) {
-      var a = el("a", "button small", s.book);
+      var a = el("a", "button block", s.book);
       a.href = f.url; a.rel = "nofollow sponsored noopener"; a.target = "_blank";
       c.appendChild(a);
     } else {

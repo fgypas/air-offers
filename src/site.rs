@@ -7,7 +7,7 @@ use std::path::Path;
 use std::sync::OnceLock;
 
 use crate::fares::{Fare, FareSet};
-use crate::i18n::{self, fmt_date, fmt_eur, stops_text, t, Lang};
+use crate::i18n::{self, fmt_date, fmt_range, fmt_eur, stops_text, t, Lang};
 use crate::places::{self, Group, OriginKind, PLACES};
 use crate::history::History;
 use crate::routes::{self, Route};
@@ -43,7 +43,7 @@ const HOME_LIMIT: usize = 30;
 /// How many offers each feed carries.
 const FEED_LIMIT: usize = 50;
 
-const FAVICON: &str = r##"<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#0d5eaf"/><path fill="#fff" d="M51 28.5 36 26 26 10h-5l5 16-11 1.5-4-5H7l3 9.5-3 9.5h4l4-5L26 38l-5 16h5l10-16 15-2.5c2.5-.4 2.5-6.6 0-7Z"/><circle cx="50" cy="50" r="9" fill="#d52b1e"/><path fill="#fff" d="M48.5 44h3v4.5H56v3h-4.5V56h-3v-4.5H44v-3h4.5Z"/></svg>"##;
+const FAVICON: &str = r##"<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#0d5eaf"/><path fill="white" d="M51 28.5 36 26 26 10h-5l5 16-11 1.5-4-5H7l3 9.5-3 9.5h4l4-5L26 38l-5 16h5l10-16 15-2.5c2.5-.4 2.5-6.6 0-7Z"/><circle cx="50" cy="50" r="9" fill="#d52b1e"/><path fill="white" d="M48.5 44h3v4.5H56v3h-4.5V56h-3v-4.5H44v-3h4.5Z"/></svg>"##;
 
 const STYLE: &str = include_str!("../assets/style.css");
 const SITE_JS: &str = include_str!("../assets/site.js");
@@ -205,7 +205,7 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="{root}{code}/index.html">air-offers<span>.com</span></a>
+  <a class="brand" href="{root}{code}/index.html"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="currentColor"/><path fill="white" d="M51 28.5 36 26 26 10h-5l5 16-11 1.5-4-5H7l3 9.5-3 9.5h4l4-5L26 38l-5 16h5l10-16 15-2.5c2.5-.4 2.5-6.6 0-7Z"/></svg>air-offers<span>.com</span></a>
   <nav>
     <a href="{root}{code}/index.html">{offers}</a>
     <a href="{root}{code}/finder.html">{finder}</a>
@@ -217,6 +217,10 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
 {body}
 </main>
 <footer>
+  <div class="foot">
+    <a class="brand" href="{root}{code}/index.html"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="currentColor"/><path fill="white" d="M51 28.5 36 26 26 10h-5l5 16-11 1.5-4-5H7l3 9.5-3 9.5h4l4-5L26 38l-5 16h5l10-16 15-2.5c2.5-.4 2.5-6.6 0-7Z"/></svg>air-offers<span>.com</span></a>
+    <nav><a href="{root}{code}/index.html">{offers}</a><a href="{root}{code}/finder.html">{finder}</a></nav>
+  </div>
   <p>{footer} · {updated}</p>
   <p class="small">{advisory}</p>
 </footer>
@@ -254,13 +258,25 @@ fn route(lang: Lang, fare: &Fare) -> String {
 fn home_page(lang: Lang, fares: &FareSet, posts: &[&Post], routes: &BTreeMap<String, Route>) -> String {
     let mut body = format!(
         r#"<section class="hero">
-  <h1>{tagline}</h1>
-  <a class="button" href="finder.html">{find_more}</a>
+  <svg class="hero-art" viewBox="0 0 400 220" aria-hidden="true">
+    <circle cx="320" cy="70" r="46" fill="rgb(255,209,102)" opacity=".9"/>
+    <path d="M10 200 C 120 40, 260 20, 390 120" fill="none" stroke="white" stroke-width="2.5" stroke-dasharray="2 9" stroke-linecap="round" opacity=".7"/>
+    <path transform="translate(262 52) rotate(28) scale(.7)" fill="white" d="M51 28.5 36 26 26 10h-5l5 16-11 1.5-4-5H7l3 9.5-3 9.5h4l4-5L26 38l-5 16h5l10-16 15-2.5c2.5-.4 2.5-6.6 0-7Z"/>
+  </svg>
+  <div class="hero-text">
+    <h1>{tagline}</h1>
+    <p class="hero-stats">{n_fares} · {updated}</p>
+    <a class="button light" href="finder.html">{find_more} →</a>
+  </div>
+  <div class="hero-hubs">
+    <p>{from_airport}</p>
+    {hubs}
+  </div>
 </section>
-<h2>{from_airport}</h2>
-{hubs}
-<h2>{latest}</h2>
+<h2 class="section">{latest}</h2>
 "#,
+        n_fares = esc(&t(lang, "results").replace("{n}", &fares.fares.len().to_string())),
+        updated = esc(&t(lang, "updated").replace("{d}", &fmt_date(lang, fares.generated_on))),
         from_airport = esc(t(lang, "from_airport")),
         hubs = routes::hub_links(lang, routes),
         tagline = esc(t(lang, "tagline")),
@@ -273,20 +289,34 @@ fn home_page(lang: Lang, fares: &FareSet, posts: &[&Post], routes: &BTreeMap<Str
         body.push_str(r#"<div class="cards">"#);
         for post in posts {
             let text = post.texts.get(lang);
+            let (o, d) = (places::get(&post.fare.origin), places::get(&post.fare.destination));
             let _ = write!(
                 body,
                 r#"
 <a class="card post" href="offers/{id}.html">
-  <div class="route">{route}</div>
-  <h3>{title}</h3>
-  <p>{summary}</p>
-  <div class="price">{price} <span class="badge">−{disc}%</span></div>
+  <div class="ticket g-{group}">
+    <div class="codes"><span>{oc}</span><i></i><span>{dc}</span></div>
+    <div class="cities">{oname} → {dname}</div>
+    <span class="badge">−{disc}%</span>
+  </div>
+  <div class="post-body">
+    <h3>{title}</h3>
+    <p>{summary}</p>
+    <div class="price-row"><span class="price">{price}</span><s class="was">{was}</s></div>
+    <div class="when">{when}</div>
+  </div>
 </a>"#,
                 id = esc(&post.id),
-                route = route(lang, &post.fare),
+                group = d.group.key(),
+                oc = esc(o.code),
+                dc = esc(d.code),
+                oname = esc(o.name(lang)),
+                dname = esc(d.name(lang)),
                 title = esc(&text.title),
                 summary = esc(&text.summary),
                 price = esc(&fmt_eur(lang, post.fare.price_eur)),
+                was = esc(&fmt_eur(lang, post.fare.typical_eur)),
+                when = esc(&fmt_range(lang, post.fare.depart, post.fare.return_date)),
                 disc = post.fare.discount_pct(),
             );
         }
@@ -300,7 +330,7 @@ fn post_page(lang: Lang, fares: &FareSet, post: &Post, rel: &str, routes: &BTree
     let fare = &post.fare;
     let booking = match &fare.booking_url {
         Some(url) => format!(
-            r#"<a class="button" href="{}" rel="nofollow sponsored noopener" target="_blank">{}</a>"#,
+            r#"<a class="button block" href="{}" rel="nofollow sponsored noopener" target="_blank">{}</a>"#,
             esc(url),
             esc(t(lang, "book"))
         ),
@@ -323,8 +353,13 @@ fn post_page(lang: Lang, fares: &FareSet, post: &Post, rel: &str, routes: &BTree
 <h1>{title}</h1>
 <p class="lead">{summary}</p>
 <div class="farebox">
-  <div class="route">{route}</div>
-  <div class="price big">{price} <span class="badge">−{disc}%</span></div>
+  <div class="ticket g-{group}">
+    <div class="codes"><span>{oc}</span><i></i><span>{dc}</span></div>
+    <div class="cities">{route}</div>
+    <span class="badge">−{disc}%</span>
+  </div>
+  <div class="farebox-body">
+  <div class="price-row"><span class="price big">{price}</span><s class="was">{was}</s></div>
   <div class="muted">{round_trip} · {usually}</div>
   <dl>
     <dt>{l_dep}</dt><dd>{dep}</dd>
@@ -333,6 +368,7 @@ fn post_page(lang: Lang, fares: &FareSet, post: &Post, rel: &str, routes: &BTree
     <dt>✈</dt><dd>{stops}</dd>
   </dl>
   {booking}
+  </div>
 </div>
 {paragraphs}{ai_note}
 {more}
@@ -342,6 +378,10 @@ fn post_page(lang: Lang, fares: &FareSet, post: &Post, rel: &str, routes: &BTree
         title = esc(&text.title),
         summary = esc(&text.summary),
         route = route(lang, fare),
+        group = places::get(&fare.destination).group.key(),
+        oc = esc(&fare.origin),
+        dc = esc(&fare.destination),
+        was = esc(&fmt_eur(lang, fare.typical_eur)),
         price = esc(&fmt_eur(lang, fare.price_eur)),
         disc = fare.discount_pct(),
         round_trip = esc(t(lang, "round_trip")),

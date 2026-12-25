@@ -9,7 +9,7 @@ use std::fmt::Write as _;
 
 use crate::fares::{Fare, FareSet};
 use crate::history::History;
-use crate::i18n::{fmt_date, fmt_eur, stops_text, t, Lang};
+use crate::i18n::{fmt_eur, fmt_range, stops_text, t, Lang};
 use crate::places::{self, OriginKind, Place, PLACES};
 use crate::site::{esc, page};
 
@@ -75,44 +75,48 @@ pub fn collect<'a>(set: &'a FareSet, history: &History) -> BTreeMap<String, Rout
     routes
 }
 
-/// A fare as a card with its booking button. `root` leads to the site root.
+/// The "was" price and discount, shown only when the saving is worth mentioning.
+pub fn saving(lang: Lang, fare: &Fare) -> String {
+    let off = fare.discount_pct();
+    if off < 5 {
+        return String::new();
+    }
+    let was = fmt_eur(lang, fare.typical_eur);
+    let badge = if off >= 10 { format!(r#" <span class="badge">−{off}%</span>"#) } else { String::new() };
+    format!(
+        r#"<s class="was" title="{}">{}</s>{badge}"#,
+        esc(&t(lang, "usually").replace("{p}", &was)),
+        esc(&was)
+    )
+}
+
+/// A fare as a card with its booking button.
 pub fn fare_card(lang: Lang, fare: &Fare) -> String {
     let (o, d) = (places::get(&fare.origin), places::get(&fare.destination));
-    let badge = match fare.discount_pct() {
-        0 => String::new(),
-        off => format!(r#" <span class="badge">−{off}%</span>"#),
-    };
-    let usual = if fare.typical_eur > fare.price_eur {
-        format!(
-            r#"<div class="muted">{}</div>"#,
-            esc(&t(lang, "usually").replace("{p}", &fmt_eur(lang, fare.typical_eur)))
-        )
-    } else {
-        String::new()
-    };
     let action = match &fare.booking_url {
         Some(url) => format!(
-            r#"<a class="button small" href="{}" rel="nofollow sponsored noopener" target="_blank">{}</a>"#,
+            r#"<a class="button block" href="{}" rel="nofollow sponsored noopener" target="_blank">{}</a>"#,
             esc(url),
             esc(t(lang, "book"))
         ),
         None => format!(r#"<div class="muted small">{}</div>"#, esc(t(lang, "not_bookable"))),
     };
     format!(
-        r#"<article class="card fare">
-  <div class="route">{} → {}</div>
-  <div class="price">{}{badge}</div>
-  {usual}
-  <div class="meta">{} – {} · {} · {}</div>
+        r#"<article class="card fare g-{group}">
+  <div class="route">{o} → {d}</div>
+  <div class="price-row"><span class="price">{price}</span>{saving}</div>
+  <div class="when">{when}</div>
+  <div class="tags"><span>{stops}</span><span>{airline}</span></div>
   {action}
 </article>"#,
-        esc(o.name(lang)),
-        esc(d.name(lang)),
-        esc(&fmt_eur(lang, fare.price_eur)),
-        esc(&fmt_date(lang, fare.depart)),
-        esc(&fmt_date(lang, fare.return_date)),
-        esc(&stops_text(lang, fare.stops)),
-        esc(&fare.airline),
+        group = d.group.key(),
+        o = esc(o.name(lang)),
+        d = esc(d.name(lang)),
+        price = esc(&fmt_eur(lang, fare.price_eur)),
+        saving = saving(lang, fare),
+        when = esc(&fmt_range(lang, fare.depart, fare.return_date)),
+        stops = esc(&stops_text(lang, fare.stops)),
+        airline = esc(&fare.airline),
     )
 }
 
@@ -122,11 +126,11 @@ fn route_links(lang: Lang, routes: &[&Route], prefix: &str, label: impl Fn(&Rout
     for r in routes {
         let price = r
             .cheapest()
-            .map(|p| format!(r#" <span class="muted">{}</span>"#, esc(&t(lang, "from_price").replace("{p}", &fmt_eur(lang, p)))))
+            .map(|p| format!(r#"<span class="from">{}</span>"#, esc(&t(lang, "from_price").replace("{p}", &fmt_eur(lang, p)))))
             .unwrap_or_default();
         let _ = write!(
             out,
-            r#"<li><a href="{prefix}flights/{}.html">{}</a>{price}</li>"#,
+            r#"<li><a href="{prefix}flights/{}.html"><span>{}</span>{price}</a></li>"#,
             slug(r.origin.code, r.dest.code),
             esc(&label(r)),
         );
@@ -160,13 +164,22 @@ pub fn route_page(lang: Lang, set: &FareSet, routes: &BTreeMap<String, Route>, r
         title = esc(&title),
         intro = esc(&intro),
     );
-    if let Some(usual) = route.usual.filter(|_| route.fares.len() > 0) {
-        let _ = write!(body, r#"<p class="muted">{}</p>"#, esc(&t(lang, "usually").replace("{p}", &fmt_eur(lang, usual))));
+    if let (Some(usual), Some(low)) = (route.usual, route.cheapest()) {
+        let _ = write!(
+            body,
+            r#"<div class="stats"><div><b>{}</b><span>{}</span></div><div><b>{}</b><span>{}</span></div><div><b>{}</b><span>{}</span></div></div>"#,
+            esc(&fmt_eur(lang, low)),
+            esc(&t(lang, "from_price").replace("{p}", "").trim().to_string()),
+            esc(&fmt_eur(lang, usual)),
+            esc(t(lang, "usually").replace("{p}", "").trim()),
+            route.fares.len(),
+            esc(t(lang, "results").replace("{n}", "").trim()),
+        );
     }
     if route.fares.is_empty() {
         let _ = write!(body, r#"<p class="empty">{}</p>"#, esc(t(lang, "route_none")));
     } else {
-        body.push_str(r#"<div class="cards">"#);
+        body.push_str(r#"<div class="cards same-route">"#);
         for fare in &route.fares {
             body.push_str(&fare_card(lang, fare));
         }
@@ -247,13 +260,13 @@ pub fn hub_page(lang: Lang, set: &FareSet, routes: &BTreeMap<String, Route>, ori
 
 /// For the home page: each departure airport with its lowest price.
 pub fn hub_links(lang: Lang, routes: &BTreeMap<String, Route>) -> String {
-    let mut out = String::from(r#"<ul class="links hubs">"#);
+    let mut out = String::from(r#"<ul class="chips">"#);
     for hub in hubs().filter(|h| h.origin == OriginKind::Home) {
         let lowest = routes.values().filter(|r| r.origin.code == hub.code).filter_map(|r| r.cheapest()).min();
         if let Some(p) = lowest {
             let _ = write!(
                 out,
-                r#"<li><a href="from/{}.html">{}</a> <span class="muted">{}</span></li>"#,
+                r#"<li><a href="from/{}.html"><span>{}</span><span class="from">{}</span></a></li>"#,
                 hub.code.to_lowercase(),
                 esc(hub.name(lang)),
                 esc(&t(lang, "from_price").replace("{p}", &fmt_eur(lang, p))),
