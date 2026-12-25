@@ -1,0 +1,94 @@
+{
+  "id": "20261225-bsl-sof-20270221",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-SOF-20270221",
+    "origin": "BSL",
+    "destination": "SOF",
+    "airline": "Wizz Air",
+    "depart": "2027-02-21",
+    "return_date": "2027-02-27",
+    "price_eur": 50,
+    "typical_eur": 106,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/BSL2102SOF27021?t=W618032226001803234300000135BSLSOF18037545001803759900000150SOFBSL_e96484a54c9483d46d58abf29fa02a9d_4350&search_date=24122026&expected_price_uuid=01a2a9d5-22e9-8030-aadc-9d3d8b71aca9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3PaT_DnwGI3r_-RCP5vZHw&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=50&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Σόφια με επιστροφή μόνο 50 €",
+      "summary": "Ταξίδι 6 νύχτες με την Wizz Air, 21 – 27 Φεβ 2027: 50 € αντί για τα συνηθισμένα 106 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Βασιλεία – Σόφια με την Wizz Air στα 50 €. Συνήθως η διαδρομή κοστίζει γύρω στα 106 €, άρα είναι 53% φθηνότερα.",
+        "Αναχώρηση την Κυριακή 21 Φεβρουαρίου 2027 και επιστροφή το Σάββατο 27 Φεβρουαρίου 2027 – 6 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Basel – Sofia retour für nur 50 €",
+      "summary": "6 Nächte unterwegs mit Wizz Air, 21. – 27. Feb. 2027: 50 € statt der üblichen 106 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Basel nach Sofia mit Wizz Air für 50 € gefunden. Normalerweise kostet die Strecke rund 106 € – das sind 53 % weniger.",
+        "Hinflug am Sonntag, 21. Februar 2027, Rückflug am Samstag, 27. Februar 2027 – 6 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Sofia aller-retour pour seulement 50 €",
+      "summary": "Un voyage de 6 nuits avec Wizz Air, 21 – 27 févr. 2027 : 50 € au lieu des 106 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Bâle – Sofia avec Wizz Air à 50 €. D’habitude, cette ligne coûte environ 106 € : c’est 53 % de moins.",
+        "Départ le dimanche 21 février 2027, retour le samedi 27 février 2027 – 6 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Sofia andata e ritorno a soli 50 €",
+      "summary": "Un viaggio di 6 notti con Wizz Air, 21 – 27 feb 2027: 50 € invece dei soliti 106 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Basilea – Sofia con Wizz Air a 50 €. Di solito la tratta costa circa 106 €: il 53% in meno.",
+        "Partenza domenica 21 febbraio 2027, ritorno sabato 27 febbraio 2027 – 6 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Basel to Sofia and back for just €50",
+      "summary": "6 nights away with Wizz Air, 21 – 27 Feb 2027: €50 instead of the usual €106.",
+      "paragraphs": [
+        "We found a round trip from Basel to Sofia with Wizz Air for €50. This route usually costs around €106, so that's 53% less.",
+        "You'd fly out on Sunday 21 February 2027 and come back on Saturday 27 February 2027 – 6 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "SOF",
+      "names": [
+        "Σόφια",
+        "Sofia",
+        "Sofia",
+        "Sofia",
+        "Sofia"
+      ],
+      "group": "europe",
+      "lat": 42.6977082,
+      "lon": 23.3218675,
+      "country": "BG"
+    }
+  ]
+}

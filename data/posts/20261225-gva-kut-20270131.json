@@ -1,0 +1,94 @@
+{
+  "id": "20261225-gva-kut-20270131",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-KUT-20270131",
+    "origin": "GVA",
+    "destination": "KUT",
+    "airline": "easyJet",
+    "depart": "2027-01-31",
+    "return_date": "2027-02-07",
+    "price_eur": 152,
+    "typical_eur": 280,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/GVA3101KUT07021?t=W618014109001801449300000460GVAATHKUT18020157001802074500001160KUTMXPLINGVA_45c2bc179450b7d10df9d6e57ec056db_13420&search_date=22122026&expected_price_uuid=01a29bda-aa8a-8030-6077-9a75854a2e4e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gUNUdxNoUd25Qj6KHND46A&expected_price_source=share&expected_price_currency=eur&expected_price=152&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Γενεύη – Κουτάισι με επιστροφή μόνο 152 €",
+      "summary": "Ταξίδι 7 νύχτες με την easyJet, 31 Ιαν – 7 Φεβ 2027: 152 € αντί για τα συνηθισμένα 280 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Γενεύη – Κουτάισι με την easyJet στα 152 €. Συνήθως η διαδρομή κοστίζει γύρω στα 280 €, άρα είναι 46% φθηνότερα.",
+        "Αναχώρηση την Κυριακή 31 Ιανουαρίου 2027 και επιστροφή την Κυριακή 7 Φεβρουαρίου 2027 – 7 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Genf – Kutaissi retour für nur 152 €",
+      "summary": "7 Nächte unterwegs mit easyJet, 31. Jan. – 7. Feb. 2027: 152 € statt der üblichen 280 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Genf nach Kutaissi mit easyJet für 152 € gefunden. Normalerweise kostet die Strecke rund 280 € – das sind 46 % weniger.",
+        "Hinflug am Sonntag, 31. Januar 2027, Rückflug am Sonntag, 7. Februar 2027 – 7 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Genève – Koutaïssi aller-retour pour seulement 152 €",
+      "summary": "Un voyage de 7 nuits avec easyJet, 31 janv. – 7 févr. 2027 : 152 € au lieu des 280 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Genève – Koutaïssi avec easyJet à 152 €. D’habitude, cette ligne coûte environ 280 € : c’est 46 % de moins.",
+        "Départ le dimanche 31 janvier 2027, retour le dimanche 7 février 2027 – 7 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Ginevra – Kutaisi andata e ritorno a soli 152 €",
+      "summary": "Un viaggio di 7 notti con easyJet, 31 gen – 7 feb 2027: 152 € invece dei soliti 280 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Ginevra – Kutaisi con easyJet a 152 €. Di solito la tratta costa circa 280 €: il 46% in meno.",
+        "Partenza domenica 31 gennaio 2027, ritorno domenica 7 febbraio 2027 – 7 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Geneva to Kutaisi and back for just €152",
+      "summary": "7 nights away with easyJet, 31 Jan – 7 Feb 2027: €152 instead of the usual €280.",
+      "paragraphs": [
+        "We found a round trip from Geneva to Kutaisi with easyJet for €152. This route usually costs around €280, so that's 46% less.",
+        "You'd fly out on Sunday 31 January 2027 and come back on Sunday 7 February 2027 – 7 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "KUT",
+      "names": [
+        "Κουτάισι",
+        "Kutaissi",
+        "Koutaïssi",
+        "Kutaisi",
+        "Kutaisi"
+      ],
+      "group": "europe",
+      "lat": 42.2662428,
+      "lon": 42.7180019,
+      "country": "GE"
+    }
+  ]
+}

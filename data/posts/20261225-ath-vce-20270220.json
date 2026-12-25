@@ -1,0 +1,94 @@
+{
+  "id": "20261225-ath-vce-20270220",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "ATH-VCE-20270220",
+    "origin": "ATH",
+    "destination": "VCE",
+    "airline": "Ryanair",
+    "depart": "2027-02-20",
+    "return_date": "2027-02-27",
+    "price_eur": 37,
+    "typical_eur": 58,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/ATH2002VCE27021?t=FR18031656001803170400000140ATHVCE18037575001803768900000130VCEATH_1d95444bbbe02485edf5c4c7f5a81f04_3281&search_date=25122026&expected_price_uuid=01a2ae9a-e112-8031-2cb8-15cd76f0d090&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cm54OAedsiRv8jo72gZTIw&expected_price_source=share&expected_price_currency=eur&expected_price=37&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Αθήνα – Βενετία: 37 € με επιστροφή, 36% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 7 νύχτες με την Ryanair, 20 – 27 Φεβ 2027: 37 € αντί για τα συνηθισμένα 58 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για χειμώνα, αυτή η τιμή αξίζει μια ματιά: Αθήνα – Βενετία και πίσω με 37 €, ενώ συνήθως κοστίζει περίπου 58 €.",
+        "Αναχώρηση το Σάββατο 20 Φεβρουαρίου 2027 και επιστροφή το Σάββατο 27 Φεβρουαρίου 2027 – 7 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Athen – Venedig: 37 € retour, 36 % unter dem üblichen Preis",
+      "summary": "7 Nächte unterwegs mit Ryanair, 20. – 27. Feb. 2027: 37 € statt der üblichen 58 €.",
+      "paragraphs": [
+        "Falls Sie für den Winter eine Reise planen, lohnt sich ein Blick: Athen – Venedig und zurück für 37 €, sonst kostet die Strecke etwa 58 €.",
+        "Hinflug am Samstag, 20. Februar 2027, Rückflug am Samstag, 27. Februar 2027 – 7 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Athènes – Venise : 37 € aller-retour, 36 % sous le prix habituel",
+      "summary": "Un voyage de 7 nuits avec Ryanair, 20 – 27 févr. 2027 : 37 € au lieu des 58 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir cet hiver, ce prix mérite un coup d’œil : Athènes – Venise aller-retour pour 37 €, alors que la ligne coûte d’habitude environ 58 €.",
+        "Départ le samedi 20 février 2027, retour le samedi 27 février 2027 – 7 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Atene – Venezia: 37 € andata e ritorno, il 36% sotto il solito prezzo",
+      "summary": "Un viaggio di 7 notti con Ryanair, 20 – 27 feb 2027: 37 € invece dei soliti 58 €.",
+      "paragraphs": [
+        "Se pensavi di partire quest’inverno, questo prezzo merita un’occhiata: Atene – Venezia andata e ritorno a 37 €, mentre di solito la tratta costa circa 58 €.",
+        "Partenza sabato 20 febbraio 2027, ritorno sabato 27 febbraio 2027 – 7 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Athens – Venice: €37 return, 36% under the usual price",
+      "summary": "7 nights away with Ryanair, 20 – 27 Feb 2027: €37 instead of the usual €58.",
+      "paragraphs": [
+        "If you've been thinking about a trip this winter, this one is worth a look: Athens to Venice and back for €37, when the route usually costs about €58.",
+        "You'd fly out on Saturday 20 February 2027 and come back on Saturday 27 February 2027 – 7 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ATH",
+      "names": [
+        "Αθήνα",
+        "Athen",
+        "Athènes",
+        "Atene",
+        "Athens"
+      ],
+      "group": "gr",
+      "lat": 37.94,
+      "lon": 23.94,
+      "country": "GR"
+    },
+    {
+      "code": "VCE",
+      "names": [
+        "Βενετία",
+        "Venedig",
+        "Venise",
+        "Venezia",
+        "Venice"
+      ],
+      "group": "europe",
+      "lat": 45.4408474,
+      "lon": 12.3155151,
+      "country": "IT"
+    }
+  ]
+}

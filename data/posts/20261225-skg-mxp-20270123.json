@@ -1,0 +1,94 @@
+{
+  "id": "20261225-skg-mxp-20270123",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-MXP-20270123",
+    "origin": "SKG",
+    "destination": "MXP",
+    "airline": "Wizz Air",
+    "depart": "2027-01-23",
+    "return_date": "2027-01-25",
+    "price_eur": 81,
+    "typical_eur": 130,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/SKG2301MIL25011?t=FR18006975001800740400000775SKGBUDMXP18008697001800880800000125BGYSKG_4b9cc7e96708b5169c4ef24745f2e957_7086&search_date=25122026&expected_price_uuid=01a2adf9-7c0e-8040-61c0-599198f844bd&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AEfLfXBBIBv9a-4TzfCtxA&expected_price_source=share&expected_price_currency=eur&expected_price=81&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Μιλάνο: 81 € με επιστροφή, 38% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ένα μεγάλο Σαββατοκύριακο με την Wizz Air, 23 – 25 Ιαν 2027: 81 € αντί για τα συνηθισμένα 130 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για χειμώνα, αυτή η τιμή αξίζει μια ματιά: Θεσσαλονίκη – Μιλάνο και πίσω με 81 €, ενώ συνήθως κοστίζει περίπου 130 €.",
+        "Αναχώρηση το Σάββατο 23 Ιανουαρίου 2027 και επιστροφή την Δευτέρα 25 Ιανουαρίου 2027 – 2 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Mailand: 81 € retour, 38 % unter dem üblichen Preis",
+      "summary": "Ein verlängertes Wochenende mit Wizz Air, 23. – 25. Jan. 2027: 81 € statt der üblichen 130 €.",
+      "paragraphs": [
+        "Falls Sie für den Winter eine Reise planen, lohnt sich ein Blick: Thessaloniki – Mailand und zurück für 81 €, sonst kostet die Strecke etwa 130 €.",
+        "Hinflug am Samstag, 23. Januar 2027, Rückflug am Montag, 25. Januar 2027 – 2 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Milan : 81 € aller-retour, 38 % sous le prix habituel",
+      "summary": "Un week-end prolongé avec Wizz Air, 23 – 25 janv. 2027 : 81 € au lieu des 130 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir cet hiver, ce prix mérite un coup d’œil : Thessalonique – Milan aller-retour pour 81 €, alors que la ligne coûte d’habitude environ 130 €.",
+        "Départ le samedi 23 janvier 2027, retour le lundi 25 janvier 2027 – 2 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Milano: 81 € andata e ritorno, il 38% sotto il solito prezzo",
+      "summary": "Un weekend lungo con Wizz Air, 23 – 25 gen 2027: 81 € invece dei soliti 130 €.",
+      "paragraphs": [
+        "Se pensavi di partire quest’inverno, questo prezzo merita un’occhiata: Salonicco – Milano andata e ritorno a 81 €, mentre di solito la tratta costa circa 130 €.",
+        "Partenza sabato 23 gennaio 2027, ritorno lunedì 25 gennaio 2027 – 2 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki – Milan: €81 return, 38% under the usual price",
+      "summary": "A long weekend with Wizz Air, 23 – 25 Jan 2027: €81 instead of the usual €130.",
+      "paragraphs": [
+        "If you've been thinking about a trip this winter, this one is worth a look: Thessaloniki to Milan and back for €81, when the route usually costs about €130.",
+        "You'd fly out on Saturday 23 January 2027 and come back on Monday 25 January 2027 – 2 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    },
+    {
+      "code": "MXP",
+      "names": [
+        "Μιλάνο",
+        "Mailand",
+        "Milan",
+        "Milano",
+        "Milan"
+      ],
+      "group": "europe",
+      "lat": 45.63,
+      "lon": 8.72,
+      "country": "IT"
+    }
+  ]
+}
