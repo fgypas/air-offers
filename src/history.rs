@@ -60,6 +60,17 @@ impl History {
         self.routes.retain(|_, days| !days.is_empty());
     }
 
+    /// The usual price of a route: the median of its daily medians.
+    pub fn usual(&self, origin: &str, dest: &str) -> Option<u32> {
+        let mut medians: Vec<u32> = self
+            .routes
+            .get(&format!("{origin}-{dest}"))?
+            .iter()
+            .map(|d| d.median_eur)
+            .collect();
+        median(&mut medians)
+    }
+
     /// Sets each fare's usual price: the median of the route's daily medians.
     pub fn apply(&self, fares: &mut [Fare]) {
         for fare in fares {

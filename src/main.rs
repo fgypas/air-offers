@@ -11,6 +11,7 @@ mod fares;
 mod history;
 mod i18n;
 mod places;
+mod routes;
 mod site;
 mod travelpayouts;
 mod writer;
@@ -31,6 +32,8 @@ const FARES_FILE: &str = "data/fares.json";
 const HISTORY_FILE: &str = "data/history.json";
 const ADVISORIES_FILE: &str = "data/advisories.json";
 const EXCLUSIONS_FILE: &str = "data/exclusions.json";
+/// Every place seen so far, so route pages from the history can still be named.
+const PLACES_FILE: &str = "data/places.json";
 const POSTS_DIR: &str = "data/posts";
 const OUT_DIR: &str = "dist";
 
@@ -162,6 +165,7 @@ async fn fetch() -> Res {
     set.fares.retain(|f| !advisories.excludes(places::get(&f.destination).country()));
     // The places of excluded fares stay listed, so posts saved before a country was
     // excluded can still be recognised and hidden.
+    save_places(&set.places)?;
     set.excluded_countries = advisories.do_not_travel.clone();
     if before > set.fares.len() {
         println!("fetch: left out {} fares to Do Not Travel countries", before - set.fares.len());
@@ -180,7 +184,30 @@ fn load_fares() -> Res<FareSet> {
     for info in &set.places {
         places::register(info);
     }
+    for info in &load_places()? {
+        places::register(info);
+    }
     Ok(set)
+}
+
+fn load_places() -> Res<Vec<places::PlaceInfo>> {
+    match fs::read_to_string(PLACES_FILE) {
+        Ok(json) => serde_json::from_str(&json).map_err(|e| format!("{PLACES_FILE}: {e}")),
+        Err(_) => Ok(Vec::new()),
+    }
+}
+
+/// Adds today's places to the saved list, newest details first.
+fn save_places(today: &[places::PlaceInfo]) -> Res {
+    let mut all: std::collections::BTreeMap<String, places::PlaceInfo> =
+        load_places()?.into_iter().map(|p| (p.code.clone(), p)).collect();
+    for p in today {
+        all.insert(p.code.clone(), p.clone());
+    }
+    let list: Vec<_> = all.into_values().collect();
+    fs::create_dir_all("data").map_err(|e| e.to_string())?;
+    let json = serde_json::to_string_pretty(&list).map_err(|e| e.to_string())?;
+    fs::write(PLACES_FILE, json).map_err(|e| format!("{PLACES_FILE}: {e}"))
 }
 
 fn load_posts() -> Res<Vec<Post>> {
@@ -276,7 +303,11 @@ async fn write(max: usize, no_ai: bool) -> Res {
 fn build() -> Res {
     let set = load_fares()?;
     let posts = load_posts()?;
-    let pages = site::build(&set, &posts, Path::new(OUT_DIR)).map_err(|e| e.to_string())?;
+    let history: History = match fs::read_to_string(HISTORY_FILE) {
+        Ok(json) => serde_json::from_str(&json).map_err(|e| format!("{HISTORY_FILE}: {e}"))?,
+        Err(_) => History::default(),
+    };
+    let pages = site::build(&set, &posts, &history, Path::new(OUT_DIR)).map_err(|e| e.to_string())?;
     println!("build: {pages} pages from {} posts into {OUT_DIR}/", posts.len());
     Ok(())
 }

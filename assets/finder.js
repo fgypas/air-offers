@@ -3,9 +3,24 @@
   "use strict";
   var data = JSON.parse(document.getElementById("finder-data").textContent);
   var s = data.strings;
+  var count = document.getElementById("count");
+  count.textContent = s.loading;
+  // Fares are shared by all languages; names come in a file per language.
+  Promise.all([
+    fetch("../data/fares.json").then(function (r) { return r.json(); }),
+    fetch("../data/places-" + data.lang + ".json").then(function (r) { return r.json(); })
+  ]).then(function (loaded) {
+    data.today = loaded[0].today;
+    data.places = loaded[1];
+    data.fares = loaded[0].fares.map(function (f) {
+      return { o: f[0], d: f[1], a: f[2], dep: f[3], ret: f[4], p: f[5], u: f[6], off: f[7], s: f[8], url: f[9] };
+    });
+    start();
+  }).catch(function () { count.textContent = s.no_results; });
+
+  function start() {
   var form = document.getElementById("finder");
   var results = document.getElementById("results");
-  var count = document.getElementById("count");
   var money = new Intl.NumberFormat(data.lang, { style: "currency", currency: "EUR", maximumFractionDigits: 0 });
   var day = new Intl.DateTimeFormat(data.lang, { day: "numeric", month: "short" });
   var monthName = new Intl.DateTimeFormat(data.lang, { month: "long", year: "numeric" });
@@ -65,7 +80,9 @@
 
   function card(f) {
     var c = el("article", "card fare");
-    c.appendChild(el("div", "route", name(f.o) + " → " + name(f.d)));
+    var route = el("a", "route", name(f.o) + " → " + name(f.d));
+    route.href = "flights/" + f.o.toLowerCase() + "-" + f.d.toLowerCase() + ".html";
+    c.appendChild(route);
     var price = el("div", "price", money.format(f.p) + " ");
     if (f.off > 0) price.appendChild(el("span", "badge", "−" + f.off + "%"));
     c.appendChild(price);
@@ -103,4 +120,5 @@
   form.addEventListener("input", update);
   form.addEventListener("change", update);
   update();
+  }
 })();

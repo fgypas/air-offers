@@ -52,7 +52,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/posts
-          for f in data/history.json data/advisories.json data/exclusions.json; do
+          for f in data/history.json data/advisories.json data/exclusions.json data/places.json; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
           if git diff --cached --quiet; then

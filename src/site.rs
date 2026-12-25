@@ -9,7 +9,10 @@ use std::sync::OnceLock;
 use crate::fares::{Fare, FareSet};
 use crate::i18n::{self, fmt_date, fmt_eur, stops_text, t, Lang};
 use crate::places::{self, Group, OriginKind, PLACES};
+use crate::history::History;
+use crate::routes::{self, Route};
 use crate::writer::Post;
+use std::collections::BTreeMap;
 
 /// The site's public address, without a trailing slash: SITE_URL, or air-offers.com.
 pub fn site_url() -> &'static str {
@@ -46,8 +49,9 @@ const STYLE: &str = include_str!("../assets/style.css");
 const SITE_JS: &str = include_str!("../assets/site.js");
 const FINDER_JS: &str = include_str!("../assets/finder.js");
 
-pub fn build(fares: &FareSet, all_posts: &[Post], out: &Path) -> std::io::Result<usize> {
+pub fn build(fares: &FareSet, all_posts: &[Post], history: &History, out: &Path) -> std::io::Result<usize> {
     let posts = all_posts;
+    let routes = routes::collect(fares, history);
     if out.exists() {
         fs::remove_dir_all(out)?;
     }
@@ -64,6 +68,7 @@ pub fn build(fares: &FareSet, all_posts: &[Post], out: &Path) -> std::io::Result
     )?;
     // Not a Jekyll site: serve the files as they are.
     fs::write(out.join(".nojekyll"), "")?;
+    write_finder_data(fares, out)?;
 
     // Posts to countries now under a "Do Not Travel" advisory are not published.
     let excluded = |p: &&Post| {
@@ -87,8 +92,10 @@ pub fn build(fares: &FareSet, all_posts: &[Post], out: &Path) -> std::io::Result
     for lang in Lang::ALL {
         let dir = out.join(lang.code());
         fs::create_dir_all(dir.join("offers"))?;
+        fs::create_dir_all(dir.join("flights"))?;
+        fs::create_dir_all(dir.join("from"))?;
         let home = &listed[..listed.len().min(HOME_LIMIT)];
-        fs::write(dir.join("index.html"), home_page(lang, fares, home))?;
+        fs::write(dir.join("index.html"), home_page(lang, fares, home, &routes))?;
         fs::write(dir.join("finder.html"), finder_page(lang, fares))?;
         fs::write(dir.join("feed.xml"), feed(lang, &listed[..listed.len().min(FEED_LIMIT)]))?;
         sitemap.push(format!("{}/index.html", lang.code()));
@@ -96,8 +103,25 @@ pub fn build(fares: &FareSet, all_posts: &[Post], out: &Path) -> std::io::Result
         pages += 2;
         for post in &posts {
             let rel = format!("offers/{}.html", post.id);
-            fs::write(dir.join(&rel), post_page(lang, fares, post, &rel))?;
+            fs::write(dir.join(&rel), post_page(lang, fares, post, &rel, &routes))?;
             pages += 1;
+        }
+        for route in routes.values() {
+            let (rel, html) = routes::route_page(lang, fares, &routes, route);
+            fs::write(dir.join(&rel), html)?;
+            // Routes with no fares today keep their page, so links to it still work,
+            // but are not offered to search engines until they have fares again.
+            if route.cheapest().is_some() {
+                sitemap.push(format!("{}/{rel}", lang.code()));
+            }
+            pages += 1;
+        }
+        for hub in routes::hubs() {
+            if let Some((rel, html)) = routes::hub_page(lang, fares, &routes, hub) {
+                fs::write(dir.join(&rel), html)?;
+                sitemap.push(format!("{}/{rel}", lang.code()));
+                pages += 1;
+            }
         }
         for post in &listed {
             sitemap.push(format!("{}/offers/{}.html", lang.code(), post.id));
@@ -114,7 +138,7 @@ pub fn build(fares: &FareSet, all_posts: &[Post], out: &Path) -> std::io::Result
     Ok(pages)
 }
 
-fn esc(s: &str) -> String {
+pub fn esc(s: &str) -> String {
     let mut out = String::with_capacity(s.len());
     for c in s.chars() {
         match c {
@@ -135,7 +159,7 @@ fn script_json(value: &serde_json::Value) -> String {
 }
 
 /// The page frame. `rel` is the page's path inside its language folder.
-fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &str, body: &str) -> String {
+pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &str, body: &str) -> String {
     let root = "../".repeat(rel.matches('/').count() + 1);
     let code = lang.code();
     let site = site_url();
@@ -227,14 +251,18 @@ fn route(lang: Lang, fare: &Fare) -> String {
     )
 }
 
-fn home_page(lang: Lang, fares: &FareSet, posts: &[&Post]) -> String {
+fn home_page(lang: Lang, fares: &FareSet, posts: &[&Post], routes: &BTreeMap<String, Route>) -> String {
     let mut body = format!(
         r#"<section class="hero">
   <h1>{tagline}</h1>
   <a class="button" href="finder.html">{find_more}</a>
 </section>
+<h2>{from_airport}</h2>
+{hubs}
 <h2>{latest}</h2>
 "#,
+        from_airport = esc(t(lang, "from_airport")),
+        hubs = routes::hub_links(lang, routes),
         tagline = esc(t(lang, "tagline")),
         find_more = esc(t(lang, "find_more")),
         latest = esc(t(lang, "latest")),
@@ -267,7 +295,7 @@ fn home_page(lang: Lang, fares: &FareSet, posts: &[&Post]) -> String {
     page(lang, fares, "index.html", t(lang, "nav_offers"), t(lang, "tagline"), &body)
 }
 
-fn post_page(lang: Lang, fares: &FareSet, post: &Post, rel: &str) -> String {
+fn post_page(lang: Lang, fares: &FareSet, post: &Post, rel: &str, routes: &BTreeMap<String, Route>) -> String {
     let text = post.texts.get(lang);
     let fare = &post.fare;
     let booking = match &fare.booking_url {
@@ -307,7 +335,9 @@ fn post_page(lang: Lang, fares: &FareSet, post: &Post, rel: &str) -> String {
   {booking}
 </div>
 {paragraphs}{ai_note}
+{more}
 </article>"#,
+        more = more_dates(lang, post, routes),
         all = esc(t(lang, "all_offers")),
         title = esc(&text.title),
         summary = esc(&text.summary),
@@ -390,29 +420,9 @@ fn finder_page(lang: Lang, fares: &FareSet) -> String {
         .map(|k| format!(r#"<option value="{}">{}</option>"#, &k[5..], esc(t(lang, k))))
         .concat();
 
-    let places_json: serde_json::Map<_, _> = used
-        .iter()
-        .map(|p| (p.code.to_string(), serde_json::json!({ "n": p.name(lang), "g": p.group.key() })))
-        .collect();
-    let fares_json: Vec<_> = fares
-        .fares
-        .iter()
-        .filter(|f| f.depart > fares.generated_on)
-        .map(|f| {
-            serde_json::json!({
-                "o": f.origin, "d": f.destination, "a": f.airline,
-                "dep": f.depart, "ret": f.return_date,
-                "p": f.price_eur, "u": f.typical_eur, "off": f.discount_pct(),
-                "s": f.stops, "url": f.booking_url,
-            })
-        })
-        .collect();
     let data = serde_json::json!({
         "lang": lang.code(),
-        "today": fares.generated_on,
         "strings": i18n::all_strings(lang),
-        "places": places_json,
-        "fares": fares_json,
     });
 
     let body = format!(
@@ -545,4 +555,51 @@ fn not_found_page() -> String {
 </html>
 "#
     )
+}
+
+/// Other current fares on a post's route, so a sold-out deal still leads to a booking.
+fn more_dates(lang: Lang, post: &Post, routes: &BTreeMap<String, Route>) -> String {
+    let Some(route) = routes.get(&routes::slug(&post.fare.origin, &post.fare.destination)) else {
+        return String::new();
+    };
+    let others: Vec<_> = route.fares.iter().filter(|f| f.id != post.fare.id).take(4).collect();
+    if others.is_empty() {
+        return String::new();
+    }
+    let cards: String = others.iter().map(|f| routes::fare_card(lang, f)).collect();
+    format!(
+        r#"<h2>{}</h2><div class="cards">{cards}</div><p><a href="../flights/{}.html">{} →</a></p>"#,
+        esc(t(lang, "more_dates")),
+        routes::slug(&post.fare.origin, &post.fare.destination),
+        esc(t(lang, "route_offers")),
+    )
+}
+
+/// The finder's data, shared by all languages: fares in one file, names in one per language.
+fn write_finder_data(set: &FareSet, out: &Path) -> std::io::Result<()> {
+    fs::create_dir_all(out.join("data"))?;
+    let fares: Vec<_> = set
+        .fares
+        .iter()
+        .filter(|f| f.depart > set.generated_on)
+        .map(|f| {
+            serde_json::json!([
+                f.origin, f.destination, f.airline, f.depart, f.return_date,
+                f.price_eur, f.typical_eur, f.discount_pct(), f.stops, f.booking_url,
+            ])
+        })
+        .collect();
+    fs::write(out.join("data/fares.json"), serde_json::json!({ "today": set.generated_on, "fares": fares }).to_string())?;
+    let mut used: Vec<&str> = set.fares.iter().flat_map(|f| [f.origin.as_str(), f.destination.as_str()]).collect();
+    used.sort_unstable();
+    used.dedup();
+    for lang in Lang::ALL {
+        let names: serde_json::Map<_, _> = used
+            .iter()
+            .filter_map(|c| places::find(c))
+            .map(|p| (p.code.to_string(), serde_json::json!({ "n": p.name(lang), "g": p.group.key() })))
+            .collect();
+        fs::write(out.join(format!("data/places-{}.json", lang.code())), serde_json::Value::Object(names).to_string())?;
+    }
+    Ok(())
 }

@@ -103,3 +103,13 @@ a.card:hover { box-shadow: 0 6px 20px rgba(20, 33, 61, .08); transform: translat
 .farebox dd { margin: 0; font-weight: 600; }
 
 footer { border-top: 1px solid var(--line); padding: 1rem 1.25rem; text-align: center; color: var(--muted); font-size: .85rem; }
+
+/* Lists of routes and airports */
+.links { list-style: none; padding: 0; margin: .5rem 0 2rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .4rem 1.2rem; }
+.links li { padding: .35rem 0; border-bottom: 1px solid var(--line); }
+.links a { font-weight: 600; text-decoration: none; }
+.links a:hover { text-decoration: underline; }
+.links.hubs { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+a.route { text-decoration: none; display: block; }
+a.route:hover { text-decoration: underline; }
+.post-page h2 { margin-top: 2rem; }
