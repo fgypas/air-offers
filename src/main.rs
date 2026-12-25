@@ -6,6 +6,7 @@
 //!   air-offers build            build the site into dist/
 //!   air-offers all              all three, in order
 
+mod about;
 mod advisories;
 mod fares;
 mod history;
@@ -221,8 +222,14 @@ fn load_posts() -> Res<Vec<Post>> {
         if path.extension().is_some_and(|x| x == "json") {
             let json = fs::read_to_string(&path).map_err(|e| e.to_string())?;
             let post: Post = serde_json::from_str(&json).map_err(|e| format!("{}: {e}", path.display()))?;
+            let mut post = post;
             for info in &post.places {
                 places::register(info);
+            }
+            // Template posts are rewritten with the current templates, so improvements to
+            // them reach older posts too. Posts written by Claude are kept as they are.
+            if !post.by_ai() {
+                post.texts = writer::template_texts(&post.fare);
             }
             posts.push(post);
         }

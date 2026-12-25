@@ -275,3 +275,34 @@ footer .logo { color: #39a0ff; }
   .brand { font-size: 1.05rem; }
   .hero { border-radius: 22px; }
 }
+
+/* What the site is: it finds offers, the booking happens elsewhere */
+.trust {
+  list-style: none; margin: 1.25rem 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: .75rem;
+}
+.trust li {
+  display: flex; gap: .6rem; align-items: flex-start; font-size: .93rem; font-weight: 500;
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: .85rem 1rem;
+}
+.trust b {
+  flex: none; display: grid; place-items: center; width: 1.4rem; height: 1.4rem; border-radius: 50%;
+  background: color-mix(in srgb, #12a150 16%, transparent); color: #12a150; font-size: .8rem;
+}
+.trust a { font-weight: 700; text-decoration: none; white-space: nowrap; }
+.trust-note {
+  font-size: .9rem; color: var(--muted); margin: 0 0 1rem;
+  padding: .6rem .9rem; border-radius: 12px; background: var(--soft);
+}
+.trust-note a { font-weight: 700; text-decoration: none; }
+.book-note { margin: .7rem 0 0; font-size: .85rem; color: var(--muted); text-align: center; }
+.foot-trust { color: #fff; font-weight: 600; }
+
+/* About page */
+.about section { margin-top: 2rem; }
+.about h2 { margin: 0 0 .5rem; font-size: 1.2rem; }
+.about p { margin: 0; font-size: 1.05rem; }
+.about .highlight {
+  background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--blue);
+  border-radius: 14px; padding: 1.1rem 1.3rem; box-shadow: var(--shadow);
+}

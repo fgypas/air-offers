@@ -9,6 +9,7 @@ use std::sync::OnceLock;
 use crate::fares::{Fare, FareSet};
 use crate::i18n::{self, fmt_date, fmt_range, fmt_eur, stops_text, t, Lang};
 use crate::places::{self, Group, OriginKind, PLACES};
+use crate::about;
 use crate::history::History;
 use crate::routes::{self, Route};
 use crate::writer::Post;
@@ -108,6 +109,9 @@ pub fn build(fares: &FareSet, all_posts: &[Post], history: &History, out: &Path)
         let home = &listed[..listed.len().min(HOME_LIMIT)];
         fs::write(dir.join("index.html"), home_page(lang, fares, home, &routes))?;
         fs::write(dir.join("finder.html"), finder_page(lang, fares))?;
+        fs::write(dir.join("about.html"), about::about_page(lang, fares))?;
+        sitemap.push(format!("{}/about.html", lang.code()));
+        pages += 1;
         fs::write(dir.join("feed.xml"), feed(lang, &listed[..listed.len().min(FEED_LIMIT)]))?;
         sitemap.push(format!("{}/index.html", lang.code()));
         sitemap.push(format!("{}/finder.html", lang.code()));
@@ -221,6 +225,7 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
   <nav>
     <a href="{root}{code}/index.html">{offers}</a>
     <a href="{root}{code}/finder.html">{finder}</a>
+    <a href="{root}{code}/about.html">{about}</a>
   </nav>
   <div class="langs">{switcher}</div>
 </header>
@@ -231,8 +236,9 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
 <footer>
   <div class="foot">
     <a class="brand" href="{root}{code}/index.html"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="currentColor"/><path fill="white" d="M51 28.5 36 26 26 10h-5l5 16-11 1.5-4-5H7l3 9.5-3 9.5h4l4-5L26 38l-5 16h5l10-16 15-2.5c2.5-.4 2.5-6.6 0-7Z"/></svg>air-offers<span>.com</span></a>
-    <nav><a href="{root}{code}/index.html">{offers}</a><a href="{root}{code}/finder.html">{finder}</a></nav>
+    <nav><a href="{root}{code}/index.html">{offers}</a><a href="{root}{code}/finder.html">{finder}</a><a href="{root}{code}/about.html">{about}</a></nav>
   </div>
+  <p class="foot-trust">{trust_only} {trust_pay}</p>
   <p>{footer} · {updated}</p>
   <p class="small">{advisory}</p>
 </footer>
@@ -244,6 +250,9 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
         description = esc(description),
         offers = esc(t(lang, "nav_offers")),
         finder = esc(t(lang, "nav_finder")),
+        about = esc(t(lang, "nav_about")),
+        trust_only = esc(t(lang, "trust_only")),
+        trust_pay = esc(t(lang, "trust_pay")),
         footer = esc(t(lang, "footer")),
         updated = esc(&updated),
         locale = lang.locale(),
@@ -285,8 +294,10 @@ fn home_page(lang: Lang, fares: &FareSet, posts: &[&Post], routes: &BTreeMap<Str
     {hubs}
   </div>
 </section>
+{trust}
 <h2 class="section">{latest}</h2>
 "#,
+        trust = trust_strip(lang),
         n_fares = esc(&t(lang, "results").replace("{n}", &fares.fares.len().to_string())),
         updated = esc(&t(lang, "updated").replace("{d}", &fmt_date(lang, fares.generated_on))),
         from_airport = esc(t(lang, "from_airport")),
@@ -380,12 +391,14 @@ fn post_page(lang: Lang, fares: &FareSet, post: &Post, rel: &str, routes: &BTree
     <dt>✈</dt><dd>{stops}</dd>
   </dl>
   {booking}
+  <p class="book-note">{book_note}</p>
   </div>
 </div>
 {paragraphs}{ai_note}
 {more}
 </article>"#,
         more = more_dates(lang, post, routes),
+        book_note = esc(t(lang, "book_note")),
         all = esc(t(lang, "all_offers")),
         title = esc(&text.title),
         summary = esc(&text.summary),
@@ -489,12 +502,14 @@ fn finder_page(lang: Lang, fares: &FareSet) -> String {
   <label>{l_sort}<select name="sort">{sorts}</select></label>
   <label class="check"><input type="checkbox" name="direct"> {direct}</label>
 </form>
+{note}
 <p id="count" class="muted" aria-live="polite"></p>
 <div id="results" class="cards"></div>
 <script type="application/json" id="finder-data">{data}</script>
 <script src="../assets/finder.js?v={v}"></script>"#,
         title = esc(t(lang, "nav_finder")),
         intro = esc(t(lang, "finder_intro")),
+        note = trust_note(lang, "about.html"),
         l_from = esc(t(lang, "from")),
         l_to = esc(t(lang, "to")),
         l_max = esc(t(lang, "max_price")),
@@ -656,4 +671,29 @@ fn write_finder_data(set: &FareSet, out: &Path) -> std::io::Result<()> {
         fs::write(out.join(format!("data/places-{}.json", lang.code())), serde_json::Value::Object(names).to_string())?;
     }
     Ok(())
+}
+
+/// Three short lines on what the site is, shown under the home page's hero.
+fn trust_strip(lang: Lang) -> String {
+    format!(
+        r#"<ul class="trust">
+  <li><b>✓</b> {}</li>
+  <li><b>✓</b> {}</li>
+  <li><b>✓</b> {} · <a href="about.html">{} →</a></li>
+</ul>"#,
+        esc(t(lang, "trust_only")),
+        esc(t(lang, "trust_pay")),
+        esc(t(lang, "trust_free")),
+        esc(t(lang, "how_it_works")),
+    )
+}
+
+/// One line above lists of fares: we find offers, the booking happens elsewhere.
+pub fn trust_note(lang: Lang, about_href: &str) -> String {
+    format!(
+        r#"<p class="trust-note">✓ {} {} <a href="{about_href}">{}</a></p>"#,
+        esc(t(lang, "trust_only")),
+        esc(t(lang, "trust_pay")),
+        esc(t(lang, "how_it_works")),
+    )
 }

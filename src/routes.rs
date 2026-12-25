@@ -179,6 +179,7 @@ pub fn route_page(lang: Lang, set: &FareSet, routes: &BTreeMap<String, Route>, r
     if route.fares.is_empty() {
         let _ = write!(body, r#"<p class="empty">{}</p>"#, esc(t(lang, "route_none")));
     } else {
+        body.push_str(&crate::site::trust_note(lang, "../about.html"));
         body.push_str(r#"<div class="cards same-route">"#);
         for fare in &route.fares {
             body.push_str(&fare_card(lang, fare));
@@ -240,7 +241,8 @@ pub fn hub_page(lang: Lang, set: &FareSet, routes: &BTreeMap<String, Route>, ori
         title = esc(&title),
         intro = esc(intro),
     );
-    // The five cheapest as cards, then every destination as a link.
+    // The cheapest as cards, then every destination as a link.
+    body.push_str(&crate::site::trust_note(lang, "../about.html"));
     body.push_str(r#"<div class="cards">"#);
     for r in list.iter().take(6) {
         if let Some(fare) = r.fares.first() {
