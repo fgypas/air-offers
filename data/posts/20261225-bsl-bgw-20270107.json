@@ -1,0 +1,92 @@
+{
+  "id": "20261225-bsl-bgw-20270107",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-BGW-20270107",
+    "origin": "BSL",
+    "destination": "BGW",
+    "airline": "VF",
+    "depart": "2027-01-07",
+    "return_date": "2027-01-26",
+    "price_eur": 137,
+    "typical_eur": 345,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/BSL0701BGW26011?t=VF17993322001799367900000475BSLSAWBGW18009411001800970200000605BGWSAWBSL_182d3266c1adb3ef112832d267caf51c_12108&search_date=18122026&expected_price_uuid=01a28b48-19fe-8030-21b4-bc9d7e9a3730&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2T_WvF_P1t13YX-Li6TOow&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=137&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Βαγδάτη από 137 € με επιστροφή",
+      "summary": "Με επιστροφή με VF, 7 Ιανουαρίου 2027 – 26 Ιανουαρίου 2027: 60% κάτω από τη συνήθη τιμή των 345 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Βασιλεία προς Βαγδάτη με VF στα 137 €, περίπου 60% φθηνότερα από τα συνήθη 345 €.",
+        "Αναχώρηση: 7 Ιανουαρίου 2027. Επιστροφή: 26 Ιανουαρίου 2027. 1 στάση.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Basel – Bagdad ab 137 € hin und zurück",
+      "summary": "Hin- und Rückflug mit VF, 7. Januar 2027 – 26. Januar 2027: 60 % unter dem üblichen Preis von 345 €.",
+      "paragraphs": [
+        "Mit VF von Basel nach Bagdad und zurück für 137 € – rund 60 % günstiger als die üblichen 345 €.",
+        "Hinflug: 7. Januar 2027. Rückflug: 26. Januar 2027. 1 Stopp.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Bagdad dès 137 € aller-retour",
+      "summary": "Aller-retour avec VF, 7 janvier 2027 – 26 janvier 2027 : 60 % sous le prix habituel de 345 €.",
+      "paragraphs": [
+        "Un aller-retour Bâle – Bagdad avec VF à 137 €, environ 60 % de moins que les 345 € habituels.",
+        "Aller : 7 janvier 2027. Retour : 26 janvier 2027. 1 escale.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Baghdad da 137 € andata e ritorno",
+      "summary": "Andata e ritorno con VF, 7 gennaio 2027 – 26 gennaio 2027: 60% in meno del solito prezzo di 345 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Basilea – Baghdad con VF a 137 €, circa il 60% in meno dei soliti 345 €.",
+        "Andata: 7 gennaio 2027. Ritorno: 26 gennaio 2027. 1 scalo.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Basel to Baghdad from €137 return",
+      "summary": "Round trip with VF, 7 January 2027 – 26 January 2027: 60% below the usual €345.",
+      "paragraphs": [
+        "VF has a round trip from Basel to Baghdad for €137, about 60% less than the usual €345.",
+        "Outbound: 7 January 2027. Return: 26 January 2027. 1 stop.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53
+    },
+    {
+      "code": "BGW",
+      "names": [
+        "Βαγδάτη",
+        "Bagdad",
+        "Bagdad",
+        "Baghdad",
+        "Baghdad"
+      ],
+      "group": "mideast",
+      "lat": 33.315241,
+      "lon": 44.3660671
+    }
+  ]
+}

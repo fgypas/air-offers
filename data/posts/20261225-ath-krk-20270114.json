@@ -1,0 +1,92 @@
+{
+  "id": "20261225-ath-krk-20270114",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "ATH-KRK-20270114",
+    "origin": "ATH",
+    "destination": "KRK",
+    "airline": "Ryanair",
+    "depart": "2027-01-14",
+    "return_date": "2027-01-16",
+    "price_eur": 96,
+    "typical_eur": 191,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/ATH1401KRK16011?t=FR17999424001800002100001055ATHBUDKRK18001260001800219300001495KRKMXPBGYATH_2f9c0b323faace69fcda03e34eca65a2_8434&search_date=25122026&expected_price_uuid=01a2ac5f-ecab-8030-ea8d-1b28f196a61c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2NY8coBgx6-epdC7KzuKdA&expected_price_source=share&expected_price_currency=eur&expected_price=96&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Αθήνα – Κρακοβία από 96 € με επιστροφή",
+      "summary": "Με επιστροφή με Ryanair, 14 Ιανουαρίου 2027 – 16 Ιανουαρίου 2027: 50% κάτω από τη συνήθη τιμή των 191 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Αθήνα προς Κρακοβία με Ryanair στα 96 €, περίπου 50% φθηνότερα από τα συνήθη 191 €.",
+        "Αναχώρηση: 14 Ιανουαρίου 2027. Επιστροφή: 16 Ιανουαρίου 2027. 1 στάση.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Athen – Cracow ab 96 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Ryanair, 14. Januar 2027 – 16. Januar 2027: 50 % unter dem üblichen Preis von 191 €.",
+      "paragraphs": [
+        "Mit Ryanair von Athen nach Cracow und zurück für 96 € – rund 50 % günstiger als die üblichen 191 €.",
+        "Hinflug: 14. Januar 2027. Rückflug: 16. Januar 2027. 1 Stopp.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Athènes – Cracovie dès 96 € aller-retour",
+      "summary": "Aller-retour avec Ryanair, 14 janvier 2027 – 16 janvier 2027 : 50 % sous le prix habituel de 191 €.",
+      "paragraphs": [
+        "Un aller-retour Athènes – Cracovie avec Ryanair à 96 €, environ 50 % de moins que les 191 € habituels.",
+        "Aller : 14 janvier 2027. Retour : 16 janvier 2027. 1 escale.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Atene – Cracovia da 96 € andata e ritorno",
+      "summary": "Andata e ritorno con Ryanair, 14 gennaio 2027 – 16 gennaio 2027: 50% in meno del solito prezzo di 191 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Atene – Cracovia con Ryanair a 96 €, circa il 50% in meno dei soliti 191 €.",
+        "Andata: 14 gennaio 2027. Ritorno: 16 gennaio 2027. 1 scalo.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Athens to Krakow from €96 return",
+      "summary": "Round trip with Ryanair, 14 January 2027 – 16 January 2027: 50% below the usual €191.",
+      "paragraphs": [
+        "Ryanair has a round trip from Athens to Krakow for €96, about 50% less than the usual €191.",
+        "Outbound: 14 January 2027. Return: 16 January 2027. 1 stop.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ATH",
+      "names": [
+        "Αθήνα",
+        "Athen",
+        "Athènes",
+        "Atene",
+        "Athens"
+      ],
+      "group": "gr",
+      "lat": 37.94,
+      "lon": 23.94
+    },
+    {
+      "code": "KRK",
+      "names": [
+        "Κρακοβία",
+        "Cracow",
+        "Cracovie",
+        "Cracovia",
+        "Krakow"
+      ],
+      "group": "europe",
+      "lat": 50.0646501,
+      "lon": 19.9449799
+    }
+  ]
+}

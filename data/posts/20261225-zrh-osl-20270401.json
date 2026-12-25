@@ -1,0 +1,92 @@
+{
+  "id": "20261225-zrh-osl-20270401",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "ZRH-OSL-20270401",
+    "origin": "ZRH",
+    "destination": "OSL",
+    "airline": "Norwegian",
+    "depart": "2027-04-01",
+    "return_date": "2027-04-04",
+    "price_eur": 104,
+    "typical_eur": 191,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/ZRH0104OSL04041?t=DY18065916001806600000000140ZRHOSL18068241001806832500000140OSLZRH_4d0cc9e2d8908b95a300f647d8604297_9177&search_date=22122026&expected_price_uuid=01a29f26-745b-8040-6cbd-4664435dc319&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=9EXttqRsd5eN7zqzxFugcA&expected_price_source=share&expected_price_currency=eur&expected_price=104&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Ζυρίχη – Όσλο από 104 € με επιστροφή",
+      "summary": "Με επιστροφή με Norwegian, 1 Απριλίου 2027 – 4 Απριλίου 2027: 46% κάτω από τη συνήθη τιμή των 191 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Ζυρίχη προς Όσλο με Norwegian στα 104 €, περίπου 46% φθηνότερα από τα συνήθη 191 €.",
+        "Αναχώρηση: 1 Απριλίου 2027. Επιστροφή: 4 Απριλίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Zürich – Oslo ab 104 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Norwegian, 1. April 2027 – 4. April 2027: 46 % unter dem üblichen Preis von 191 €.",
+      "paragraphs": [
+        "Mit Norwegian von Zürich nach Oslo und zurück für 104 € – rund 46 % günstiger als die üblichen 191 €.",
+        "Hinflug: 1. April 2027. Rückflug: 4. April 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Zurich – Oslo dès 104 € aller-retour",
+      "summary": "Aller-retour avec Norwegian, 1 avril 2027 – 4 avril 2027 : 46 % sous le prix habituel de 191 €.",
+      "paragraphs": [
+        "Un aller-retour Zurich – Oslo avec Norwegian à 104 €, environ 46 % de moins que les 191 € habituels.",
+        "Aller : 1 avril 2027. Retour : 4 avril 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Zurigo – Oslo da 104 € andata e ritorno",
+      "summary": "Andata e ritorno con Norwegian, 1 aprile 2027 – 4 aprile 2027: 46% in meno del solito prezzo di 191 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Zurigo – Oslo con Norwegian a 104 €, circa il 46% in meno dei soliti 191 €.",
+        "Andata: 1 aprile 2027. Ritorno: 4 aprile 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Zurich to Oslo from €104 return",
+      "summary": "Round trip with Norwegian, 1 April 2027 – 4 April 2027: 46% below the usual €191.",
+      "paragraphs": [
+        "Norwegian has a round trip from Zurich to Oslo for €104, about 46% less than the usual €191.",
+        "Outbound: 1 April 2027. Return: 4 April 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ZRH",
+      "names": [
+        "Ζυρίχη",
+        "Zürich",
+        "Zurich",
+        "Zurigo",
+        "Zurich"
+      ],
+      "group": "ch",
+      "lat": 47.46,
+      "lon": 8.55
+    },
+    {
+      "code": "OSL",
+      "names": [
+        "Όσλο",
+        "Oslo",
+        "Oslo",
+        "Oslo",
+        "Oslo"
+      ],
+      "group": "europe",
+      "lat": 59.9138688,
+      "lon": 10.7522454
+    }
+  ]
+}

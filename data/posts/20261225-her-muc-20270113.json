@@ -1,0 +1,92 @@
+{
+  "id": "20261225-her-muc-20270113",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "HER-MUC-20270113",
+    "origin": "HER",
+    "destination": "MUC",
+    "airline": "Sky Express",
+    "depart": "2027-01-13",
+    "return_date": "2027-01-16",
+    "price_eur": 224,
+    "typical_eur": 390,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/HER1301MUC16011?t=GQ17998767001799928000000915HERATHMUC18001044001800172800001080MUCATHHER_50cb492aa4aa965a90316f5c0d717ec7_19673&search_date=24122026&expected_price_uuid=01a2a98a-2d3e-8040-a953-3377d9cbdcbf&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=T5Cz5VwA0eKDZu2uyI5L4g&expected_price_source=share&expected_price_currency=eur&expected_price=224&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Ηράκλειο – Μόναχο από 224 € με επιστροφή",
+      "summary": "Με επιστροφή με Sky Express, 13 Ιανουαρίου 2027 – 16 Ιανουαρίου 2027: 43% κάτω από τη συνήθη τιμή των 390 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Ηράκλειο προς Μόναχο με Sky Express στα 224 €, περίπου 43% φθηνότερα από τα συνήθη 390 €.",
+        "Αναχώρηση: 13 Ιανουαρίου 2027. Επιστροφή: 16 Ιανουαρίου 2027. 1 στάση.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Heraklion – München ab 224 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Sky Express, 13. Januar 2027 – 16. Januar 2027: 43 % unter dem üblichen Preis von 390 €.",
+      "paragraphs": [
+        "Mit Sky Express von Heraklion nach München und zurück für 224 € – rund 43 % günstiger als die üblichen 390 €.",
+        "Hinflug: 13. Januar 2027. Rückflug: 16. Januar 2027. 1 Stopp.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Héraklion – Munich dès 224 € aller-retour",
+      "summary": "Aller-retour avec Sky Express, 13 janvier 2027 – 16 janvier 2027 : 43 % sous le prix habituel de 390 €.",
+      "paragraphs": [
+        "Un aller-retour Héraklion – Munich avec Sky Express à 224 €, environ 43 % de moins que les 390 € habituels.",
+        "Aller : 13 janvier 2027. Retour : 16 janvier 2027. 1 escale.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Heraklion – Monaco di Baviera da 224 € andata e ritorno",
+      "summary": "Andata e ritorno con Sky Express, 13 gennaio 2027 – 16 gennaio 2027: 43% in meno del solito prezzo di 390 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Heraklion – Monaco di Baviera con Sky Express a 224 €, circa il 43% in meno dei soliti 390 €.",
+        "Andata: 13 gennaio 2027. Ritorno: 16 gennaio 2027. 1 scalo.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Heraklion to Munich from €224 return",
+      "summary": "Round trip with Sky Express, 13 January 2027 – 16 January 2027: 43% below the usual €390.",
+      "paragraphs": [
+        "Sky Express has a round trip from Heraklion to Munich for €224, about 43% less than the usual €390.",
+        "Outbound: 13 January 2027. Return: 16 January 2027. 1 stop.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "HER",
+      "names": [
+        "Ηράκλειο",
+        "Heraklion",
+        "Héraklion",
+        "Heraklion",
+        "Heraklion"
+      ],
+      "group": "gr",
+      "lat": 35.34,
+      "lon": 25.18
+    },
+    {
+      "code": "MUC",
+      "names": [
+        "Μόναχο",
+        "München",
+        "Munich",
+        "Monaco di Baviera",
+        "Munich"
+      ],
+      "group": "europe",
+      "lat": 48.1391265,
+      "lon": 11.5801863
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "20261225-skg-lhr-20270125",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-LHR-20270125",
+    "origin": "SKG",
+    "destination": "LHR",
+    "airline": "Ryanair",
+    "depart": "2027-01-25",
+    "return_date": "2027-01-29",
+    "price_eur": 77,
+    "typical_eur": 147,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/SKG2501LON29011?t=FR18008766001800882000000210SKGSTN18012411001801259700000190STNSKG_d95f2d1b5db31faf337b9492bc18b965_6810&search_date=23122026&expected_price_uuid=01a2a4d8-667b-8031-21cc-d46c8f59c3cf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=H8gX5709pLZxZzveacq70w&expected_price_source=share&expected_price_currency=eur&expected_price=77&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Λονδίνο από 77 € με επιστροφή",
+      "summary": "Με επιστροφή με Ryanair, 25 Ιανουαρίου 2027 – 29 Ιανουαρίου 2027: 48% κάτω από τη συνήθη τιμή των 147 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Θεσσαλονίκη προς Λονδίνο με Ryanair στα 77 €, περίπου 48% φθηνότερα από τα συνήθη 147 €.",
+        "Αναχώρηση: 25 Ιανουαρίου 2027. Επιστροφή: 29 Ιανουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – London ab 77 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Ryanair, 25. Januar 2027 – 29. Januar 2027: 48 % unter dem üblichen Preis von 147 €.",
+      "paragraphs": [
+        "Mit Ryanair von Thessaloniki nach London und zurück für 77 € – rund 48 % günstiger als die üblichen 147 €.",
+        "Hinflug: 25. Januar 2027. Rückflug: 29. Januar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Londres dès 77 € aller-retour",
+      "summary": "Aller-retour avec Ryanair, 25 janvier 2027 – 29 janvier 2027 : 48 % sous le prix habituel de 147 €.",
+      "paragraphs": [
+        "Un aller-retour Thessalonique – Londres avec Ryanair à 77 €, environ 48 % de moins que les 147 € habituels.",
+        "Aller : 25 janvier 2027. Retour : 29 janvier 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Londra da 77 € andata e ritorno",
+      "summary": "Andata e ritorno con Ryanair, 25 gennaio 2027 – 29 gennaio 2027: 48% in meno del solito prezzo di 147 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Salonicco – Londra con Ryanair a 77 €, circa il 48% in meno dei soliti 147 €.",
+        "Andata: 25 gennaio 2027. Ritorno: 29 gennaio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki to London from €77 return",
+      "summary": "Round trip with Ryanair, 25 January 2027 – 29 January 2027: 48% below the usual €147.",
+      "paragraphs": [
+        "Ryanair has a round trip from Thessaloniki to London for €77, about 48% less than the usual €147.",
+        "Outbound: 25 January 2027. Return: 29 January 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97
+    },
+    {
+      "code": "LHR",
+      "names": [
+        "Λονδίνο",
+        "London",
+        "Londres",
+        "Londra",
+        "London"
+      ],
+      "group": "europe",
+      "lat": 51.47,
+      "lon": -0.45
+    }
+  ]
+}
