@@ -73,7 +73,8 @@
       ],
       "group": "ch",
       "lat": 47.46,
-      "lon": 8.55
+      "lon": 8.55,
+      "country": "CH"
     },
     {
       "code": "CTA",
@@ -86,7 +87,8 @@
       ],
       "group": "europe",
       "lat": 37.507777,
-      "lon": 15.083051
+      "lon": 15.083051,
+      "country": "IT"
     }
   ]
 }

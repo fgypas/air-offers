@@ -73,7 +73,8 @@
       ],
       "group": "gr",
       "lat": 37.94,
-      "lon": 23.94
+      "lon": 23.94,
+      "country": "GR"
     },
     {
       "code": "BTS",
@@ -86,7 +87,8 @@
       ],
       "group": "europe",
       "lat": 48.148696,
-      "lon": 17.107676
+      "lon": 17.107676,
+      "country": "SK"
     }
   ]
 }

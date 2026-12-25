@@ -73,7 +73,8 @@
       ],
       "group": "gr",
       "lat": 40.52,
-      "lon": 22.97
+      "lon": 22.97,
+      "country": "GR"
     },
     {
       "code": "MLA",
@@ -86,7 +87,8 @@
       ],
       "group": "europe",
       "lat": 35.849877,
-      "lon": 14.495359
+      "lon": 14.495359,
+      "country": "MT"
     }
   ]
 }

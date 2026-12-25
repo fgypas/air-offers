@@ -73,7 +73,8 @@
       ],
       "group": "ch",
       "lat": 47.59,
-      "lon": 7.53
+      "lon": 7.53,
+      "country": "CH"
     },
     {
       "code": "VLC",
@@ -86,7 +87,8 @@
       ],
       "group": "europe",
       "lat": 39.469807,
-      "lon": -0.376277
+      "lon": -0.376277,
+      "country": "ES"
     }
   ]
 }

@@ -73,7 +73,8 @@
       ],
       "group": "ch",
       "lat": 47.59,
-      "lon": 7.53
+      "lon": 7.53,
+      "country": "CH"
     },
     {
       "code": "FUE",
@@ -86,7 +87,8 @@
       ],
       "group": "europe",
       "lat": 28.500476,
-      "lon": -13.862747
+      "lon": -13.862747,
+      "country": "ES"
     }
   ]
 }

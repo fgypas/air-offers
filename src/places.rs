@@ -87,11 +87,17 @@ pub struct Place {
     pub lat: f64,
     pub lon: f64,
     pub origin: OriginKind,
+    /// ISO country code; empty for built-in places, which use `builtin_country`.
+    pub country: &'static str,
 }
 
 impl Place {
     pub fn name(&self, lang: Lang) -> &'static str {
         self.names[lang.index()]
+    }
+
+    pub fn country(&self) -> &'static str {
+        if self.country.is_empty() { builtin_country(self.code) } else { self.country }
     }
 
     pub fn is_home(&self) -> bool {
@@ -104,7 +110,7 @@ use OriginKind::{Home, None as No, World};
 
 macro_rules! place {
     ($code:literal, [$($n:literal),+], $group:expr, $lat:literal, $lon:literal, $origin:expr) => {
-        Place { code: $code, names: [$($n),+], group: $group, lat: $lat, lon: $lon, origin: $origin }
+        Place { code: $code, names: [$($n),+], group: $group, lat: $lat, lon: $lon, origin: $origin, country: "" }
     };
 }
 
@@ -163,6 +169,39 @@ pub struct PlaceInfo {
     pub group: String,
     pub lat: f64,
     pub lon: f64,
+    /// ISO country code.
+    #[serde(default)]
+    pub country: String,
+}
+
+/// The country of a built-in place.
+fn builtin_country(code: &str) -> &'static str {
+    match code {
+        "ATH" | "SKG" | "HER" | "RHO" | "CFU" | "JTR" | "JMK" | "CHQ" => "GR",
+        "ZRH" | "GVA" | "BSL" => "CH",
+        "LHR" => "GB",
+        "CDG" => "FR",
+        "AMS" => "NL",
+        "BER" => "DE",
+        "MXP" | "FCO" => "IT",
+        "BCN" | "MAD" => "ES",
+        "LIS" => "PT",
+        "VIE" => "AT",
+        "PRG" => "CZ",
+        "CPH" => "DK",
+        "IST" => "TR",
+        "LCA" => "CY",
+        "DXB" => "AE",
+        "TLV" => "IL",
+        "CAI" => "EG",
+        "RAK" => "MA",
+        "BKK" => "TH",
+        "SIN" => "SG",
+        "HND" => "JP",
+        "JFK" => "US",
+        "YUL" | "YYZ" => "CA",
+        _ => "",
+    }
 }
 
 /// Places added at run time, from fetched fares and saved posts.
@@ -184,6 +223,7 @@ pub fn register(info: &PlaceInfo) -> &'static Place {
         lat: info.lat,
         lon: info.lon,
         origin: OriginKind::None,
+        country: leak(&info.country),
     }));
     EXTRA.write().expect("places lock").push(place);
     place
@@ -212,6 +252,7 @@ impl Place {
             group: self.group.key().to_string(),
             lat: self.lat,
             lon: self.lon,
+            country: self.country().to_string(),
         }
     }
 }

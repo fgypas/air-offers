@@ -73,7 +73,8 @@
       ],
       "group": "gr",
       "lat": 40.52,
-      "lon": 22.97
+      "lon": 22.97,
+      "country": "GR"
     },
     {
       "code": "LHR",
@@ -86,7 +87,8 @@
       ],
       "group": "europe",
       "lat": 51.47,
-      "lon": -0.45
+      "lon": -0.45,
+      "country": "GB"
     }
   ]
 }

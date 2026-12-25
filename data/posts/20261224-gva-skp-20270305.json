@@ -73,7 +73,8 @@
       ],
       "group": "ch",
       "lat": 46.24,
-      "lon": 6.11
+      "lon": 6.11,
+      "country": "CH"
     },
     {
       "code": "SKP",
@@ -86,7 +87,8 @@
       ],
       "group": "europe",
       "lat": 42.005127,
-      "lon": 21.440756
+      "lon": 21.440756,
+      "country": "MK"
     }
   ]
 }

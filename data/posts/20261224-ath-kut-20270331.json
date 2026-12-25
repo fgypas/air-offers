@@ -73,7 +73,8 @@
       ],
       "group": "gr",
       "lat": 37.94,
-      "lon": 23.94
+      "lon": 23.94,
+      "country": "GR"
     },
     {
       "code": "KUT",
@@ -86,7 +87,8 @@
       ],
       "group": "europe",
       "lat": 42.266343,
-      "lon": 42.718059
+      "lon": 42.718059,
+      "country": "GE"
     }
   ]
 }

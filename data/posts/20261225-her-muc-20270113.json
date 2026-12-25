@@ -73,7 +73,8 @@
       ],
       "group": "gr",
       "lat": 35.34,
-      "lon": 25.18
+      "lon": 25.18,
+      "country": "GR"
     },
     {
       "code": "MUC",
@@ -86,7 +87,8 @@
       ],
       "group": "europe",
       "lat": 48.1391265,
-      "lon": 11.5801863
+      "lon": 11.5801863,
+      "country": "DE"
     }
   ]
 }

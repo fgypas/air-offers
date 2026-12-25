@@ -1,0 +1,25 @@
+{
+  "fetched_on": "2026-12-25",
+  "source": "Auswärtiges Amt (German Federal Foreign Office): Reisewarnung",
+  "do_not_travel": [
+    "AF",
+    "BY",
+    "CF",
+    "HT",
+    "IQ",
+    "IR",
+    "LY",
+    "ML",
+    "MM",
+    "NE",
+    "PS",
+    "RU",
+    "SA",
+    "SD",
+    "SO",
+    "SS",
+    "SY",
+    "UA",
+    "YE"
+  ]
+}

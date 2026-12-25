@@ -73,7 +73,8 @@
       ],
       "group": "gr",
       "lat": 37.94,
-      "lon": 23.94
+      "lon": 23.94,
+      "country": "GR"
     },
     {
       "code": "KRK",
@@ -86,7 +87,8 @@
       ],
       "group": "europe",
       "lat": 50.0646501,
-      "lon": 19.9449799
+      "lon": 19.9449799,
+      "country": "PL"
     }
   ]
 }

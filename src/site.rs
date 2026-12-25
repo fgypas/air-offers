@@ -46,7 +46,8 @@ const STYLE: &str = include_str!("../assets/style.css");
 const SITE_JS: &str = include_str!("../assets/site.js");
 const FINDER_JS: &str = include_str!("../assets/finder.js");
 
-pub fn build(fares: &FareSet, posts: &[Post], out: &Path) -> std::io::Result<usize> {
+pub fn build(fares: &FareSet, all_posts: &[Post], out: &Path) -> std::io::Result<usize> {
+    let posts = all_posts;
     if out.exists() {
         fs::remove_dir_all(out)?;
     }
@@ -64,9 +65,15 @@ pub fn build(fares: &FareSet, posts: &[Post], out: &Path) -> std::io::Result<usi
     // Not a Jekyll site: serve the files as they are.
     fs::write(out.join(".nojekyll"), "")?;
 
+    // Posts to countries now under a "Do Not Travel" advisory are not published.
+    let excluded = |p: &&Post| {
+        fares.excluded_countries.contains(places::get(&p.fare.destination).country())
+    };
+    let posts: Vec<&Post> = posts.iter().filter(|p| !excluded(p)).collect();
     // Newest first; offers that have already departed drop off the list.
     let mut listed: Vec<&Post> = posts
         .iter()
+        .copied()
         .filter(|p| p.fare.depart > fares.generated_on)
         .collect();
     listed.sort_by(|a, b| {
@@ -87,7 +94,7 @@ pub fn build(fares: &FareSet, posts: &[Post], out: &Path) -> std::io::Result<usi
         sitemap.push(format!("{}/index.html", lang.code()));
         sitemap.push(format!("{}/finder.html", lang.code()));
         pages += 2;
-        for post in posts {
+        for post in &posts {
             let rel = format!("offers/{}.html", post.id);
             fs::write(dir.join(&rel), post_page(lang, fares, post, &rel))?;
             pages += 1;
@@ -187,6 +194,7 @@ fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &str, 
 </main>
 <footer>
   <p>{footer} · {updated}</p>
+  <p class="small">{advisory}</p>
 </footer>
 <script src="{root}assets/site.js"></script>
 </body>
@@ -199,6 +207,15 @@ fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &str, 
         footer = esc(t(lang, "footer")),
         updated = esc(&updated),
         locale = lang.locale(),
+        advisory = advisory_note(lang),
+    )
+}
+
+/// The footer line about destinations left out, with a link to the source.
+fn advisory_note(lang: Lang) -> String {
+    format!(
+        r#"{} <a href="https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/reise-und-sicherheitshinweise" rel="noopener">auswaertiges-amt.de</a>"#,
+        esc(t(lang, "excluded_note"))
     )
 }
 

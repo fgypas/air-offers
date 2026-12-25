@@ -6,6 +6,7 @@
 //!   air-offers build            build the site into dist/
 //!   air-offers all              all three, in order
 
+mod advisories;
 mod fares;
 mod history;
 mod i18n;
@@ -28,6 +29,8 @@ use writer::{ClaudeWriter, Post, WriteError};
 
 const FARES_FILE: &str = "data/fares.json";
 const HISTORY_FILE: &str = "data/history.json";
+const ADVISORIES_FILE: &str = "data/advisories.json";
+const EXCLUSIONS_FILE: &str = "data/exclusions.json";
 const POSTS_DIR: &str = "data/posts";
 const OUT_DIR: &str = "dist";
 
@@ -82,9 +85,42 @@ fn setting(var: &str, file: &str) -> Option<String> {
         .filter(|v| !v.is_empty())
 }
 
+/// Countries to leave out: today's official travel warnings (or the last saved list if the
+/// feed cannot be read), plus any added by hand.
+async fn load_advisories(today: NaiveDate) -> Res<advisories::Advisories> {
+    let mut list = load_official_advisories(today).await?;
+    if let Ok(json) = fs::read_to_string(EXCLUSIONS_FILE) {
+        let manual: advisories::Manual =
+            serde_json::from_str(&json).map_err(|e| format!("{EXCLUSIONS_FILE}: {e}"))?;
+        list.add_manual(&manual);
+    }
+    println!("fetch: leaving out {} countries: {:?}", list.do_not_travel.len(), list.do_not_travel);
+    Ok(list)
+}
+
+async fn load_official_advisories(today: NaiveDate) -> Res<advisories::Advisories> {
+    match advisories::fetch(today).await {
+        Ok(a) => {
+            let json = serde_json::to_string_pretty(&a).map_err(|e| e.to_string())?;
+            fs::create_dir_all("data").map_err(|e| e.to_string())?;
+            fs::write(ADVISORIES_FILE, json).map_err(|e| format!("{ADVISORIES_FILE}: {e}"))?;
+            Ok(a)
+        }
+        Err(e) => {
+            let saved = fs::read_to_string(ADVISORIES_FILE)
+                .map_err(|_| format!("{e}, and no saved list in {ADVISORIES_FILE}"))?;
+            let a: advisories::Advisories =
+                serde_json::from_str(&saved).map_err(|e| format!("{ADVISORIES_FILE}: {e}"))?;
+            eprintln!("fetch: {e}; using the list saved on {:?}", a.fetched_on);
+            Ok(a)
+        }
+    }
+}
+
 async fn fetch() -> Res {
     let today = today();
-    let set = match setting("TRAVELPAYOUTS_TOKEN", ".travelpayouts-token") {
+    let advisories = load_advisories(today).await?;
+    let mut set = match setting("TRAVELPAYOUTS_TOKEN", ".travelpayouts-token") {
         Some(token) => {
             let marker = setting("TRAVELPAYOUTS_MARKER", ".travelpayouts-marker");
             let mut tp = Travelpayouts::new(token, marker);
@@ -99,7 +135,14 @@ async fn fetch() -> Res {
             fs::create_dir_all("data").map_err(|e| e.to_string())?;
             let json = serde_json::to_string_pretty(&history).map_err(|e| e.to_string())?;
             fs::write(HISTORY_FILE, json).map_err(|e| format!("{HISTORY_FILE}: {e}"))?;
-            FareSet { generated_on: today, source: "travelpayouts".into(), sample: false, fares, places }
+            FareSet {
+                generated_on: today,
+                source: "travelpayouts".into(),
+                sample: false,
+                fares,
+                places,
+                excluded_countries: Default::default(),
+            }
         }
         None => {
             let provider = SampleProvider;
@@ -110,9 +153,19 @@ async fn fetch() -> Res {
                 sample: provider.is_sample(),
                 fares,
                 places: Vec::new(),
+                excluded_countries: Default::default(),
             }
         }
     };
+    // Leave out destinations under a "Do Not Travel" advisory.
+    let before = set.fares.len();
+    set.fares.retain(|f| !advisories.excludes(places::get(&f.destination).country()));
+    // The places of excluded fares stay listed, so posts saved before a country was
+    // excluded can still be recognised and hidden.
+    set.excluded_countries = advisories.do_not_travel.clone();
+    if before > set.fares.len() {
+        println!("fetch: left out {} fares to Do Not Travel countries", before - set.fares.len());
+    }
     fs::create_dir_all("data").map_err(|e| e.to_string())?;
     let json = serde_json::to_string_pretty(&set).map_err(|e| e.to_string())?;
     fs::write(FARES_FILE, json).map_err(|e| format!("{FARES_FILE}: {e}"))?;

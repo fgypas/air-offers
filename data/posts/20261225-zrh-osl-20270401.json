@@ -73,7 +73,8 @@
       ],
       "group": "ch",
       "lat": 47.46,
-      "lon": 8.55
+      "lon": 8.55,
+      "country": "CH"
     },
     {
       "code": "OSL",
@@ -86,7 +87,8 @@
       ],
       "group": "europe",
       "lat": 59.9138688,
-      "lon": 10.7522454
+      "lon": 10.7522454,
+      "country": "NO"
     }
   ]
 }

@@ -73,7 +73,8 @@
       ],
       "group": "ch",
       "lat": 47.59,
-      "lon": 7.53
+      "lon": 7.53,
+      "country": "CH"
     },
     {
       "code": "BGW",
@@ -86,7 +87,8 @@
       ],
       "group": "mideast",
       "lat": 33.315241,
-      "lon": 44.3660671
+      "lon": 44.3660671,
+      "country": "IQ"
     }
   ]
 }

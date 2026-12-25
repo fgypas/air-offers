@@ -1,0 +1,4 @@
+{
+  "note": "Countries to leave out by hand, as ISO 3166-1 alpha-2 codes (for example \"IQ\"), in addition to the German Federal Foreign Office's travel warnings. Use it for countries the Swiss FDFA advises against travelling to (https://www.eda.admin.ch/eda/en/fdfa/representations-and-travel-advice.html), which has no machine-readable feed.",
+  "countries": []
+}

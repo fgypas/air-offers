@@ -140,6 +140,13 @@ const STRINGS: &[(&str, [&str; 5])] = &[
     ("grp_asia", ["Ασία", "Asien", "Asie", "Asia", "Asia"]),
     ("grp_americas", ["Αμερική", "Amerika", "Amériques", "Americhe", "Americas"]),
     ("grp_oceania", ["Ωκεανία", "Ozeanien", "Océanie", "Oceania", "Oceania"]),
+    ("excluded_note", [
+        "Δεν εμφανίζονται προορισμοί για τους οποίους ισχύει επίσημη ταξιδιωτική προειδοποίηση (Reisewarnung) του Ομοσπονδιακού Υπουργείου Εξωτερικών της Γερμανίας.",
+        "Ziele mit einer offiziellen Reisewarnung des deutschen Auswärtigen Amts werden nicht angezeigt.",
+        "Les destinations faisant l’objet d’un avertissement officiel aux voyageurs (Reisewarnung) du ministère fédéral allemand des Affaires étrangères ne sont pas affichées.",
+        "Le destinazioni con un avviso ufficiale di sconsiglio di viaggio (Reisewarnung) del Ministero federale degli Esteri tedesco non sono mostrate.",
+        "Destinations under an official travel warning (Reisewarnung) from the German Federal Foreign Office are not shown.",
+    ]),
     ("choose_lang", ["Επιλέξτε γλώσσα", "Sprache wählen", "Choisissez votre langue", "Scegli la lingua", "Choose your language"]),
 ];
 

@@ -91,10 +91,12 @@ impl Travelpayouts {
     pub async fn load_cities(&mut self) -> Result<(), String> {
         let mut cities: HashMap<String, City> = HashMap::new();
         for lang in Lang::ALL {
+            eprintln!("fetch: city names ({})", lang.code());
             let url = format!("https://api.travelpayouts.com/data/{}/cities.json", lang.code());
             let body = self
                 .http
                 .get(&url)
+                .timeout(Duration::from_secs(120))
                 .send()
                 .await
                 .and_then(|r| r.error_for_status())
@@ -151,6 +153,7 @@ impl Travelpayouts {
         let mut fares: HashMap<String, Fare> = HashMap::new();
         let (mut calls, mut failures, mut last_error) = (0, 0, String::new());
         for origin in PLACES.iter().filter(|p| p.origin != OriginKind::None) {
+            eprintln!("fetch: searching from {} ({} so far)", origin.code, fares.len());
             for month in &months {
                 calls += 1;
                 match self.query(api_code(origin), month).await {
@@ -283,6 +286,7 @@ impl Travelpayouts {
             group: Group::for_country(&city.country).key().to_string(),
             lat: city.lat,
             lon: city.lon,
+            country: city.country.clone(),
         }))
     }
 

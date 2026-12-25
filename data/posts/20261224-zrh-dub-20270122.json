@@ -73,7 +73,8 @@
       ],
       "group": "ch",
       "lat": 47.46,
-      "lon": 8.55
+      "lon": 8.55,
+      "country": "CH"
     },
     {
       "code": "DUB",
@@ -86,7 +87,8 @@
       ],
       "group": "europe",
       "lat": 53.349905,
-      "lon": -6.260267
+      "lon": -6.260267,
+      "country": "IE"
     }
   ]
 }
