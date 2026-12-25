@@ -1,0 +1,94 @@
+{
+  "id": "20261225-bsl-vno-20270201",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-VNO-20270201",
+    "origin": "BSL",
+    "destination": "VNO",
+    "airline": "easyJet",
+    "depart": "2027-02-01",
+    "return_date": "2027-02-07",
+    "price_eur": 84,
+    "typical_eur": 198,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/BSL0102VNO07021?t=W618014655001801491300000370BSLBUDVNO18019920001802016000000460VNOKRKBSL_b6769b40916aea1728e338302eff1426_7361&search_date=25122026&expected_price_uuid=01a2ad2e-816d-8030-ab0c-50397492832c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pxU31H8iUBDVLfJpTHtc4g&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=84&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Βίλνιους από 84 € με επιστροφή",
+      "summary": "Με επιστροφή με easyJet, 1 Φεβρουαρίου 2027 – 7 Φεβρουαρίου 2027: 58% κάτω από τη συνήθη τιμή των 198 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Βασιλεία προς Βίλνιους με easyJet στα 84 €, περίπου 58% φθηνότερα από τα συνήθη 198 €.",
+        "Αναχώρηση: 1 Φεβρουαρίου 2027. Επιστροφή: 7 Φεβρουαρίου 2027. 1 στάση.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Basel – Vilnius ab 84 € hin und zurück",
+      "summary": "Hin- und Rückflug mit easyJet, 1. Februar 2027 – 7. Februar 2027: 58 % unter dem üblichen Preis von 198 €.",
+      "paragraphs": [
+        "Mit easyJet von Basel nach Vilnius und zurück für 84 € – rund 58 % günstiger als die üblichen 198 €.",
+        "Hinflug: 1. Februar 2027. Rückflug: 7. Februar 2027. 1 Stopp.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Vilnius dès 84 € aller-retour",
+      "summary": "Aller-retour avec easyJet, 1 février 2027 – 7 février 2027 : 58 % sous le prix habituel de 198 €.",
+      "paragraphs": [
+        "Un aller-retour Bâle – Vilnius avec easyJet à 84 €, environ 58 % de moins que les 198 € habituels.",
+        "Aller : 1 février 2027. Retour : 7 février 2027. 1 escale.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Vilnius da 84 € andata e ritorno",
+      "summary": "Andata e ritorno con easyJet, 1 febbraio 2027 – 7 febbraio 2027: 58% in meno del solito prezzo di 198 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Basilea – Vilnius con easyJet a 84 €, circa il 58% in meno dei soliti 198 €.",
+        "Andata: 1 febbraio 2027. Ritorno: 7 febbraio 2027. 1 scalo.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Basel to Vilnius from €84 return",
+      "summary": "Round trip with easyJet, 1 February 2027 – 7 February 2027: 58% below the usual €198.",
+      "paragraphs": [
+        "easyJet has a round trip from Basel to Vilnius for €84, about 58% less than the usual €198.",
+        "Outbound: 1 February 2027. Return: 7 February 2027. 1 stop.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "VNO",
+      "names": [
+        "Βίλνιους",
+        "Vilnius",
+        "Vilnius",
+        "Vilnius",
+        "Vilnius"
+      ],
+      "group": "europe",
+      "lat": 54.6871555,
+      "lon": 25.2796514,
+      "country": "LT"
+    }
+  ]
+}

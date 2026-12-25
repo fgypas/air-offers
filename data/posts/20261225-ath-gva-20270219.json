@@ -1,0 +1,94 @@
+{
+  "id": "20261225-ath-gva-20270219",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "ATH-GVA-20270219",
+    "origin": "ATH",
+    "destination": "GVA",
+    "airline": "easyJet",
+    "depart": "2027-02-19",
+    "return_date": "2027-02-22",
+    "price_eur": 86,
+    "typical_eur": 177,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/ATH1902GVA22021?t=DS18030579001803065100000180ATHGVA18033081001803321600000165GVAATH_6e6aa2c105540aacc7b32f9fc433f85a_7612&search_date=19122026&expected_price_uuid=01a28d20-ac3d-8030-a990-1850a20287db&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VP_-nMcX3ThEYbKYyE5fNQ&expected_price_source=share&expected_price_currency=eur&expected_price=86&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Αθήνα – Γενεύη από 86 € με επιστροφή",
+      "summary": "Με επιστροφή με easyJet, 19 Φεβρουαρίου 2027 – 22 Φεβρουαρίου 2027: 51% κάτω από τη συνήθη τιμή των 177 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Αθήνα προς Γενεύη με easyJet στα 86 €, περίπου 51% φθηνότερα από τα συνήθη 177 €.",
+        "Αναχώρηση: 19 Φεβρουαρίου 2027. Επιστροφή: 22 Φεβρουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Athen – Genf ab 86 € hin und zurück",
+      "summary": "Hin- und Rückflug mit easyJet, 19. Februar 2027 – 22. Februar 2027: 51 % unter dem üblichen Preis von 177 €.",
+      "paragraphs": [
+        "Mit easyJet von Athen nach Genf und zurück für 86 € – rund 51 % günstiger als die üblichen 177 €.",
+        "Hinflug: 19. Februar 2027. Rückflug: 22. Februar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Athènes – Genève dès 86 € aller-retour",
+      "summary": "Aller-retour avec easyJet, 19 février 2027 – 22 février 2027 : 51 % sous le prix habituel de 177 €.",
+      "paragraphs": [
+        "Un aller-retour Athènes – Genève avec easyJet à 86 €, environ 51 % de moins que les 177 € habituels.",
+        "Aller : 19 février 2027. Retour : 22 février 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Atene – Ginevra da 86 € andata e ritorno",
+      "summary": "Andata e ritorno con easyJet, 19 febbraio 2027 – 22 febbraio 2027: 51% in meno del solito prezzo di 177 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Atene – Ginevra con easyJet a 86 €, circa il 51% in meno dei soliti 177 €.",
+        "Andata: 19 febbraio 2027. Ritorno: 22 febbraio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Athens to Geneva from €86 return",
+      "summary": "Round trip with easyJet, 19 February 2027 – 22 February 2027: 51% below the usual €177.",
+      "paragraphs": [
+        "easyJet has a round trip from Athens to Geneva for €86, about 51% less than the usual €177.",
+        "Outbound: 19 February 2027. Return: 22 February 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ATH",
+      "names": [
+        "Αθήνα",
+        "Athen",
+        "Athènes",
+        "Atene",
+        "Athens"
+      ],
+      "group": "gr",
+      "lat": 37.94,
+      "lon": 23.94,
+      "country": "GR"
+    },
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    }
+  ]
+}

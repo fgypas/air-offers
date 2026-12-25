@@ -1,0 +1,94 @@
+{
+  "id": "20261225-skg-fkb-20261228",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-FKB-20261228",
+    "origin": "SKG",
+    "destination": "FKB",
+    "airline": "Ryanair",
+    "depart": "2026-12-28",
+    "return_date": "2027-01-04",
+    "price_eur": 122,
+    "typical_eur": 220,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/SKG2812FKB04011?t=FR17984514001798457100000155SKGFKB17990424001799054700000145FKBSKG_e345681cde5c125d510030aa1c9210c0_10758&search_date=22122026&expected_price_uuid=01a29f24-9076-8030-68d0-b370099c6fc8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RH00RZEXUPaVEivOXwtlqQ&expected_price_source=share&expected_price_currency=eur&expected_price=122&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Καρλσρούη από 122 € με επιστροφή",
+      "summary": "Με επιστροφή με Ryanair, 28 Δεκεμβρίου 2026 – 4 Ιανουαρίου 2027: 45% κάτω από τη συνήθη τιμή των 220 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Θεσσαλονίκη προς Καρλσρούη με Ryanair στα 122 €, περίπου 45% φθηνότερα από τα συνήθη 220 €.",
+        "Αναχώρηση: 28 Δεκεμβρίου 2026. Επιστροφή: 4 Ιανουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Karlsruhe/Baden Baden ab 122 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Ryanair, 28. Dezember 2026 – 4. Januar 2027: 45 % unter dem üblichen Preis von 220 €.",
+      "paragraphs": [
+        "Mit Ryanair von Thessaloniki nach Karlsruhe/Baden Baden und zurück für 122 € – rund 45 % günstiger als die üblichen 220 €.",
+        "Hinflug: 28. Dezember 2026. Rückflug: 4. Januar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Karlsruhe dès 122 € aller-retour",
+      "summary": "Aller-retour avec Ryanair, 28 décembre 2026 – 4 janvier 2027 : 45 % sous le prix habituel de 220 €.",
+      "paragraphs": [
+        "Un aller-retour Thessalonique – Karlsruhe avec Ryanair à 122 €, environ 45 % de moins que les 220 € habituels.",
+        "Aller : 28 décembre 2026. Retour : 4 janvier 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Karlsruhe da 122 € andata e ritorno",
+      "summary": "Andata e ritorno con Ryanair, 28 dicembre 2026 – 4 gennaio 2027: 45% in meno del solito prezzo di 220 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Salonicco – Karlsruhe con Ryanair a 122 €, circa il 45% in meno dei soliti 220 €.",
+        "Andata: 28 dicembre 2026. Ritorno: 4 gennaio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki to Karlsruhe from €122 return",
+      "summary": "Round trip with Ryanair, 28 December 2026 – 4 January 2027: 45% below the usual €220.",
+      "paragraphs": [
+        "Ryanair has a round trip from Thessaloniki to Karlsruhe for €122, about 45% less than the usual €220.",
+        "Outbound: 28 December 2026. Return: 4 January 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    },
+    {
+      "code": "FKB",
+      "names": [
+        "Καρλσρούη",
+        "Karlsruhe/Baden Baden",
+        "Karlsruhe",
+        "Karlsruhe",
+        "Karlsruhe"
+      ],
+      "group": "europe",
+      "lat": 49.0080848,
+      "lon": 8.4037563,
+      "country": "DE"
+    }
+  ]
+}

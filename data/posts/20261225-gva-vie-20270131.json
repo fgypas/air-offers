@@ -1,0 +1,94 @@
+{
+  "id": "20261225-gva-vie-20270131",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-VIE-20270131",
+    "origin": "GVA",
+    "destination": "VIE",
+    "airline": "easyJet",
+    "depart": "2027-01-31",
+    "return_date": "2027-02-06",
+    "price_eur": 115,
+    "typical_eur": 238,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/GVA3101VIE06021?t=FR18013884001801435800000790GVALINMXPVIE18019326001801988400000930VIEBGYLINGVA_80cc512f538a7ac08265aacbe32e007d_10249&search_date=19122026&expected_price_uuid=01a28d6a-3c7e-8030-ede3-efc66669ed1a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7kSsa400QrMzxdR5wjKP4Q&expected_price_source=share&expected_price_currency=eur&expected_price=115&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Γενεύη – Βιέννη από 115 € με επιστροφή",
+      "summary": "Με επιστροφή με easyJet, 31 Ιανουαρίου 2027 – 6 Φεβρουαρίου 2027: 52% κάτω από τη συνήθη τιμή των 238 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Γενεύη προς Βιέννη με easyJet στα 115 €, περίπου 52% φθηνότερα από τα συνήθη 238 €.",
+        "Αναχώρηση: 31 Ιανουαρίου 2027. Επιστροφή: 6 Φεβρουαρίου 2027. 1 στάση.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Genf – Wien ab 115 € hin und zurück",
+      "summary": "Hin- und Rückflug mit easyJet, 31. Januar 2027 – 6. Februar 2027: 52 % unter dem üblichen Preis von 238 €.",
+      "paragraphs": [
+        "Mit easyJet von Genf nach Wien und zurück für 115 € – rund 52 % günstiger als die üblichen 238 €.",
+        "Hinflug: 31. Januar 2027. Rückflug: 6. Februar 2027. 1 Stopp.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Genève – Vienne dès 115 € aller-retour",
+      "summary": "Aller-retour avec easyJet, 31 janvier 2027 – 6 février 2027 : 52 % sous le prix habituel de 238 €.",
+      "paragraphs": [
+        "Un aller-retour Genève – Vienne avec easyJet à 115 €, environ 52 % de moins que les 238 € habituels.",
+        "Aller : 31 janvier 2027. Retour : 6 février 2027. 1 escale.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Ginevra – Vienna da 115 € andata e ritorno",
+      "summary": "Andata e ritorno con easyJet, 31 gennaio 2027 – 6 febbraio 2027: 52% in meno del solito prezzo di 238 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Ginevra – Vienna con easyJet a 115 €, circa il 52% in meno dei soliti 238 €.",
+        "Andata: 31 gennaio 2027. Ritorno: 6 febbraio 2027. 1 scalo.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Geneva to Vienna from €115 return",
+      "summary": "Round trip with easyJet, 31 January 2027 – 6 February 2027: 52% below the usual €238.",
+      "paragraphs": [
+        "easyJet has a round trip from Geneva to Vienna for €115, about 52% less than the usual €238.",
+        "Outbound: 31 January 2027. Return: 6 February 2027. 1 stop.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "VIE",
+      "names": [
+        "Βιέννη",
+        "Wien",
+        "Vienne",
+        "Vienna",
+        "Vienna"
+      ],
+      "group": "europe",
+      "lat": 48.11,
+      "lon": 16.57,
+      "country": "AT"
+    }
+  ]
+}

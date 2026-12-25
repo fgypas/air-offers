@@ -1,0 +1,94 @@
+{
+  "id": "20261225-zrh-asr-20270102",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "ZRH-ASR-20270102",
+    "origin": "ZRH",
+    "destination": "ASR",
+    "airline": "Pegasus Airlines",
+    "depart": "2027-01-02",
+    "return_date": "2027-01-10",
+    "price_eur": 303,
+    "typical_eur": 480,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/ZRH0201ASR10011?t=PC17989014001798958700000835ZRHSAWASR17996205001799661000000795ASRSAWZRH_51a2e884248e89c74c050fe06c028075_26710&search_date=23122026&expected_price_uuid=01a2a201-fff0-8030-e19c-ba071aee2cb4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hyyLA8gL1XK-1zJQ2O06Zg&expected_price_source=share&expected_price_currency=eur&expected_price=303&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Ζυρίχη – Καισάρεια από 303 € με επιστροφή",
+      "summary": "Με επιστροφή με Pegasus Airlines, 2 Ιανουαρίου 2027 – 10 Ιανουαρίου 2027: 37% κάτω από τη συνήθη τιμή των 480 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Ζυρίχη προς Καισάρεια με Pegasus Airlines στα 303 €, περίπου 37% φθηνότερα από τα συνήθη 480 €.",
+        "Αναχώρηση: 2 Ιανουαρίου 2027. Επιστροφή: 10 Ιανουαρίου 2027. 1 στάση.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Zürich – Kayseri ab 303 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Pegasus Airlines, 2. Januar 2027 – 10. Januar 2027: 37 % unter dem üblichen Preis von 480 €.",
+      "paragraphs": [
+        "Mit Pegasus Airlines von Zürich nach Kayseri und zurück für 303 € – rund 37 % günstiger als die üblichen 480 €.",
+        "Hinflug: 2. Januar 2027. Rückflug: 10. Januar 2027. 1 Stopp.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Zurich – Kayseri dès 303 € aller-retour",
+      "summary": "Aller-retour avec Pegasus Airlines, 2 janvier 2027 – 10 janvier 2027 : 37 % sous le prix habituel de 480 €.",
+      "paragraphs": [
+        "Un aller-retour Zurich – Kayseri avec Pegasus Airlines à 303 €, environ 37 % de moins que les 480 € habituels.",
+        "Aller : 2 janvier 2027. Retour : 10 janvier 2027. 1 escale.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Zurigo – Cesarea in Cappadocia da 303 € andata e ritorno",
+      "summary": "Andata e ritorno con Pegasus Airlines, 2 gennaio 2027 – 10 gennaio 2027: 37% in meno del solito prezzo di 480 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Zurigo – Cesarea in Cappadocia con Pegasus Airlines a 303 €, circa il 37% in meno dei soliti 480 €.",
+        "Andata: 2 gennaio 2027. Ritorno: 10 gennaio 2027. 1 scalo.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Zurich to Kayseri from €303 return",
+      "summary": "Round trip with Pegasus Airlines, 2 January 2027 – 10 January 2027: 37% below the usual €480.",
+      "paragraphs": [
+        "Pegasus Airlines has a round trip from Zurich to Kayseri for €303, about 37% less than the usual €480.",
+        "Outbound: 2 January 2027. Return: 10 January 2027. 1 stop.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ZRH",
+      "names": [
+        "Ζυρίχη",
+        "Zürich",
+        "Zurich",
+        "Zurigo",
+        "Zurich"
+      ],
+      "group": "ch",
+      "lat": 47.46,
+      "lon": 8.55,
+      "country": "CH"
+    },
+    {
+      "code": "ASR",
+      "names": [
+        "Καισάρεια",
+        "Kayseri",
+        "Kayseri",
+        "Cesarea in Cappadocia",
+        "Kayseri"
+      ],
+      "group": "europe",
+      "lat": 38.720489,
+      "lon": 35.482597,
+      "country": "TR"
+    }
+  ]
+}
