@@ -945,7 +945,7 @@
       },
       {
         "date": "2026-12-25",
-        "median_eur": 391
+        "median_eur": 367
       }
     ],
     "ATH-LEJ": [
@@ -1597,7 +1597,7 @@
       },
       {
         "date": "2026-12-25",
-        "median_eur": 89
+        "median_eur": 104
       }
     ],
     "ATH-VLC": [
@@ -1803,7 +1803,7 @@
       },
       {
         "date": "2026-12-25",
-        "median_eur": 223
+        "median_eur": 247
       }
     ],
     "BSL-ATH": [
@@ -2354,6 +2354,12 @@
         "median_eur": 136
       }
     ],
+    "BSL-MCX": [
+      {
+        "date": "2026-12-25",
+        "median_eur": 533
+      }
+    ],
     "BSL-MIA": [
       {
         "date": "2026-12-24",
@@ -2371,7 +2377,7 @@
       },
       {
         "date": "2026-12-25",
-        "median_eur": 330
+        "median_eur": 314
       }
     ],
     "BSL-MPL": [
@@ -2759,7 +2765,7 @@
     "BSL-VAN": [
       {
         "date": "2026-12-25",
-        "median_eur": 229
+        "median_eur": 225
       }
     ],
     "BSL-VIE": [
@@ -2859,7 +2865,7 @@
       },
       {
         "date": "2026-12-25",
-        "median_eur": 142
+        "median_eur": 166
       }
     ],
     "CDG-GVA": [
@@ -3047,7 +3053,7 @@
       },
       {
         "date": "2026-12-25",
-        "median_eur": 65
+        "median_eur": 64
       }
     ],
     "GVA-BEG": [
@@ -3057,7 +3063,7 @@
       },
       {
         "date": "2026-12-25",
-        "median_eur": 121
+        "median_eur": 123
       }
     ],
     "GVA-BER": [
@@ -4085,7 +4091,7 @@
       },
       {
         "date": "2026-12-25",
-        "median_eur": 635
+        "median_eur": 646
       }
     ],
     "GVA-SHJ": [
@@ -4359,7 +4365,7 @@
       },
       {
         "date": "2026-12-25",
-        "median_eur": 646
+        "median_eur": 612
       }
     ],
     "GVA-WAW": [
@@ -4429,7 +4435,7 @@
       },
       {
         "date": "2026-12-25",
-        "median_eur": 206
+        "median_eur": 215
       }
     ],
     "HER-ATH": [
@@ -5564,6 +5570,12 @@
       {
         "date": "2026-12-25",
         "median_eur": 726
+      }
+    ],
+    "SKG-SHJ": [
+      {
+        "date": "2026-12-25",
+        "median_eur": 571
       }
     ],
     "SKG-SSH": [
@@ -6901,7 +6913,7 @@
       },
       {
         "date": "2026-12-25",
-        "median_eur": 212
+        "median_eur": 217
       }
     ],
     "ZRH-MLE": [
@@ -7279,7 +7291,7 @@
       },
       {
         "date": "2026-12-25",
-        "median_eur": 841
+        "median_eur": 878
       }
     ],
     "ZRH-SHA": [
@@ -7579,7 +7591,7 @@
       },
       {
         "date": "2026-12-25",
-        "median_eur": 153
+        "median_eur": 174
       }
     ],
     "ZRH-VIE": [

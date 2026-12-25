@@ -1,0 +1,94 @@
+{
+  "id": "20261225-lhr-gva-20270206",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "LHR-GVA-20270206",
+    "origin": "LHR",
+    "destination": "GVA",
+    "airline": "easyJet",
+    "depart": "2027-02-06",
+    "return_date": "2027-02-10",
+    "price_eur": 37,
+    "typical_eur": 57,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/LON0602GVA10021?t=U218019335001801943400000105LTNGVA18022797001802282400000105GVALTN_1ebeba8ebaaa79d155373554ef9b9d12_3311&search_date=19122026&expected_price_uuid=01a28bf6-bc1a-8030-a1e5-2d57d2cb8fd6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oEg-_H3ARAjnHrh2zEYiyg&expected_price_source=share&expected_price_currency=eur&expected_price=37&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Λονδίνο – Γενεύη από 37 € με επιστροφή",
+      "summary": "Με επιστροφή με easyJet, 6 Φεβρουαρίου 2027 – 10 Φεβρουαρίου 2027: 35% κάτω από τη συνήθη τιμή των 57 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Λονδίνο προς Γενεύη με easyJet στα 37 €, περίπου 35% φθηνότερα από τα συνήθη 57 €.",
+        "Αναχώρηση: 6 Φεβρουαρίου 2027. Επιστροφή: 10 Φεβρουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "London – Genf ab 37 € hin und zurück",
+      "summary": "Hin- und Rückflug mit easyJet, 6. Februar 2027 – 10. Februar 2027: 35 % unter dem üblichen Preis von 57 €.",
+      "paragraphs": [
+        "Mit easyJet von London nach Genf und zurück für 37 € – rund 35 % günstiger als die üblichen 57 €.",
+        "Hinflug: 6. Februar 2027. Rückflug: 10. Februar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Londres – Genève dès 37 € aller-retour",
+      "summary": "Aller-retour avec easyJet, 6 février 2027 – 10 février 2027 : 35 % sous le prix habituel de 57 €.",
+      "paragraphs": [
+        "Un aller-retour Londres – Genève avec easyJet à 37 €, environ 35 % de moins que les 57 € habituels.",
+        "Aller : 6 février 2027. Retour : 10 février 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Londra – Ginevra da 37 € andata e ritorno",
+      "summary": "Andata e ritorno con easyJet, 6 febbraio 2027 – 10 febbraio 2027: 35% in meno del solito prezzo di 57 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Londra – Ginevra con easyJet a 37 €, circa il 35% in meno dei soliti 57 €.",
+        "Andata: 6 febbraio 2027. Ritorno: 10 febbraio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "London to Geneva from €37 return",
+      "summary": "Round trip with easyJet, 6 February 2027 – 10 February 2027: 35% below the usual €57.",
+      "paragraphs": [
+        "easyJet has a round trip from London to Geneva for €37, about 35% less than the usual €57.",
+        "Outbound: 6 February 2027. Return: 10 February 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "LHR",
+      "names": [
+        "Λονδίνο",
+        "London",
+        "Londres",
+        "Londra",
+        "London"
+      ],
+      "group": "europe",
+      "lat": 51.47,
+      "lon": -0.45,
+      "country": "GB"
+    },
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    }
+  ]
+}

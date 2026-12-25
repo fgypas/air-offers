@@ -1,0 +1,3950 @@
+[
+  {
+    "code": "ABJ",
+    "names": [
+      "Αμπιτζάν",
+      "Abidjan",
+      "Abidjan",
+      "Abidjan",
+      "Abidjan"
+    ],
+    "group": "africa",
+    "lat": 5.3599517,
+    "lon": -4.0082563,
+    "country": "CI"
+  },
+  {
+    "code": "ACC",
+    "names": [
+      "Άκκρα",
+      "Accra",
+      "Accra",
+      "Accra",
+      "Accra"
+    ],
+    "group": "africa",
+    "lat": 5.6037168,
+    "lon": -0.1869644,
+    "country": "GH"
+  },
+  {
+    "code": "ACE",
+    "names": [
+      "Αρεθίφε",
+      "Arrecife",
+      "Arrecife",
+      "Arrecife",
+      "Arrecife"
+    ],
+    "group": "europe",
+    "lat": 28.9651694,
+    "lon": -13.5550363,
+    "country": "ES"
+  },
+  {
+    "code": "ADD",
+    "names": [
+      "Αντίς Αμπέμπα",
+      "Addis Abeba",
+      "Addis Abeba",
+      "Addis Abeba",
+      "Addis Ababa"
+    ],
+    "group": "africa",
+    "lat": 8.9806034,
+    "lon": 38.7577605,
+    "country": "ET"
+  },
+  {
+    "code": "AER",
+    "names": [
+      "Adler/Sochi",
+      "Adler",
+      "Adler",
+      "Adler",
+      "Adler/Sochi"
+    ],
+    "group": "europe",
+    "lat": 43.4343234,
+    "lon": 39.9339462,
+    "country": "RU"
+  },
+  {
+    "code": "AGA",
+    "names": [
+      "Αγαδίρ",
+      "Agadir",
+      "Agadir",
+      "Agadir",
+      "Agadir"
+    ],
+    "group": "africa",
+    "lat": 30.4277547,
+    "lon": -9.5981072,
+    "country": "MA"
+  },
+  {
+    "code": "AGP",
+    "names": [
+      "Μάλαγα",
+      "Málaga",
+      "Málaga",
+      "Málaga",
+      "Malaga"
+    ],
+    "group": "europe",
+    "lat": 36.7196484,
+    "lon": -4.4200163,
+    "country": "ES"
+  },
+  {
+    "code": "AGS",
+    "names": [
+      "Ογκάστα",
+      "Augusta",
+      "Augusta",
+      "Augusta",
+      "Augusta"
+    ],
+    "group": "americas",
+    "lat": 33.474246,
+    "lon": -82.00967,
+    "country": "US"
+  },
+  {
+    "code": "AKL",
+    "names": [
+      "Όκλαντ",
+      "Auckland",
+      "Auckland",
+      "Auckland",
+      "Auckland"
+    ],
+    "group": "oceania",
+    "lat": -36.8484597,
+    "lon": 174.7633315,
+    "country": "NZ"
+  },
+  {
+    "code": "ALA",
+    "names": [
+      "Αλμάτι",
+      "Almaty",
+      "Almaty",
+      "Almaty",
+      "Almaty"
+    ],
+    "group": "asia",
+    "lat": 43.2220146,
+    "lon": 76.8512485,
+    "country": "KZ"
+  },
+  {
+    "code": "ALC",
+    "names": [
+      "Αλικάντε",
+      "Alicante",
+      "Alicante",
+      "Alicante",
+      "Alicante"
+    ],
+    "group": "europe",
+    "lat": 38.34521,
+    "lon": -0.4809945,
+    "country": "ES"
+  },
+  {
+    "code": "ALG",
+    "names": [
+      "Αλγέρι",
+      "Algier",
+      "Alger",
+      "Algeri",
+      "Algiers"
+    ],
+    "group": "africa",
+    "lat": 36.753768,
+    "lon": 3.0587561,
+    "country": "DZ"
+  },
+  {
+    "code": "ASR",
+    "names": [
+      "Καισάρεια",
+      "Kayseri",
+      "Kayseri",
+      "Cesarea in Cappadocia",
+      "Kayseri"
+    ],
+    "group": "europe",
+    "lat": 38.720489,
+    "lon": 35.482597,
+    "country": "TR"
+  },
+  {
+    "code": "ATL",
+    "names": [
+      "Ατλάντα",
+      "Atlanta",
+      "Atlanta",
+      "Atlanta",
+      "Atlanta"
+    ],
+    "group": "americas",
+    "lat": 33.7489954,
+    "lon": -84.3879824,
+    "country": "US"
+  },
+  {
+    "code": "AUH",
+    "names": [
+      "Άμπου Ντάμπι",
+      "Abu Dhabi",
+      "Abou Dabi",
+      "Abu Dhabi",
+      "Abu Dhabi"
+    ],
+    "group": "mideast",
+    "lat": 24.453884,
+    "lon": 54.3773438,
+    "country": "AE"
+  },
+  {
+    "code": "AYT",
+    "names": [
+      "Αττάλεια",
+      "Antalya",
+      "Antalya",
+      "Adalia",
+      "Antalya"
+    ],
+    "group": "europe",
+    "lat": 36.8968908,
+    "lon": 30.7133233,
+    "country": "TR"
+  },
+  {
+    "code": "AZN",
+    "names": [
+      "Αντιτζάν",
+      "Andijon",
+      "Andizhan",
+      "Andizhan",
+      "Andijan"
+    ],
+    "group": "asia",
+    "lat": 40.8153561,
+    "lon": 72.28375,
+    "country": "UZ"
+  },
+  {
+    "code": "BAK",
+    "names": [
+      "Μπακού",
+      "Baku",
+      "Bakou",
+      "Baku",
+      "Baku"
+    ],
+    "group": "europe",
+    "lat": 40.4092617,
+    "lon": 49.8670924,
+    "country": "AZ"
+  },
+  {
+    "code": "BEG",
+    "names": [
+      "Βελιγράδι",
+      "Belgrad",
+      "Belgrade",
+      "Belgrado",
+      "Belgrade"
+    ],
+    "group": "europe",
+    "lat": 44.786568,
+    "lon": 20.4489216,
+    "country": "RS"
+  },
+  {
+    "code": "BGW",
+    "names": [
+      "Βαγδάτη",
+      "Bagdad",
+      "Bagdad",
+      "Baghdad",
+      "Baghdad"
+    ],
+    "group": "mideast",
+    "lat": 33.315241,
+    "lon": 44.3660671,
+    "country": "IQ"
+  },
+  {
+    "code": "BHX",
+    "names": [
+      "Μπέρμιγχαμ",
+      "Birmingham",
+      "Birmingham",
+      "Birmingham",
+      "Birmingham"
+    ],
+    "group": "europe",
+    "lat": 52.4829614,
+    "lon": -1.893592,
+    "country": "GB"
+  },
+  {
+    "code": "BJS",
+    "names": [
+      "Πεκίνο",
+      "Peking",
+      "Pékin",
+      "Pechino",
+      "Beijing"
+    ],
+    "group": "asia",
+    "lat": 39.904214,
+    "lon": 116.407413,
+    "country": "CN"
+  },
+  {
+    "code": "BKO",
+    "names": [
+      "Μπαμακό",
+      "Bamako",
+      "Bamako",
+      "Bamako",
+      "Bamako"
+    ],
+    "group": "africa",
+    "lat": 12.6392316,
+    "lon": -8.0028892,
+    "country": "ML"
+  },
+  {
+    "code": "BLQ",
+    "names": [
+      "Μπολόνια",
+      "Bologna",
+      "Bologne",
+      "Bologna",
+      "Bologna"
+    ],
+    "group": "europe",
+    "lat": 44.4941903,
+    "lon": 11.3465185,
+    "country": "IT"
+  },
+  {
+    "code": "BLR",
+    "names": [
+      "Μπανγκαλόρ",
+      "Bengaluru",
+      "Bangalore",
+      "Bangalore",
+      "Bengaluru"
+    ],
+    "group": "asia",
+    "lat": 12.9715987,
+    "lon": 77.5945627,
+    "country": "IN"
+  },
+  {
+    "code": "BNA",
+    "names": [
+      "Νάσβιλ",
+      "Nashville",
+      "Nashville",
+      "Nashville",
+      "Nashville"
+    ],
+    "group": "americas",
+    "lat": 36.1626638,
+    "lon": -86.7816016,
+    "country": "US"
+  },
+  {
+    "code": "BOD",
+    "names": [
+      "Μπορντώ",
+      "Bordeaux",
+      "Bordeaux",
+      "Bordeaux",
+      "Bordeaux"
+    ],
+    "group": "europe",
+    "lat": 44.837789,
+    "lon": -0.57918,
+    "country": "FR"
+  },
+  {
+    "code": "BOG",
+    "names": [
+      "Μπογκοτά",
+      "Bogotá",
+      "Bogotá",
+      "Bogotá",
+      "Bogota"
+    ],
+    "group": "americas",
+    "lat": 4.7109886,
+    "lon": -74.072092,
+    "country": "CO"
+  },
+  {
+    "code": "BOM",
+    "names": [
+      "Μουμπάι",
+      "Mumbai (Maharashtra)",
+      "Bombay",
+      "Mumbai",
+      "Mumbai"
+    ],
+    "group": "asia",
+    "lat": 19.0759837,
+    "lon": 72.8776559,
+    "country": "IN"
+  },
+  {
+    "code": "BOS",
+    "names": [
+      "Βοστώνη",
+      "Boston",
+      "Boston",
+      "Boston",
+      "Boston"
+    ],
+    "group": "americas",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "country": "US"
+  },
+  {
+    "code": "BRE",
+    "names": [
+      "Βρέμη",
+      "Bremen",
+      "Brême",
+      "Brema",
+      "Bremen"
+    ],
+    "group": "europe",
+    "lat": 53.0792962,
+    "lon": 8.8016936,
+    "country": "DE"
+  },
+  {
+    "code": "BRI",
+    "names": [
+      "Μπάρι",
+      "Bari",
+      "Bari",
+      "Bari",
+      "Bari"
+    ],
+    "group": "europe",
+    "lat": 41.1259998,
+    "lon": 16.8683784,
+    "country": "IT"
+  },
+  {
+    "code": "BRS",
+    "names": [
+      "Μπρίστολ",
+      "Bristol",
+      "Bristol",
+      "Bristol",
+      "Bristol"
+    ],
+    "group": "europe",
+    "lat": 51.454513,
+    "lon": -2.58791,
+    "country": "GB"
+  },
+  {
+    "code": "BRU",
+    "names": [
+      "Βρυξέλλες",
+      "Brüssel",
+      "Bruxelles",
+      "Bruxelles",
+      "Brussels"
+    ],
+    "group": "europe",
+    "lat": 50.8503396,
+    "lon": 4.3517103,
+    "country": "BE"
+  },
+  {
+    "code": "BSZ",
+    "names": [
+      "Μπισκέκ",
+      "Bischkek",
+      "Bichkek",
+      "Biškek",
+      "Bishkek"
+    ],
+    "group": "asia",
+    "lat": 42.8746212,
+    "lon": 74.5697617,
+    "country": "KG"
+  },
+  {
+    "code": "BTS",
+    "names": [
+      "Μπρατισλάβα",
+      "Bratislava",
+      "Bratislava",
+      "Bratislava",
+      "Bratislava"
+    ],
+    "group": "europe",
+    "lat": 48.1485965,
+    "lon": 17.1077478,
+    "country": "SK"
+  },
+  {
+    "code": "BUD",
+    "names": [
+      "Βουδαπέστη",
+      "Buda",
+      "Buda",
+      "Buda",
+      "Budapest"
+    ],
+    "group": "europe",
+    "lat": 47.4984056,
+    "lon": 19.0407578,
+    "country": "HU"
+  },
+  {
+    "code": "BUE",
+    "names": [
+      "Μπουένος Άιρες",
+      "Buenos Aires",
+      "Buenos Aires",
+      "Buenos Aires",
+      "Buenos Aires"
+    ],
+    "group": "americas",
+    "lat": -34.6084175,
+    "lon": -58.3731613,
+    "country": "AR"
+  },
+  {
+    "code": "BUF",
+    "names": [
+      "Μπάφαλο",
+      "Buffalo",
+      "Buffalo",
+      "Buffalo",
+      "Buffalo"
+    ],
+    "group": "americas",
+    "lat": 42.8864468,
+    "lon": -78.8783689,
+    "country": "US"
+  },
+  {
+    "code": "BUH",
+    "names": [
+      "Βουκουρέστι",
+      "Bukarest",
+      "Bucarest",
+      "Bucarest",
+      "Bucharest"
+    ],
+    "group": "europe",
+    "lat": 44.437711,
+    "lon": 26.097367,
+    "country": "RO"
+  },
+  {
+    "code": "BUS",
+    "names": [
+      "Μπατούμι",
+      "Batumi",
+      "Batoumi",
+      "Batumi",
+      "Batumi"
+    ],
+    "group": "europe",
+    "lat": 41.6167547,
+    "lon": 41.6367455,
+    "country": "GE"
+  },
+  {
+    "code": "CAN",
+    "names": [
+      "Κουανγκτσόου",
+      "Guangzhou",
+      "Canton",
+      "Canton",
+      "Guangzhou"
+    ],
+    "group": "asia",
+    "lat": 23.12911,
+    "lon": 113.264385,
+    "country": "CN"
+  },
+  {
+    "code": "CEB",
+    "names": [
+      "Σεμπού Σίτι",
+      "Cebu",
+      "Cebu",
+      "Cebu",
+      "Cebu City"
+    ],
+    "group": "asia",
+    "lat": 10.313333,
+    "lon": 123.98278,
+    "country": "PH"
+  },
+  {
+    "code": "CGN",
+    "names": [
+      "Κολωνία",
+      "Köln",
+      "Cologne",
+      "Colonia",
+      "Cologne"
+    ],
+    "group": "europe",
+    "lat": 50.9406645,
+    "lon": 6.9599115,
+    "country": "DE"
+  },
+  {
+    "code": "CHI",
+    "names": [
+      "Σικάγο",
+      "Chicago",
+      "Chicago",
+      "Chicago",
+      "Chicago"
+    ],
+    "group": "americas",
+    "lat": 41.8781136,
+    "lon": -87.6297982,
+    "country": "US"
+  },
+  {
+    "code": "CIT",
+    "names": [
+      "Σίμκεντ",
+      "Shimkent",
+      "Shimkent",
+      "Shimkent",
+      "Shymkent"
+    ],
+    "group": "asia",
+    "lat": 42.3416847,
+    "lon": 69.590101,
+    "country": "KZ"
+  },
+  {
+    "code": "CJB",
+    "names": [
+      "Κοϊμπατούρ",
+      "Coimbatore",
+      "Coimbatore",
+      "Coimbatore",
+      "Coimbatore"
+    ],
+    "group": "asia",
+    "lat": 11.0168445,
+    "lon": 76.9558321,
+    "country": "IN"
+  },
+  {
+    "code": "CKY",
+    "names": [
+      "Κονακρί",
+      "Conakry",
+      "Conakry",
+      "Conakry",
+      "Conakry"
+    ],
+    "group": "africa",
+    "lat": 9.6411855,
+    "lon": -13.5784012,
+    "country": "GN"
+  },
+  {
+    "code": "CMB",
+    "names": [
+      "Κολόμπο",
+      "Colombo",
+      "Colombo",
+      "Colombo",
+      "Colombo"
+    ],
+    "group": "asia",
+    "lat": 6.927468,
+    "lon": 79.848358,
+    "country": "LK"
+  },
+  {
+    "code": "CMN",
+    "names": [
+      "Καζαμπλάνκα",
+      "Casablanca",
+      "Casablanca",
+      "Casablanca",
+      "Casablanca"
+    ],
+    "group": "africa",
+    "lat": 33.533333,
+    "lon": -7.583333,
+    "country": "MA"
+  },
+  {
+    "code": "CNX",
+    "names": [
+      "Τσανγκ Μάι",
+      "Chiang Mai",
+      "Chiang Mai",
+      "Chiang Mai",
+      "Chiang Mai"
+    ],
+    "group": "asia",
+    "lat": 18.7952876,
+    "lon": 98.9620002,
+    "country": "TH"
+  },
+  {
+    "code": "COK",
+    "names": [
+      "Κοτσί",
+      "Kochi",
+      "Cochin",
+      "Kochi",
+      "Kochi"
+    ],
+    "group": "asia",
+    "lat": 9.9312328,
+    "lon": 76.2673041,
+    "country": "IN"
+  },
+  {
+    "code": "COO",
+    "names": [
+      "Κοτονού",
+      "Cotonou",
+      "Cotonou",
+      "Cotonou",
+      "Cotonou"
+    ],
+    "group": "africa",
+    "lat": 6.3702928,
+    "lon": 2.3912362,
+    "country": "BJ"
+  },
+  {
+    "code": "CPT",
+    "names": [
+      "Κέιπ Τάουν",
+      "Kapstadt",
+      "Le Cap",
+      "Città del Capo",
+      "Cape Town"
+    ],
+    "group": "africa",
+    "lat": -33.9248685,
+    "lon": 18.4240553,
+    "country": "ZA"
+  },
+  {
+    "code": "CTA",
+    "names": [
+      "Κατάνια",
+      "Catania",
+      "Catane",
+      "Catania",
+      "Catania"
+    ],
+    "group": "europe",
+    "lat": 37.5078772,
+    "lon": 15.0830304,
+    "country": "IT"
+  },
+  {
+    "code": "CTU",
+    "names": [
+      "Τσενγκτού",
+      "Chengdu",
+      "Chengdu",
+      "Chengdu",
+      "Chengdu"
+    ],
+    "group": "asia",
+    "lat": 30.572815,
+    "lon": 104.066801,
+    "country": "CN"
+  },
+  {
+    "code": "CUN",
+    "names": [
+      "Κανκούν",
+      "Cancún",
+      "Cancún",
+      "Cancún",
+      "Cancun"
+    ],
+    "group": "americas",
+    "lat": 21.161908,
+    "lon": -86.8515279,
+    "country": "MX"
+  },
+  {
+    "code": "CVG",
+    "names": [
+      "Σινσινάτι",
+      "Cincinnati",
+      "Cincinnati",
+      "Cincinnati",
+      "Cincinnati"
+    ],
+    "group": "americas",
+    "lat": 39.1031182,
+    "lon": -84.5120196,
+    "country": "US"
+  },
+  {
+    "code": "CZL",
+    "names": [
+      "Κωνσταντίνη",
+      "Constantine",
+      "Constantine",
+      "Costantina",
+      "Constantine"
+    ],
+    "group": "africa",
+    "lat": 36.360155,
+    "lon": 6.642433,
+    "country": "DZ"
+  },
+  {
+    "code": "DAC",
+    "names": [
+      "Ντάκα",
+      "Dhaka",
+      "Dacca",
+      "Dacca",
+      "Dhaka"
+    ],
+    "group": "asia",
+    "lat": 23.810332,
+    "lon": 90.4125181,
+    "country": "BD"
+  },
+  {
+    "code": "DAD",
+    "names": [
+      "Ντα Νανγκ",
+      "Đà Nẵng",
+      "Đà Nẵng",
+      "Da Nang",
+      "Da Nang"
+    ],
+    "group": "asia",
+    "lat": 16.055399,
+    "lon": 108.20298,
+    "country": "VN"
+  },
+  {
+    "code": "DAR",
+    "names": [
+      "Νταρ ες Σαλάμ",
+      "Daressalam",
+      "Dar es Salam",
+      "Dar Es Salaam",
+      "Dar Es Salaam"
+    ],
+    "group": "africa",
+    "lat": -6.792354,
+    "lon": 39.2083284,
+    "country": "TZ"
+  },
+  {
+    "code": "DBV",
+    "names": [
+      "Ντούμπροβνικ",
+      "Dubrovnik",
+      "Dubrovnik",
+      "Ragusa",
+      "Dubrovnik"
+    ],
+    "group": "europe",
+    "lat": 42.56072,
+    "lon": 18.260616,
+    "country": "HR"
+  },
+  {
+    "code": "DEL",
+    "names": [
+      "Νέο Δελχί",
+      "Neu-Delhi",
+      "New Delhi",
+      "Nuova Delhi",
+      "New Delhi"
+    ],
+    "group": "asia",
+    "lat": 28.6139391,
+    "lon": 77.2090212,
+    "country": "IN"
+  },
+  {
+    "code": "DFW",
+    "names": [
+      "Ντάλας",
+      "Dallas",
+      "Dallas",
+      "Dallas",
+      "Dallas"
+    ],
+    "group": "americas",
+    "lat": 32.7766642,
+    "lon": -96.7969879,
+    "country": "US"
+  },
+  {
+    "code": "DJG",
+    "names": [
+      "Ντζανέτ",
+      "Djanet",
+      "Djanet",
+      "Djanet",
+      "Djanet"
+    ],
+    "group": "africa",
+    "lat": 24.465279,
+    "lon": 9.488889,
+    "country": "DZ"
+  },
+  {
+    "code": "DLA",
+    "names": [
+      "Ντουάλα",
+      "Douala",
+      "Douala",
+      "Douala",
+      "Douala"
+    ],
+    "group": "africa",
+    "lat": 4.0510564,
+    "lon": 9.7678687,
+    "country": "CM"
+  },
+  {
+    "code": "DOH",
+    "names": [
+      "Ντόχα",
+      "Doha",
+      "Doha",
+      "Doha",
+      "Doha"
+    ],
+    "group": "mideast",
+    "lat": 25.2854473,
+    "lon": 51.5310398,
+    "country": "QA"
+  },
+  {
+    "code": "DPS",
+    "names": [
+      "Denpasar (Bali)",
+      "Denpasar Bali",
+      "Denpasar (Bali)",
+      "Denpasar (Bali)",
+      "Denpasar (Bali)"
+    ],
+    "group": "asia",
+    "lat": -8.6704582,
+    "lon": 115.2126293,
+    "country": "ID"
+  },
+  {
+    "code": "DTM",
+    "names": [
+      "Ντόρτμουντ",
+      "Dortmund",
+      "Dortmund",
+      "Dortmund",
+      "Dortmund"
+    ],
+    "group": "europe",
+    "lat": 51.5135872,
+    "lon": 7.4652981,
+    "country": "DE"
+  },
+  {
+    "code": "DUB",
+    "names": [
+      "Δουβλίνο",
+      "Dublin",
+      "Dublin",
+      "Dublino",
+      "Dublin"
+    ],
+    "group": "europe",
+    "lat": 53.3498053,
+    "lon": -6.2603097,
+    "country": "IE"
+  },
+  {
+    "code": "DUS",
+    "names": [
+      "Ντύσσελντορφ",
+      "Düsseldorf",
+      "Düsseldorf",
+      "Düsseldorf",
+      "Dusseldorf"
+    ],
+    "group": "europe",
+    "lat": 51.2249429,
+    "lon": 6.7756524,
+    "country": "DE"
+  },
+  {
+    "code": "DYU",
+    "names": [
+      "Ντουσαμπέ",
+      "Duschanbe",
+      "Douchanbé",
+      "Dušanbe",
+      "Dushanbe"
+    ],
+    "group": "asia",
+    "lat": 38.5597722,
+    "lon": 68.7870384,
+    "country": "TJ"
+  },
+  {
+    "code": "EBB",
+    "names": [
+      "Εντέμπε",
+      "Entebbe",
+      "Entebbe",
+      "Entebbe",
+      "Entebbe"
+    ],
+    "group": "africa",
+    "lat": 0.0511839,
+    "lon": 32.463708,
+    "country": "UG"
+  },
+  {
+    "code": "EBL",
+    "names": [
+      "Ερμπίλ",
+      "Arbil",
+      "Arbil",
+      "Arbil",
+      "Erbil"
+    ],
+    "group": "mideast",
+    "lat": 36.190073,
+    "lon": 43.9930303,
+    "country": "IQ"
+  },
+  {
+    "code": "ECN",
+    "names": [
+      "Ercan",
+      "Ercan",
+      "Ercan",
+      "Ercan",
+      "Ercan"
+    ],
+    "group": "asia",
+    "lat": 35.15812,
+    "lon": 33.50307,
+    "country": "NY"
+  },
+  {
+    "code": "EDI",
+    "names": [
+      "Εδιμβούργο",
+      "Edinburgh",
+      "Edinbourg",
+      "Edimburgo",
+      "Edinburgh"
+    ],
+    "group": "europe",
+    "lat": 55.9501755,
+    "lon": -3.1875359,
+    "country": "GB"
+  },
+  {
+    "code": "EFL",
+    "names": [
+      "Kefallinia",
+      "Kefallinia",
+      "Kefallinia",
+      "Kefallinia",
+      "Kefallinia"
+    ],
+    "group": "gr",
+    "lat": 38.118057,
+    "lon": 20.505556,
+    "country": "GR"
+  },
+  {
+    "code": "EIN",
+    "names": [
+      "Αϊντχόφεν",
+      "Eindhoven",
+      "Eindhoven",
+      "Eindhoven",
+      "Eindhoven"
+    ],
+    "group": "europe",
+    "lat": 51.441642,
+    "lon": 5.4697225,
+    "country": "NL"
+  },
+  {
+    "code": "ERZ",
+    "names": [
+      "Ερζερούμ",
+      "Erzurum",
+      "Erzurum",
+      "Erzurum",
+      "Erzurum"
+    ],
+    "group": "europe",
+    "lat": 39.9054993,
+    "lon": 41.2658236,
+    "country": "TR"
+  },
+  {
+    "code": "EVN",
+    "names": [
+      "Γερεβάν",
+      "Eriwan",
+      "Erevan",
+      "Jerevan",
+      "Yerevan"
+    ],
+    "group": "europe",
+    "lat": 40.1872023,
+    "lon": 44.515209,
+    "country": "AM"
+  },
+  {
+    "code": "FAE",
+    "names": [
+      "Sorvágur",
+      "Sørvágur",
+      "Sorvagur",
+      "Sorvagur",
+      "Sorvágur"
+    ],
+    "group": "europe",
+    "lat": 62.066666,
+    "lon": -7.266667,
+    "country": "FO"
+  },
+  {
+    "code": "FIH",
+    "names": [
+      "Κινσασά",
+      "Kinshasa",
+      "Kinshasa",
+      "Kinshasa",
+      "Kinshasa"
+    ],
+    "group": "africa",
+    "lat": -4.4419311,
+    "lon": 15.2662931,
+    "country": "CD"
+  },
+  {
+    "code": "FKB",
+    "names": [
+      "Καρλσρούη",
+      "Karlsruhe/Baden Baden",
+      "Karlsruhe",
+      "Karlsruhe",
+      "Karlsruhe"
+    ],
+    "group": "europe",
+    "lat": 49.0080848,
+    "lon": 8.4037563,
+    "country": "DE"
+  },
+  {
+    "code": "FMM",
+    "names": [
+      "Μέμινγκεν",
+      "Memmingen",
+      "Memmingen",
+      "Memmingen",
+      "Memmingen"
+    ],
+    "group": "europe",
+    "lat": 47.98861,
+    "lon": 10.239444,
+    "country": "DE"
+  },
+  {
+    "code": "FMY",
+    "names": [
+      "Φορτ Μάιερς",
+      "Fort Myers",
+      "Fort Myers",
+      "Fort Myers",
+      "Fort Myers"
+    ],
+    "group": "americas",
+    "lat": 26.640628,
+    "lon": -81.8723084,
+    "country": "US"
+  },
+  {
+    "code": "FNC",
+    "names": [
+      "Φουνσάλ",
+      "Madeira",
+      "Madeira",
+      "Madeira",
+      "Funchal"
+    ],
+    "group": "europe",
+    "lat": 32.6669328,
+    "lon": -16.9240554,
+    "country": "PT"
+  },
+  {
+    "code": "FOR",
+    "names": [
+      "Φορταλέζα",
+      "Fortaleza",
+      "Fortaleza",
+      "Fortaleza",
+      "Fortaleza"
+    ],
+    "group": "americas",
+    "lat": -3.7327144,
+    "lon": -38.5269981,
+    "country": "BR"
+  },
+  {
+    "code": "FRA",
+    "names": [
+      "Φρανκφούρτη",
+      "Frankfurt am Main",
+      "Francfort",
+      "Francoforte",
+      "Frankfurt"
+    ],
+    "group": "europe",
+    "lat": 50.050735,
+    "lon": 8.570773,
+    "country": "DE"
+  },
+  {
+    "code": "FSP",
+    "names": [
+      "Σαιν-Πιερ",
+      "St Pierre",
+      "Saint-Pierre",
+      "Saint-Pierre",
+      "St Pierre"
+    ],
+    "group": "asia",
+    "lat": 46.916668,
+    "lon": -56.166668,
+    "country": "PM"
+  },
+  {
+    "code": "FUE",
+    "names": [
+      "Puerto del Rosario",
+      "Fuerteventura",
+      "Fuerteventura",
+      "Fuerteventura",
+      "Puerto del Rosario"
+    ],
+    "group": "europe",
+    "lat": 28.450605,
+    "lon": -13.869893,
+    "country": "ES"
+  },
+  {
+    "code": "GCC",
+    "names": [
+      "Τζιλέτ",
+      "Gillette",
+      "Gillette",
+      "Gillette",
+      "Gillette"
+    ],
+    "group": "americas",
+    "lat": 44.346355,
+    "lon": -105.532684,
+    "country": "US"
+  },
+  {
+    "code": "GDN",
+    "names": [
+      "Γκντανσκ",
+      "Danzig",
+      "Gdańsk",
+      "Danzica",
+      "Gdansk"
+    ],
+    "group": "europe",
+    "lat": 54.3520252,
+    "lon": 18.6466384,
+    "country": "PL"
+  },
+  {
+    "code": "GNY",
+    "names": [
+      "Golgen",
+      "Sanliurfa",
+      "Golgen",
+      "Golgen",
+      "Golgen"
+    ],
+    "group": "europe",
+    "lat": 37.15,
+    "lon": 38.8,
+    "country": "TR"
+  },
+  {
+    "code": "GOI",
+    "names": [
+      "Γκόα",
+      "Goa",
+      "Goa",
+      "Goa",
+      "Goa"
+    ],
+    "group": "asia",
+    "lat": 15.2993265,
+    "lon": 74.123996,
+    "country": "IN"
+  },
+  {
+    "code": "GOJ",
+    "names": [
+      "Nizhniy Novgorod",
+      "Nischni Nowgorod",
+      "Nijni Novgorod",
+      "Nižnij Novgorod",
+      "Nizhniy Novgorod"
+    ],
+    "group": "europe",
+    "lat": 56.3268684,
+    "lon": 44.0058793,
+    "country": "RU"
+  },
+  {
+    "code": "GOT",
+    "names": [
+      "Γκέτεμποργκ",
+      "Goeteborg",
+      "Göteborg",
+      "Göteborg",
+      "Gothenburg"
+    ],
+    "group": "europe",
+    "lat": 57.6969943,
+    "lon": 11.9865,
+    "country": "SE"
+  },
+  {
+    "code": "GZP",
+    "names": [
+      "Αλάνγια",
+      "Gazipa¿a",
+      "Alanya",
+      "Alanya",
+      "Alanya"
+    ],
+    "group": "europe",
+    "lat": 36.544443,
+    "lon": 31.995408,
+    "country": "TR"
+  },
+  {
+    "code": "HAJ",
+    "names": [
+      "Αννόβερο",
+      "Hannover",
+      "Hanovre",
+      "Hannover",
+      "Hannover"
+    ],
+    "group": "europe",
+    "lat": 52.3720683,
+    "lon": 9.7356861,
+    "country": "DE"
+  },
+  {
+    "code": "HAM",
+    "names": [
+      "Αμβούργο",
+      "Hamburg",
+      "Hambourg",
+      "Amburgo",
+      "Hamburg"
+    ],
+    "group": "europe",
+    "lat": 53.553813,
+    "lon": 9.991586,
+    "country": "DE"
+  },
+  {
+    "code": "HAN",
+    "names": [
+      "Ανόι",
+      "Hanoi",
+      "Hanoï",
+      "Hanoi",
+      "Hanoi"
+    ],
+    "group": "asia",
+    "lat": 21.0277644,
+    "lon": 105.8341598,
+    "country": "VN"
+  },
+  {
+    "code": "HAV",
+    "names": [
+      "Αβάνα",
+      "Havanna",
+      "La Havane",
+      "L'Avana",
+      "Havana"
+    ],
+    "group": "americas",
+    "lat": 23.1135925,
+    "lon": -82.3665956,
+    "country": "CU"
+  },
+  {
+    "code": "HEL",
+    "names": [
+      "Ελσίνκι",
+      "Helsinki",
+      "Helsinki",
+      "Helsinki",
+      "Helsinki"
+    ],
+    "group": "europe",
+    "lat": 60.1698557,
+    "lon": 24.9383791,
+    "country": "FI"
+  },
+  {
+    "code": "HKG",
+    "names": [
+      "Χονγκ Κονγκ",
+      "Hongkong",
+      "Hong Kong",
+      "Hong Kong",
+      "Hong Kong"
+    ],
+    "group": "asia",
+    "lat": 22.3193039,
+    "lon": 114.1693611,
+    "country": "HK"
+  },
+  {
+    "code": "HKT",
+    "names": [
+      "Πουκέτ",
+      "Phuket",
+      "Phuket",
+      "città di Phuket",
+      "Phuket"
+    ],
+    "group": "asia",
+    "lat": 7.9519331,
+    "lon": 98.3380884,
+    "country": "TH"
+  },
+  {
+    "code": "HRE",
+    "names": [
+      "Χαράρε",
+      "Harare",
+      "Harare",
+      "Harare",
+      "Harare"
+    ],
+    "group": "africa",
+    "lat": -17.8251657,
+    "lon": 31.03351,
+    "country": "ZW"
+  },
+  {
+    "code": "HRG",
+    "names": [
+      "Χουργκάντα",
+      "Hurghada",
+      "Hurghada",
+      "Hurghada",
+      "Hurghada"
+    ],
+    "group": "africa",
+    "lat": 27.2578957,
+    "lon": 33.8116067,
+    "country": "EG"
+  },
+  {
+    "code": "HTA",
+    "names": [
+      "Τσιτά",
+      "Tschita",
+      "Tchita",
+      "Čita",
+      "Chita"
+    ],
+    "group": "europe",
+    "lat": 52.0515032,
+    "lon": 113.4711906,
+    "country": "RU"
+  },
+  {
+    "code": "IAS",
+    "names": [
+      "Ιάσιο",
+      "Ia¿i",
+      "Iassy",
+      "Iaşi",
+      "Iasi"
+    ],
+    "group": "europe",
+    "lat": 47.1584549,
+    "lon": 27.6014418,
+    "country": "RO"
+  },
+  {
+    "code": "IBZ",
+    "names": [
+      "Ίμπιζα",
+      "Ibiza",
+      "Ibiza",
+      "Ibiza",
+      "Ibiza"
+    ],
+    "group": "europe",
+    "lat": 38.876595,
+    "lon": 1.367803,
+    "country": "ES"
+  },
+  {
+    "code": "IJK",
+    "names": [
+      "Ιζέφσκ",
+      "Ischewsk",
+      "Ijevsk",
+      "Iževsk",
+      "Izhevsk"
+    ],
+    "group": "europe",
+    "lat": 56.8618601,
+    "lon": 53.2324284,
+    "country": "RU"
+  },
+  {
+    "code": "IKT",
+    "names": [
+      "Ιρκούτσκ",
+      "Irkutsk",
+      "Irkoutsk",
+      "Irkutsk",
+      "Irkutsk"
+    ],
+    "group": "europe",
+    "lat": 52.2869741,
+    "lon": 104.3050183,
+    "country": "RU"
+  },
+  {
+    "code": "IOA",
+    "names": [
+      "Ιωάννινα",
+      "Ioannina",
+      "Ioánnina",
+      "Giannina",
+      "Ioannina"
+    ],
+    "group": "gr",
+    "lat": 39.6650288,
+    "lon": 20.8537466,
+    "country": "GR"
+  },
+  {
+    "code": "ISB",
+    "names": [
+      "Ισλαμαμπάντ",
+      "Islamabad",
+      "Islamabad",
+      "Islamabad",
+      "Islamabad"
+    ],
+    "group": "asia",
+    "lat": 33.6844202,
+    "lon": 73.0478848,
+    "country": "PK"
+  },
+  {
+    "code": "IZM",
+    "names": [
+      "Σμύρνη",
+      "Izmir",
+      "Izmir",
+      "Smirne",
+      "Izmir"
+    ],
+    "group": "europe",
+    "lat": 38.423734,
+    "lon": 27.142826,
+    "country": "TR"
+  },
+  {
+    "code": "JED",
+    "names": [
+      "Τζέντα",
+      "Dschidda",
+      "Djeddah",
+      "Gedda",
+      "Jeddah"
+    ],
+    "group": "mideast",
+    "lat": 21.485811,
+    "lon": 39.1925048,
+    "country": "SA"
+  },
+  {
+    "code": "JIK",
+    "names": [
+      "Ikaria Island",
+      "Ikaria Inseln",
+      "Île d'Ikaria",
+      "Ikaria Island",
+      "Ikaria Island"
+    ],
+    "group": "gr",
+    "lat": 37.666668,
+    "lon": 26.333332,
+    "country": "GR"
+  },
+  {
+    "code": "JKT",
+    "names": [
+      "Τζακάρτα",
+      "Jakarta",
+      "Jakarta",
+      "Giakarta",
+      "Jakarta"
+    ],
+    "group": "asia",
+    "lat": -6.211544,
+    "lon": 106.845172,
+    "country": "ID"
+  },
+  {
+    "code": "JRO",
+    "names": [
+      "Kilimanjaro",
+      "Kilimanjaro",
+      "Kilimanjaro",
+      "Kilimanjaro",
+      "Kilimanjaro"
+    ],
+    "group": "africa",
+    "lat": -3.424123,
+    "lon": 37.065342,
+    "country": "TZ"
+  },
+  {
+    "code": "JUB",
+    "names": [
+      "Τζούμπα",
+      "Juba",
+      "Djouba",
+      "Giuba",
+      "Juba"
+    ],
+    "group": "africa",
+    "lat": 4.859363,
+    "lon": 31.57125,
+    "country": "SS"
+  },
+  {
+    "code": "KBL",
+    "names": [
+      "Καμπούλ",
+      "Kabul",
+      "Kaboul",
+      "Kabul",
+      "Kabul"
+    ],
+    "group": "asia",
+    "lat": 34.56069,
+    "lon": 69.21152,
+    "country": "AF"
+  },
+  {
+    "code": "KBV",
+    "names": [
+      "Κράμπι",
+      "Krabi",
+      "Krabi",
+      "Krabi",
+      "Krabi"
+    ],
+    "group": "asia",
+    "lat": 8.097281,
+    "lon": 98.98062,
+    "country": "TH"
+  },
+  {
+    "code": "KGD",
+    "names": [
+      "Καλίνινγκραντ",
+      "Kaliningrad",
+      "Kaliningrad",
+      "Kaliningrad",
+      "Kaliningrad"
+    ],
+    "group": "europe",
+    "lat": 54.7104264,
+    "lon": 20.4522144,
+    "country": "RU"
+  },
+  {
+    "code": "KGS",
+    "names": [
+      "Κως",
+      "Kos",
+      "Kos",
+      "Coo",
+      "Kos"
+    ],
+    "group": "gr",
+    "lat": 36.793056,
+    "lon": 27.095278,
+    "country": "GR"
+  },
+  {
+    "code": "KHI",
+    "names": [
+      "Καράτσι",
+      "Karatschi",
+      "Karâchi",
+      "Karachi",
+      "Karachi"
+    ],
+    "group": "asia",
+    "lat": 24.8607343,
+    "lon": 67.0011364,
+    "country": "PK"
+  },
+  {
+    "code": "KJA",
+    "names": [
+      "Κρασνογιάρσκ",
+      "Krasnojarsk",
+      "Krasnoyarsk",
+      "Krasnoyarsk",
+      "Krasnoyarsk"
+    ],
+    "group": "europe",
+    "lat": 56.18113,
+    "lon": 92.48286,
+    "country": "RU"
+  },
+  {
+    "code": "KLX",
+    "names": [
+      "Καλαμάτα",
+      "Kalamata",
+      "Kalamáta",
+      "Calamata",
+      "Kalamata"
+    ],
+    "group": "gr",
+    "lat": 37.0366386,
+    "lon": 22.1143716,
+    "country": "GR"
+  },
+  {
+    "code": "KRK",
+    "names": [
+      "Κρακοβία",
+      "Cracow",
+      "Cracovie",
+      "Cracovia",
+      "Krakow"
+    ],
+    "group": "europe",
+    "lat": 50.0646501,
+    "lon": 19.9449799,
+    "country": "PL"
+  },
+  {
+    "code": "KRN",
+    "names": [
+      "Κίρουνα",
+      "Kiruna",
+      "Kiruna",
+      "Kiruna",
+      "Kiruna"
+    ],
+    "group": "europe",
+    "lat": 67.82222,
+    "lon": 20.345833,
+    "country": "SE"
+  },
+  {
+    "code": "KRR",
+    "names": [
+      "Κρασνοντάρ",
+      "Krasnodar",
+      "Krasnodar",
+      "Krasnodar",
+      "Krasnodar"
+    ],
+    "group": "europe",
+    "lat": 45.0392674,
+    "lon": 38.9872209,
+    "country": "RU"
+  },
+  {
+    "code": "KSO",
+    "names": [
+      "Καστοριά",
+      "Kastoria",
+      "Kastoriá",
+      "Kastoria",
+      "Kastoria"
+    ],
+    "group": "gr",
+    "lat": 40.450832,
+    "lon": 21.273333,
+    "country": "GR"
+  },
+  {
+    "code": "KTM",
+    "names": [
+      "Κατμαντού",
+      "Kathmandu",
+      "Kathmandou",
+      "Katmandu",
+      "Kathmandu"
+    ],
+    "group": "asia",
+    "lat": 27.7172453,
+    "lon": 85.3239605,
+    "country": "NP"
+  },
+  {
+    "code": "KTT",
+    "names": [
+      "Kittila",
+      "Kittilä",
+      "Kittilä",
+      "Kittilä",
+      "Kittila"
+    ],
+    "group": "europe",
+    "lat": 67.695946,
+    "lon": 24.859028,
+    "country": "FI"
+  },
+  {
+    "code": "KTW",
+    "names": [
+      "Κατοβίτσε",
+      "Kattowitz",
+      "Katowice",
+      "Katowice",
+      "Katowice"
+    ],
+    "group": "europe",
+    "lat": 50.2648919,
+    "lon": 19.0237815,
+    "country": "PL"
+  },
+  {
+    "code": "KUF",
+    "names": [
+      "Σαμάρα",
+      "Samara",
+      "Samara",
+      "Samara",
+      "Samara"
+    ],
+    "group": "europe",
+    "lat": 53.203772,
+    "lon": 50.1606382,
+    "country": "RU"
+  },
+  {
+    "code": "KUL",
+    "names": [
+      "Κουάλα Λουμπούρ",
+      "Kuala Lumpur",
+      "Kuala Lumpur",
+      "Kuala Lumpur",
+      "Kuala Lumpur"
+    ],
+    "group": "asia",
+    "lat": 3.139003,
+    "lon": 101.686855,
+    "country": "MY"
+  },
+  {
+    "code": "KUT",
+    "names": [
+      "Κουτάισι",
+      "Kutaissi",
+      "Koutaïssi",
+      "Kutaisi",
+      "Kutaisi"
+    ],
+    "group": "europe",
+    "lat": 42.2662428,
+    "lon": 42.7180019,
+    "country": "GE"
+  },
+  {
+    "code": "KVA",
+    "names": [
+      "Καβάλα",
+      "Kavala",
+      "Kavála",
+      "Kavala",
+      "Kavala"
+    ],
+    "group": "gr",
+    "lat": 40.937607,
+    "lon": 24.412866,
+    "country": "GR"
+  },
+  {
+    "code": "KWI",
+    "names": [
+      "Κουβέιτ",
+      "Kuweit-Stadt",
+      "Kuweit",
+      "Al Kuwait",
+      "Kuwait City"
+    ],
+    "group": "mideast",
+    "lat": 29.375859,
+    "lon": 47.9774052,
+    "country": "KW"
+  },
+  {
+    "code": "KYA",
+    "names": [
+      "Ικόνιο",
+      "Konya",
+      "Konya",
+      "Iconio",
+      "Konya"
+    ],
+    "group": "europe",
+    "lat": 37.8746429,
+    "lon": 32.4931554,
+    "country": "TR"
+  },
+  {
+    "code": "KZN",
+    "names": [
+      "Καζάν",
+      "Kasan",
+      "Kazan",
+      "Kazan’",
+      "Kazan"
+    ],
+    "group": "europe",
+    "lat": 55.7878944,
+    "lon": 49.1233294,
+    "country": "RU"
+  },
+  {
+    "code": "LAS",
+    "names": [
+      "Λας Βέγκας",
+      "Las Vegas",
+      "Las Vegas",
+      "Las Vegas",
+      "Las Vegas"
+    ],
+    "group": "americas",
+    "lat": 36.1699412,
+    "lon": -115.1398296,
+    "country": "US"
+  },
+  {
+    "code": "LAX",
+    "names": [
+      "Λος Άντζελες",
+      "Los Ángeles",
+      "Los Ángeles",
+      "Los Ángeles",
+      "Los Angeles"
+    ],
+    "group": "americas",
+    "lat": 34.0522342,
+    "lon": -118.2436849,
+    "country": "US"
+  },
+  {
+    "code": "LBD",
+    "names": [
+      "Χουτζάντ",
+      "Chudschand",
+      "Khodjent",
+      "Xuçand",
+      "Khujand"
+    ],
+    "group": "asia",
+    "lat": 40.2735091,
+    "lon": 69.6392354,
+    "country": "TJ"
+  },
+  {
+    "code": "LED",
+    "names": [
+      "Αγία Πετρούπολη",
+      "Sankt Petersburg",
+      "Saint-Pétersbourg",
+      "San Pietroburgo",
+      "Saint Petersburg"
+    ],
+    "group": "europe",
+    "lat": 59.9310584,
+    "lon": 30.3609096,
+    "country": "RU"
+  },
+  {
+    "code": "LEI",
+    "names": [
+      "Almeria",
+      "Almería",
+      "Almería",
+      "Almería",
+      "Almeria"
+    ],
+    "group": "europe",
+    "lat": 36.834047,
+    "lon": -2.4637136,
+    "country": "ES"
+  },
+  {
+    "code": "LEJ",
+    "names": [
+      "Leipzig/Halle",
+      "Leipzig/Halle",
+      "Leipzig",
+      "Lipsia",
+      "Leipzig/Halle"
+    ],
+    "group": "europe",
+    "lat": 51.4220814,
+    "lon": 12.2203805,
+    "country": "DE"
+  },
+  {
+    "code": "LGK",
+    "names": [
+      "Langkawi",
+      "Langkawi",
+      "Langkawi",
+      "Langkawi",
+      "Langkawi"
+    ],
+    "group": "asia",
+    "lat": 6.342174,
+    "lon": 99.7314,
+    "country": "MY"
+  },
+  {
+    "code": "LHE",
+    "names": [
+      "Λαχόρη",
+      "Lahore",
+      "Lâhore",
+      "Lahore",
+      "Lahore"
+    ],
+    "group": "asia",
+    "lat": 31.5203696,
+    "lon": 74.3587473,
+    "country": "PK"
+  },
+  {
+    "code": "LJU",
+    "names": [
+      "Λιουμπλιάνα",
+      "Ljubljana",
+      "Ljubljana",
+      "Lubiana",
+      "Ljubljana"
+    ],
+    "group": "europe",
+    "lat": 46.0569465,
+    "lon": 14.5057515,
+    "country": "SI"
+  },
+  {
+    "code": "LPA",
+    "names": [
+      "Λας Πάλμας ντε Γκραν Κανάρια",
+      "Palmas de Gran Canaria",
+      "Palmas de Gran Canaria",
+      "Palmas de Gran Canaria",
+      "Las Palmas"
+    ],
+    "group": "europe",
+    "lat": 28.1235459,
+    "lon": -15.4362574,
+    "country": "ES"
+  },
+  {
+    "code": "LPL",
+    "names": [
+      "Λίβερπουλ",
+      "Liverpool",
+      "Liverpool",
+      "Liverpool",
+      "Liverpool"
+    ],
+    "group": "europe",
+    "lat": 53.4083714,
+    "lon": -2.9915726,
+    "country": "GB"
+  },
+  {
+    "code": "LXS",
+    "names": [
+      "Limnos",
+      "Verwaltungsgliederung von Limnos",
+      "Lemnos",
+      "Lemnos",
+      "Limnos"
+    ],
+    "group": "gr",
+    "lat": 39.923904,
+    "lon": 25.233446,
+    "country": "GR"
+  },
+  {
+    "code": "LYS",
+    "names": [
+      "Λυών",
+      "Lyon",
+      "Lyon",
+      "Lione",
+      "Lyon"
+    ],
+    "group": "europe",
+    "lat": 45.764043,
+    "lon": 4.835659,
+    "country": "FR"
+  },
+  {
+    "code": "MAA",
+    "names": [
+      "Τσεννάι",
+      "Chennai",
+      "Madras",
+      "Chennai",
+      "Chennai"
+    ],
+    "group": "asia",
+    "lat": 13.0826802,
+    "lon": 80.2707184,
+    "country": "IN"
+  },
+  {
+    "code": "MAN",
+    "names": [
+      "Μάντσεστερ",
+      "Manchester",
+      "Manchester",
+      "Manchester",
+      "Manchester"
+    ],
+    "group": "europe",
+    "lat": 53.4807125,
+    "lon": -2.2343765,
+    "country": "GB"
+  },
+  {
+    "code": "MAO",
+    "names": [
+      "Μανάους",
+      "Manaus",
+      "Manaus",
+      "Manaus",
+      "Manaus"
+    ],
+    "group": "americas",
+    "lat": -3.1190275,
+    "lon": -60.0217314,
+    "country": "BR"
+  },
+  {
+    "code": "MCT",
+    "names": [
+      "Μουσκάτ",
+      "Maskat",
+      "Mascate",
+      "Mascate",
+      "Muscat"
+    ],
+    "group": "mideast",
+    "lat": 23.5880307,
+    "lon": 58.3828717,
+    "country": "OM"
+  },
+  {
+    "code": "MCX",
+    "names": [
+      "Μαχατσκαλά",
+      "Machatschkala",
+      "Makhatchkala",
+      "Makhačkala",
+      "Makhachkala"
+    ],
+    "group": "europe",
+    "lat": 42.9666308,
+    "lon": 47.5126285,
+    "country": "RU"
+  },
+  {
+    "code": "MED",
+    "names": [
+      "Μεδίνα",
+      "Madinah",
+      "Médine",
+      "Madinah",
+      "Medina"
+    ],
+    "group": "mideast",
+    "lat": 24.5246542,
+    "lon": 39.5691841,
+    "country": "SA"
+  },
+  {
+    "code": "MIA",
+    "names": [
+      "Μαϊάμι",
+      "Miami",
+      "Miami",
+      "Miami",
+      "Miami"
+    ],
+    "group": "americas",
+    "lat": 25.7616798,
+    "lon": -80.1917902,
+    "country": "US"
+  },
+  {
+    "code": "MLA",
+    "names": [
+      "Μάλτα",
+      "Valletta",
+      "Malte",
+      "La Valletta",
+      "Malta"
+    ],
+    "group": "europe",
+    "lat": 35.849777,
+    "lon": 14.495401,
+    "country": "MT"
+  },
+  {
+    "code": "MLE",
+    "names": [
+      "Μαλέ",
+      "Malé",
+      "Malé",
+      "Malé",
+      "Male"
+    ],
+    "group": "asia",
+    "lat": 4.1754959,
+    "lon": 73.5093474,
+    "country": "MV"
+  },
+  {
+    "code": "MNL",
+    "names": [
+      "Μανίλα",
+      "Manila",
+      "Manille",
+      "Manila",
+      "Manila"
+    ],
+    "group": "asia",
+    "lat": 14.5995124,
+    "lon": 120.9842195,
+    "country": "PH"
+  },
+  {
+    "code": "MOW",
+    "names": [
+      "Μόσχα",
+      "Moskau",
+      "Moscou",
+      "Mosca",
+      "Moscow"
+    ],
+    "group": "europe",
+    "lat": 55.755786,
+    "lon": 37.617633,
+    "country": "RU"
+  },
+  {
+    "code": "MPL",
+    "names": [
+      "Μονπελιέ",
+      "Montpellier",
+      "Montpellier",
+      "Montpellier",
+      "Montpellier"
+    ],
+    "group": "europe",
+    "lat": 43.610769,
+    "lon": 3.876716,
+    "country": "FR"
+  },
+  {
+    "code": "MRS",
+    "names": [
+      "Μασσαλία",
+      "Marseille",
+      "Marseille",
+      "Marsiglia",
+      "Marseille"
+    ],
+    "group": "europe",
+    "lat": 43.296482,
+    "lon": 5.36978,
+    "country": "FR"
+  },
+  {
+    "code": "MRU",
+    "names": [
+      "Mauritius",
+      "Mauritius",
+      "Maurice",
+      "Port Louis",
+      "Mauritius"
+    ],
+    "group": "africa",
+    "lat": -20.1608912,
+    "lon": 57.5012222,
+    "country": "MU"
+  },
+  {
+    "code": "MRV",
+    "names": [
+      "Μινεράλνιγιε Βόντι",
+      "Mineralnyje Wody",
+      "Mineralnye Vody",
+      "Mineral'nye Vody",
+      "Mineralnye Vody"
+    ],
+    "group": "europe",
+    "lat": 44.211675,
+    "lon": 43.1238527,
+    "country": "RU"
+  },
+  {
+    "code": "MSQ",
+    "names": [
+      "Μινσκ",
+      "Minsk",
+      "Minsk",
+      "Minsk",
+      "Minsk"
+    ],
+    "group": "europe",
+    "lat": 53.9,
+    "lon": 27.5666667,
+    "country": "BY"
+  },
+  {
+    "code": "MUC",
+    "names": [
+      "Μόναχο",
+      "München",
+      "Munich",
+      "Monaco di Baviera",
+      "Munich"
+    ],
+    "group": "europe",
+    "lat": 48.1391265,
+    "lon": 11.5801863,
+    "country": "DE"
+  },
+  {
+    "code": "NAP",
+    "names": [
+      "Νάπολη",
+      "Neapel",
+      "Naples",
+      "Napoli",
+      "Naples"
+    ],
+    "group": "europe",
+    "lat": 40.8517983,
+    "lon": 14.26812,
+    "country": "IT"
+  },
+  {
+    "code": "NCE",
+    "names": [
+      "Νίκαια",
+      "Nizza",
+      "Nice",
+      "Nizza",
+      "Nice"
+    ],
+    "group": "europe",
+    "lat": 43.7101728,
+    "lon": 7.2619532,
+    "country": "FR"
+  },
+  {
+    "code": "NHA",
+    "names": [
+      "Να Τρανγκ",
+      "Nha Trang",
+      "Nha Trang",
+      "Nha Trang",
+      "Nha Trang"
+    ],
+    "group": "asia",
+    "lat": 12.2387911,
+    "lon": 109.1967488,
+    "country": "VN"
+  },
+  {
+    "code": "NJF",
+    "names": [
+      "Al-Najaf",
+      "Bagdad",
+      "Nadjaf",
+      "Najaf",
+      "Al-Najaf"
+    ],
+    "group": "mideast",
+    "lat": 32.0106646,
+    "lon": 44.3265272,
+    "country": "IQ"
+  },
+  {
+    "code": "NQZ",
+    "names": [
+      "Αστανά",
+      "Astana",
+      "Astana",
+      "Astana",
+      "Astana"
+    ],
+    "group": "asia",
+    "lat": 51.147222,
+    "lon": 71.422222,
+    "country": "KZ"
+  },
+  {
+    "code": "OGZ",
+    "names": [
+      "Βλαντικαφκάς",
+      "Wladikawkas",
+      "Vladikavkaz",
+      "Vladikavkaz",
+      "Vladikavkaz"
+    ],
+    "group": "europe",
+    "lat": 43.0252344,
+    "lon": 44.6659759,
+    "country": "RU"
+  },
+  {
+    "code": "OMS",
+    "names": [
+      "Ομσκ",
+      "Omsk",
+      "Omsk",
+      "Omsk",
+      "Omsk"
+    ],
+    "group": "europe",
+    "lat": 54.9913545,
+    "lon": 73.3645204,
+    "country": "RU"
+  },
+  {
+    "code": "OPO",
+    "names": [
+      "Πόρτο",
+      "Porto",
+      "Porto",
+      "Porto",
+      "Porto"
+    ],
+    "group": "europe",
+    "lat": 41.1579438,
+    "lon": -8.6291053,
+    "country": "PT"
+  },
+  {
+    "code": "ORN",
+    "names": [
+      "Οράν",
+      "Oran",
+      "Oran",
+      "Orano",
+      "Oran"
+    ],
+    "group": "africa",
+    "lat": 35.6969444,
+    "lon": -0.6330556,
+    "country": "DZ"
+  },
+  {
+    "code": "OSL",
+    "names": [
+      "Όσλο",
+      "Oslo",
+      "Oslo",
+      "Oslo",
+      "Oslo"
+    ],
+    "group": "europe",
+    "lat": 59.9138688,
+    "lon": 10.7522454,
+    "country": "NO"
+  },
+  {
+    "code": "OSS",
+    "names": [
+      "Ος",
+      "Osch",
+      "Och",
+      "Oš",
+      "Osh"
+    ],
+    "group": "asia",
+    "lat": 40.5139985,
+    "lon": 72.8160976,
+    "country": "KG"
+  },
+  {
+    "code": "OUD",
+    "names": [
+      "Ούζντα",
+      "Oujda",
+      "Oujda",
+      "Oujda",
+      "Oujda"
+    ],
+    "group": "africa",
+    "lat": 34.681962,
+    "lon": -1.900155,
+    "country": "MA"
+  },
+  {
+    "code": "OVB",
+    "names": [
+      "Νοβοσιμπίρσκ",
+      "Nowosibirsk",
+      "Novossibirsk",
+      "Novosibirsk",
+      "Novosibirsk"
+    ],
+    "group": "europe",
+    "lat": 54.9832693,
+    "lon": 82.8963831,
+    "country": "RU"
+  },
+  {
+    "code": "OXB",
+    "names": [
+      "Μπισάου",
+      "Bissau",
+      "Bissau",
+      "Bissau",
+      "Bissau"
+    ],
+    "group": "africa",
+    "lat": 11.8632196,
+    "lon": -15.5843227,
+    "country": "GW"
+  },
+  {
+    "code": "PDL",
+    "names": [
+      "Πόντα Ντελγκάντα",
+      "Azores",
+      "Ponta Delgada",
+      "Ponta Delgada",
+      "Ponta Delgada"
+    ],
+    "group": "europe",
+    "lat": 37.743847,
+    "lon": -25.696468,
+    "country": "PT"
+  },
+  {
+    "code": "PEE",
+    "names": [
+      "Περμ",
+      "Perm",
+      "Perm",
+      "Perm'",
+      "Perm"
+    ],
+    "group": "europe",
+    "lat": 58.0091683,
+    "lon": 56.2269674,
+    "country": "RU"
+  },
+  {
+    "code": "PES",
+    "names": [
+      "Πιτραζαβότσκ",
+      "Petrosawodsk",
+      "Petrozavodsk",
+      "Petrozavodsk",
+      "Petrozavodsk"
+    ],
+    "group": "europe",
+    "lat": 61.7781617,
+    "lon": 34.3640395,
+    "country": "RU"
+  },
+  {
+    "code": "PFO",
+    "names": [
+      "Πάφος",
+      "Paphos",
+      "Paphos",
+      "Pafo",
+      "Paphos"
+    ],
+    "group": "europe",
+    "lat": 34.71155,
+    "lon": 32.489105,
+    "country": "CY"
+  },
+  {
+    "code": "PMI",
+    "names": [
+      "Πάλμα ντε Μαγιόρκα",
+      "Palma de Mallorca",
+      "Palma de Mallorca",
+      "Palma de Mallorca",
+      "Palma"
+    ],
+    "group": "europe",
+    "lat": 39.5696005,
+    "lon": 2.6501603,
+    "country": "ES"
+  },
+  {
+    "code": "PMO",
+    "names": [
+      "Παλέρμο",
+      "Palermo",
+      "Palerme",
+      "Palermo",
+      "Palermo"
+    ],
+    "group": "europe",
+    "lat": 38.11569,
+    "lon": 13.3614868,
+    "country": "IT"
+  },
+  {
+    "code": "POP",
+    "names": [
+      "Puerto Plata",
+      "Puerto Plata",
+      "Puerto Plata",
+      "Puerto Plata",
+      "Puerto Plata"
+    ],
+    "group": "americas",
+    "lat": 19.7807686,
+    "lon": -70.6871091,
+    "country": "DO"
+  },
+  {
+    "code": "POZ",
+    "names": [
+      "Πόζναν",
+      "Posen",
+      "Poznań",
+      "Poznań",
+      "Poznan"
+    ],
+    "group": "europe",
+    "lat": 52.406374,
+    "lon": 16.9251681,
+    "country": "PL"
+  },
+  {
+    "code": "PRN",
+    "names": [
+      "Πρίστινα",
+      "Prishtina",
+      "Prishtina",
+      "Prishtina",
+      "Pristina"
+    ],
+    "group": "europe",
+    "lat": 42.573612,
+    "lon": 21.035557,
+    "country": "XK"
+  },
+  {
+    "code": "PTY",
+    "names": [
+      "Πόλη του Παναμά",
+      "Panama Stadt",
+      "Panama Ville",
+      "Panama",
+      "Panama City"
+    ],
+    "group": "americas",
+    "lat": 8.994269,
+    "lon": -79.518792,
+    "country": "PA"
+  },
+  {
+    "code": "PUJ",
+    "names": [
+      "Πούντα Κάνα",
+      "Punta Cana",
+      "Punta Cana",
+      "Punta Cana",
+      "Punta Cana"
+    ],
+    "group": "americas",
+    "lat": 18.562477,
+    "lon": -68.364,
+    "country": "DO"
+  },
+  {
+    "code": "RAI",
+    "names": [
+      "Πράια",
+      "Praia",
+      "Praia",
+      "Praia",
+      "Praia"
+    ],
+    "group": "africa",
+    "lat": 14.93305,
+    "lon": -23.5133267,
+    "country": "CV"
+  },
+  {
+    "code": "RBA",
+    "names": [
+      "Ραμπάτ",
+      "Rabat",
+      "Rabat",
+      "Rabat",
+      "Rabat"
+    ],
+    "group": "africa",
+    "lat": 33.9715904,
+    "lon": -6.8498129,
+    "country": "MA"
+  },
+  {
+    "code": "REK",
+    "names": [
+      "Ρέικιαβικ",
+      "Reykjavík",
+      "Reykjavik",
+      "Reykjavík",
+      "Reykjavik"
+    ],
+    "group": "europe",
+    "lat": 64.146582,
+    "lon": -21.9426354,
+    "country": "IS"
+  },
+  {
+    "code": "REN",
+    "names": [
+      "Ορενμπούργκ",
+      "Orenburg",
+      "Orenbourg",
+      "Orenburg",
+      "Orenburg"
+    ],
+    "group": "europe",
+    "lat": 51.7666482,
+    "lon": 55.1004538,
+    "country": "RU"
+  },
+  {
+    "code": "RIO",
+    "names": [
+      "Ρίο Ντε Τζανέιρο",
+      "Rio de Janeiro",
+      "Rio de Janeiro",
+      "Rio de Janeiro",
+      "Rio de Janeiro"
+    ],
+    "group": "americas",
+    "lat": -22.9068467,
+    "lon": -43.1728965,
+    "country": "BR"
+  },
+  {
+    "code": "RIX",
+    "names": [
+      "Ρίγα",
+      "Riga",
+      "Riga",
+      "Riga",
+      "Riga"
+    ],
+    "group": "europe",
+    "lat": 56.9496487,
+    "lon": 24.1051865,
+    "country": "LV"
+  },
+  {
+    "code": "RMO",
+    "names": [
+      "Κισινάου",
+      "Chișinău",
+      "Chişinău",
+      "Chişinău",
+      "Chisinau"
+    ],
+    "group": "europe",
+    "lat": 47.0104529,
+    "lon": 28.8638102,
+    "country": "MD"
+  },
+  {
+    "code": "RTM",
+    "names": [
+      "Ρότερνταμ",
+      "Rotterdam",
+      "Rotterdam",
+      "Rotterdam",
+      "Rotterdam"
+    ],
+    "group": "europe",
+    "lat": 51.924216,
+    "lon": 4.481776,
+    "country": "NL"
+  },
+  {
+    "code": "RTW",
+    "names": [
+      "Σαράτοφ",
+      "Saratow",
+      "Saratov",
+      "Saratov",
+      "Saratov"
+    ],
+    "group": "europe",
+    "lat": 51.5461754,
+    "lon": 46.0154123,
+    "country": "RU"
+  },
+  {
+    "code": "RUN",
+    "names": [
+      "Σαιν-Ντενί",
+      "Saint Denis",
+      "Saint Denis",
+      "Saint Denis",
+      "Saint-Denis"
+    ],
+    "group": "africa",
+    "lat": -20.892,
+    "lon": 55.511875,
+    "country": "RE"
+  },
+  {
+    "code": "RVN",
+    "names": [
+      "Ροβανιέμι",
+      "Rovaniemi",
+      "Rovaniemi",
+      "Rovaniemi",
+      "Rovaniemi"
+    ],
+    "group": "europe",
+    "lat": 66.559044,
+    "lon": 25.829609,
+    "country": "FI"
+  },
+  {
+    "code": "RZV",
+    "names": [
+      "Ριζούντα",
+      "Rize",
+      "Rize",
+      "Rize",
+      "Rize"
+    ],
+    "group": "europe",
+    "lat": 41.024722,
+    "lon": 40.522222,
+    "country": "TR"
+  },
+  {
+    "code": "SAL",
+    "names": [
+      "Σαν Σαλβαδόρ",
+      "San Salvador",
+      "Salvador",
+      "San Salvador",
+      "San Salvador"
+    ],
+    "group": "americas",
+    "lat": 13.6929403,
+    "lon": -89.2181911,
+    "country": "SV"
+  },
+  {
+    "code": "SAN",
+    "names": [
+      "Σαν Ντιέγκο",
+      "San Diego",
+      "San Diego",
+      "San Diego",
+      "San Diego"
+    ],
+    "group": "americas",
+    "lat": 32.7153292,
+    "lon": -117.1572551,
+    "country": "US"
+  },
+  {
+    "code": "SAO",
+    "names": [
+      "Σάο Πάολο",
+      "São Paulo",
+      "São Paulo",
+      "San Paolo",
+      "Sao Paulo"
+    ],
+    "group": "americas",
+    "lat": -23.5505199,
+    "lon": -46.6333094,
+    "country": "BR"
+  },
+  {
+    "code": "SCL",
+    "names": [
+      "Σαντιάγο",
+      "Santiago de Chile",
+      "Santiago",
+      "Santiago del Cile",
+      "Santiago"
+    ],
+    "group": "americas",
+    "lat": -33.4488897,
+    "lon": -70.6692655,
+    "country": "CL"
+  },
+  {
+    "code": "SDQ",
+    "names": [
+      "Σάντο Ντομίγκο",
+      "Santo Domingo",
+      "St. Domingue",
+      "Santo Domingo",
+      "Santo Domingo"
+    ],
+    "group": "americas",
+    "lat": 18.4860575,
+    "lon": -69.9312117,
+    "country": "DO"
+  },
+  {
+    "code": "SEA",
+    "names": [
+      "Σιάτλ",
+      "Seattle",
+      "Seattle",
+      "Seattle",
+      "Seattle"
+    ],
+    "group": "americas",
+    "lat": 47.6062095,
+    "lon": -122.3320708,
+    "country": "US"
+  },
+  {
+    "code": "SEL",
+    "names": [
+      "Σεούλ",
+      "Seoul",
+      "Séoul",
+      "Seul",
+      "Seoul"
+    ],
+    "group": "asia",
+    "lat": 37.566535,
+    "lon": 126.9779692,
+    "country": "KR"
+  },
+  {
+    "code": "SEZ",
+    "names": [
+      "Mahe",
+      "Mahe Insel",
+      "Mahe Ile",
+      "Mahe",
+      "Mahe"
+    ],
+    "group": "africa",
+    "lat": -4.6826693,
+    "lon": 55.480396,
+    "country": "SC"
+  },
+  {
+    "code": "SGN",
+    "names": [
+      "Χο Τσι Μινχ",
+      "Ho Chi Minh Stadt",
+      "Ho Chi Minh Ville",
+      "Ho Chi Minh",
+      "Ho Chi Minh City"
+    ],
+    "group": "asia",
+    "lat": 10.8230989,
+    "lon": 106.6296638,
+    "country": "VN"
+  },
+  {
+    "code": "SHA",
+    "names": [
+      "Σαγκάη",
+      "Shanghai",
+      "Shanghaï",
+      "Shanghai",
+      "Shanghai"
+    ],
+    "group": "asia",
+    "lat": 31.230393,
+    "lon": 121.473704,
+    "country": "CN"
+  },
+  {
+    "code": "SHJ",
+    "names": [
+      "Σάρτζα",
+      "Schardscha",
+      "Charjah",
+      "Sharja",
+      "Sharjah"
+    ],
+    "group": "mideast",
+    "lat": 25.3462553,
+    "lon": 55.4209317,
+    "country": "AE"
+  },
+  {
+    "code": "SID",
+    "names": [
+      "Sal",
+      "Sal",
+      "Sal",
+      "Sal",
+      "Sal"
+    ],
+    "group": "africa",
+    "lat": 16.734695,
+    "lon": -22.943613,
+    "country": "CV"
+  },
+  {
+    "code": "SJD",
+    "names": [
+      "Σαν Χοσέ ντελ Κάβο",
+      "San José del Cabo",
+      "San José del Cabo",
+      "San José del Cabo",
+      "San Jose Del Cabo"
+    ],
+    "group": "americas",
+    "lat": 23.162354,
+    "lon": -109.717285,
+    "country": "MX"
+  },
+  {
+    "code": "SJJ",
+    "names": [
+      "Σαράγιεβο",
+      "Sarajevo",
+      "Sarajevo",
+      "Sarajevo",
+      "Sarajevo"
+    ],
+    "group": "europe",
+    "lat": 43.8562586,
+    "lon": 18.4130763,
+    "country": "BA"
+  },
+  {
+    "code": "SJO",
+    "names": [
+      "Σαν Χοσέ",
+      "San José",
+      "San José",
+      "San José",
+      "San Jose"
+    ],
+    "group": "americas",
+    "lat": 9.9280694,
+    "lon": -84.0907246,
+    "country": "CR"
+  },
+  {
+    "code": "SKD",
+    "names": [
+      "Σαμαρκάνδη",
+      "Samarqand",
+      "Samarcande",
+      "Samarcanda",
+      "Samarkand"
+    ],
+    "group": "asia",
+    "lat": 39.627012,
+    "lon": 66.9749731,
+    "country": "UZ"
+  },
+  {
+    "code": "SKP",
+    "names": [
+      "Σκόπια",
+      "Skopie",
+      "Skopje",
+      "Skopje",
+      "Skopje"
+    ],
+    "group": "europe",
+    "lat": 42.0050274,
+    "lon": 21.4407659,
+    "country": "MK"
+  },
+  {
+    "code": "SKT",
+    "names": [
+      "Σιαλκότ",
+      "Sialkot",
+      "Sialkot",
+      "Sialkot",
+      "Sialkot"
+    ],
+    "group": "asia",
+    "lat": 32.4944991,
+    "lon": 74.5228916,
+    "country": "PK"
+  },
+  {
+    "code": "SLL",
+    "names": [
+      "Σαλάλα",
+      "Salala",
+      "Salalah",
+      "Salalah",
+      "Salalah"
+    ],
+    "group": "mideast",
+    "lat": 17.0193843,
+    "lon": 54.1107505,
+    "country": "OM"
+  },
+  {
+    "code": "SMI",
+    "names": [
+      "Σάμος",
+      "Samos",
+      "Samos",
+      "Samo",
+      "Samos"
+    ],
+    "group": "gr",
+    "lat": 37.69145,
+    "lon": 26.914417,
+    "country": "GR"
+  },
+  {
+    "code": "SOF",
+    "names": [
+      "Σόφια",
+      "Sofia",
+      "Sofia",
+      "Sofia",
+      "Sofia"
+    ],
+    "group": "europe",
+    "lat": 42.6977082,
+    "lon": 23.3218675,
+    "country": "BG"
+  },
+  {
+    "code": "SPC",
+    "names": [
+      "Σάντα Κρουθ Ντε Λα Πάλμα",
+      "Santa Cruz de La Palma",
+      "Santa Cruz de la Palma",
+      "Santa Cruz de la Palma",
+      "Santa Cruz De La Palma"
+    ],
+    "group": "europe",
+    "lat": 28.626389,
+    "lon": -17.755556,
+    "country": "ES"
+  },
+  {
+    "code": "SPU",
+    "names": [
+      "Σπλιτ",
+      "Split",
+      "Split",
+      "Spalato",
+      "Split"
+    ],
+    "group": "europe",
+    "lat": 43.5081323,
+    "lon": 16.4401935,
+    "country": "HR"
+  },
+  {
+    "code": "SRZ",
+    "names": [
+      "Σάντα Κρουζ",
+      "Santa Cruz",
+      "Santa Cruz",
+      "Santa Cruz",
+      "Santa Cruz"
+    ],
+    "group": "americas",
+    "lat": -17.8145819,
+    "lon": -63.1560853,
+    "country": "BO"
+  },
+  {
+    "code": "SSH",
+    "names": [
+      "Σαρμ ελ-Σείχ",
+      "Scharm El-Scheich",
+      "Charm el-Cheikh",
+      "Sharm el-Sheikh",
+      "Sharm el Sheikh"
+    ],
+    "group": "africa",
+    "lat": 27.979357,
+    "lon": 34.385254,
+    "country": "EG"
+  },
+  {
+    "code": "STI",
+    "names": [
+      "Santiago",
+      "Santiago de los Caballeros",
+      "Santiago de los Caballeros",
+      "Santiago de los Caballeros",
+      "Santiago"
+    ],
+    "group": "americas",
+    "lat": 19.401829,
+    "lon": -70.60208,
+    "country": "DO"
+  },
+  {
+    "code": "STO",
+    "names": [
+      "Στοκχόλμη",
+      "Stockholm",
+      "Stockholm",
+      "Stoccolma",
+      "Stockholm"
+    ],
+    "group": "europe",
+    "lat": 59.3327881,
+    "lon": 18.0644881,
+    "country": "SE"
+  },
+  {
+    "code": "STR",
+    "names": [
+      "Στουτγκάρδη",
+      "Stuttgart",
+      "Stuttgart",
+      "Stoccarda",
+      "Stuttgart"
+    ],
+    "group": "europe",
+    "lat": 48.7771056,
+    "lon": 9.1807688,
+    "country": "DE"
+  },
+  {
+    "code": "STW",
+    "names": [
+      "Σταυρούπολη",
+      "Stawropol",
+      "Stavropol",
+      "Stavropol'",
+      "Stavropol"
+    ],
+    "group": "europe",
+    "lat": 45.0454764,
+    "lon": 41.9683431,
+    "country": "RU"
+  },
+  {
+    "code": "SVQ",
+    "names": [
+      "Sevilla",
+      "Seville",
+      "Séville",
+      "Siviglia",
+      "Sevilla"
+    ],
+    "group": "europe",
+    "lat": 37.38264,
+    "lon": -5.9962951,
+    "country": "ES"
+  },
+  {
+    "code": "SVX",
+    "names": [
+      "Γεκατερίνμπουργκ",
+      "Ekaterinburg",
+      "Iekaterinbourg",
+      "Ekaterinburg",
+      "Yekaterinburg"
+    ],
+    "group": "europe",
+    "lat": 56.8430993,
+    "lon": 60.6454086,
+    "country": "RU"
+  },
+  {
+    "code": "SYD",
+    "names": [
+      "Σίδνεϊ",
+      "Sydney",
+      "Sydney",
+      "Sydney",
+      "Sydney"
+    ],
+    "group": "oceania",
+    "lat": -33.8689009,
+    "lon": 151.2070914,
+    "country": "AU"
+  },
+  {
+    "code": "SYX",
+    "names": [
+      "Σανιά",
+      "Sanya",
+      "Sanya",
+      "Sanya",
+      "Sanya"
+    ],
+    "group": "asia",
+    "lat": 18.252847,
+    "lon": 109.511909,
+    "country": "CN"
+  },
+  {
+    "code": "SZG",
+    "names": [
+      "Σάλτσμπουργκ",
+      "Salzburg",
+      "Salzbourg",
+      "Salisburgo",
+      "Salzburg"
+    ],
+    "group": "europe",
+    "lat": 47.80949,
+    "lon": 13.05501,
+    "country": "AT"
+  },
+  {
+    "code": "SZX",
+    "names": [
+      "Σεντσέν",
+      "Shenzhen",
+      "Shenzhen",
+      "Shenzhen",
+      "Shenzhen"
+    ],
+    "group": "asia",
+    "lat": 22.543099,
+    "lon": 114.057868,
+    "country": "CN"
+  },
+  {
+    "code": "TAS",
+    "names": [
+      "Τασκένδη",
+      "Taschkent",
+      "Tachkent",
+      "Taskent",
+      "Tashkent"
+    ],
+    "group": "asia",
+    "lat": 41.2994958,
+    "lon": 69.2400734,
+    "country": "UZ"
+  },
+  {
+    "code": "TBS",
+    "names": [
+      "Τιφλίδα",
+      "Tiflis",
+      "Tbilissi",
+      "Tbilisi",
+      "Tbilisi"
+    ],
+    "group": "europe",
+    "lat": 41.7151377,
+    "lon": 44.827096,
+    "country": "GE"
+  },
+  {
+    "code": "TCI",
+    "names": [
+      "Tenerife",
+      "Teneriffa",
+      "Teneriffe",
+      "Tenerife",
+      "Tenerife"
+    ],
+    "group": "europe",
+    "lat": 28.2915637,
+    "lon": -16.6291304,
+    "country": "ES"
+  },
+  {
+    "code": "TGD",
+    "names": [
+      "Ποντγκόριτσα",
+      "Podgorica",
+      "Podgorica",
+      "Podgorica",
+      "Podgorica"
+    ],
+    "group": "europe",
+    "lat": 42.4304196,
+    "lon": 19.2593642,
+    "country": "ME"
+  },
+  {
+    "code": "TGM",
+    "names": [
+      "Τίργκου Μούρες",
+      "Târgu Mureș",
+      "Târgu Mureș",
+      "Târgu Mureș",
+      "Tirgu Mures"
+    ],
+    "group": "europe",
+    "lat": 46.5385862,
+    "lon": 24.5514392,
+    "country": "RO"
+  },
+  {
+    "code": "TIA",
+    "names": [
+      "Τίρανα",
+      "Tirana",
+      "Tirana",
+      "Tirana",
+      "Tirana"
+    ],
+    "group": "europe",
+    "lat": 41.3275459,
+    "lon": 19.8186982,
+    "country": "AL"
+  },
+  {
+    "code": "TJM",
+    "names": [
+      "Τιουμέν",
+      "Tjumen",
+      "Tioumen",
+      "Tjumen'",
+      "Tyumen"
+    ],
+    "group": "europe",
+    "lat": 57.1553394,
+    "lon": 65.5618637,
+    "country": "RU"
+  },
+  {
+    "code": "TNR",
+    "names": [
+      "Ανταναναρίβο",
+      "Antananarivo",
+      "Antananarivo",
+      "Antananarivo",
+      "Antananarivo"
+    ],
+    "group": "africa",
+    "lat": -18.8791902,
+    "lon": 47.5079055,
+    "country": "MG"
+  },
+  {
+    "code": "TOS",
+    "names": [
+      "Τρούμσε",
+      "Tromsø",
+      "Tromsø",
+      "Tromsø",
+      "Tromso"
+    ],
+    "group": "europe",
+    "lat": 69.67983,
+    "lon": 18.907343,
+    "country": "NO"
+  },
+  {
+    "code": "TPE",
+    "names": [
+      "Ταϊπέι",
+      "Taipeh",
+      "Taipei",
+      "Taipei",
+      "Taipei"
+    ],
+    "group": "asia",
+    "lat": 25.0329694,
+    "lon": 121.5654177,
+    "country": "TW"
+  },
+  {
+    "code": "TQO",
+    "names": [
+      "Tulum",
+      "Municipio Tulum",
+      "Tulum",
+      "Tulum",
+      "Tulum"
+    ],
+    "group": "americas",
+    "lat": 20.211944,
+    "lon": -87.465833,
+    "country": "MX"
+  },
+  {
+    "code": "TRD",
+    "names": [
+      "Τρόντχαϊμ",
+      "Trondheim",
+      "Trondheim",
+      "Trondheim",
+      "Trondheim"
+    ],
+    "group": "europe",
+    "lat": 63.4305149,
+    "lon": 10.3950528,
+    "country": "NO"
+  },
+  {
+    "code": "TRV",
+    "names": [
+      "Τιρουβανανταπουράμ",
+      "Thiruvananthapuram",
+      "Trivandrum",
+      "Thiruvananthapuram",
+      "Thiruvananthapuram"
+    ],
+    "group": "asia",
+    "lat": 8.5241391,
+    "lon": 76.9366376,
+    "country": "IN"
+  },
+  {
+    "code": "TUN",
+    "names": [
+      "Τύνιδα",
+      "Tunis",
+      "Tunis",
+      "Tunisi",
+      "Tunis"
+    ],
+    "group": "africa",
+    "lat": 36.8064948,
+    "lon": 10.1815316,
+    "country": "TN"
+  },
+  {
+    "code": "TZL",
+    "names": [
+      "Τούζλα",
+      "Tuzla",
+      "Tuzla",
+      "Tuzla",
+      "Tuzla"
+    ],
+    "group": "europe",
+    "lat": 44.5374611,
+    "lon": 18.6734687,
+    "country": "BA"
+  },
+  {
+    "code": "UBN",
+    "names": [
+      "Ουλάν Μπατόρ",
+      "Ulaanbaatar",
+      "Oulan-Bator",
+      "Ulan Bator",
+      "Ulaanbaatar"
+    ],
+    "group": "asia",
+    "lat": 47.8863988,
+    "lon": 106.9057439,
+    "country": "MN"
+  },
+  {
+    "code": "UFA",
+    "names": [
+      "Ουφά",
+      "Ufa",
+      "Oufa",
+      "Ufa",
+      "Ufa"
+    ],
+    "group": "europe",
+    "lat": 54.7387621,
+    "lon": 55.9720554,
+    "country": "RU"
+  },
+  {
+    "code": "UIO",
+    "names": [
+      "Κίτο",
+      "Quito",
+      "Quito",
+      "Quito",
+      "Quito"
+    ],
+    "group": "americas",
+    "lat": -0.1806532,
+    "lon": -78.4678382,
+    "country": "EC"
+  },
+  {
+    "code": "ULY",
+    "names": [
+      "Ουλιάνοφσκ",
+      "Uljanowsk",
+      "Oulianovsk",
+      "Ul'janovsk",
+      "Ulyanovsk"
+    ],
+    "group": "europe",
+    "lat": 54.3214798,
+    "lon": 48.3856504,
+    "country": "RU"
+  },
+  {
+    "code": "USH",
+    "names": [
+      "Ουσουάια",
+      "Ushuaia",
+      "Ushuaïa",
+      "Ushuaia",
+      "Ushuaia"
+    ],
+    "group": "americas",
+    "lat": -54.8019121,
+    "lon": -68.3029511,
+    "country": "AR"
+  },
+  {
+    "code": "USM",
+    "names": [
+      "Koh Samui",
+      "Koh Samui",
+      "Ko Samui",
+      "Ko Samui",
+      "Koh Samui"
+    ],
+    "group": "asia",
+    "lat": 9.555315,
+    "lon": 100.0628,
+    "country": "TH"
+  },
+  {
+    "code": "UTP",
+    "names": [
+      "Πατάγια",
+      "Pattaya",
+      "Pattaya",
+      "Pattaya",
+      "Pattaya"
+    ],
+    "group": "asia",
+    "lat": 12.9235557,
+    "lon": 100.8824551,
+    "country": "TH"
+  },
+  {
+    "code": "UUS",
+    "names": [
+      "Γιούζνο Σαχαλίνσκ",
+      "Juschno-Sachalinsk",
+      "Ioujno-Sakhalinsk",
+      "Južno-Sachalinsk",
+      "Yuzhno-Sakhalinsk"
+    ],
+    "group": "europe",
+    "lat": 46.9640949,
+    "lon": 142.7284716,
+    "country": "RU"
+  },
+  {
+    "code": "VAN",
+    "names": [
+      "Βαν",
+      "Van",
+      "Van",
+      "Van",
+      "Van"
+    ],
+    "group": "europe",
+    "lat": 38.5012085,
+    "lon": 43.3729793,
+    "country": "TR"
+  },
+  {
+    "code": "VAS",
+    "names": [
+      "Σεβάστεια",
+      "Sivas",
+      "Sivas",
+      "Sivas",
+      "Sivas"
+    ],
+    "group": "europe",
+    "lat": 39.750545,
+    "lon": 37.0150217,
+    "country": "TR"
+  },
+  {
+    "code": "VCE",
+    "names": [
+      "Βενετία",
+      "Venedig",
+      "Venise",
+      "Venezia",
+      "Venice"
+    ],
+    "group": "europe",
+    "lat": 45.4408474,
+    "lon": 12.3155151,
+    "country": "IT"
+  },
+  {
+    "code": "VLC",
+    "names": [
+      "Βαλένθια",
+      "Valencia",
+      "Valence",
+      "Valencia",
+      "Valencia"
+    ],
+    "group": "europe",
+    "lat": 39.4699075,
+    "lon": -0.3762881,
+    "country": "ES"
+  },
+  {
+    "code": "VNO",
+    "names": [
+      "Βίλνιους",
+      "Vilnius",
+      "Vilnius",
+      "Vilnius",
+      "Vilnius"
+    ],
+    "group": "europe",
+    "lat": 54.6871555,
+    "lon": 25.2796514,
+    "country": "LT"
+  },
+  {
+    "code": "VOG",
+    "names": [
+      "Βόλγκογκραντ",
+      "Wolgograd",
+      "Volgograd",
+      "Volgograd",
+      "Volgograd"
+    ],
+    "group": "europe",
+    "lat": 48.708048,
+    "lon": 44.5133035,
+    "country": "RU"
+  },
+  {
+    "code": "VXE",
+    "names": [
+      "Sao Vicente",
+      "Sao Vicente",
+      "Sao Vicente",
+      "Sao Vicente",
+      "Sao Vicente"
+    ],
+    "group": "africa",
+    "lat": 16.8280067,
+    "lon": -24.9754175,
+    "country": "CV"
+  },
+  {
+    "code": "WAW",
+    "names": [
+      "Βαρσοβία",
+      "Warschau",
+      "Varsovie",
+      "Varsavia",
+      "Warsaw"
+    ],
+    "group": "europe",
+    "lat": 52.2296756,
+    "lon": 21.0122287,
+    "country": "PL"
+  },
+  {
+    "code": "WRO",
+    "names": [
+      "Wroclaw",
+      "Breslau",
+      "Wrocław",
+      "Breslavia",
+      "Wroclaw"
+    ],
+    "group": "europe",
+    "lat": 51.1078852,
+    "lon": 17.0385376,
+    "country": "PL"
+  },
+  {
+    "code": "YAO",
+    "names": [
+      "Γιαουντέ",
+      "Yaoundé",
+      "Yaoundé",
+      "Yaoundé",
+      "Yaounde"
+    ],
+    "group": "africa",
+    "lat": 3.8480325,
+    "lon": 11.5020752,
+    "country": "CM"
+  },
+  {
+    "code": "YQB",
+    "names": [
+      "Quebec",
+      "Québec",
+      "Québec",
+      "Québec",
+      "Quebec"
+    ],
+    "group": "americas",
+    "lat": 46.8138783,
+    "lon": -71.2079809,
+    "country": "CA"
+  },
+  {
+    "code": "YVR",
+    "names": [
+      "Βανκούβερ",
+      "Vancouver",
+      "Vancouver",
+      "Vancouver",
+      "Vancouver"
+    ],
+    "group": "americas",
+    "lat": 49.2827291,
+    "lon": -123.1207375,
+    "country": "CA"
+  },
+  {
+    "code": "YYC",
+    "names": [
+      "Κάλγκαρι",
+      "Calgary",
+      "Calgary",
+      "Calgary",
+      "Calgary"
+    ],
+    "group": "americas",
+    "lat": 51.0447331,
+    "lon": -114.0718831,
+    "country": "CA"
+  },
+  {
+    "code": "ZAG",
+    "names": [
+      "Ζάγκρεμπ",
+      "Zagreb",
+      "Zagreb",
+      "Zagabria",
+      "Zagreb"
+    ],
+    "group": "europe",
+    "lat": 45.8150108,
+    "lon": 15.9819189,
+    "country": "HR"
+  },
+  {
+    "code": "ZNZ",
+    "names": [
+      "Πόλη της Ζανζιβάρης",
+      "Sansibar Stadt",
+      "Zanzibar",
+      "Zanzibar",
+      "Zanzibar"
+    ],
+    "group": "africa",
+    "lat": -6.165193,
+    "lon": 39.1989144,
+    "country": "TZ"
+  },
+  {
+    "code": "ZTH",
+    "names": [
+      "Zakinthos",
+      "Zakinthos",
+      "Zakinthos",
+      "Zakinthos",
+      "Zakinthos"
+    ],
+    "group": "gr",
+    "lat": 37.755833,
+    "lon": 20.888332,
+    "country": "GR"
+  }
+]

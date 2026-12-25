@@ -1,0 +1,94 @@
+{
+  "id": "20261225-bsl-mad-20270215",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-MAD-20270215",
+    "origin": "BSL",
+    "destination": "MAD",
+    "airline": "easyJet",
+    "depart": "2027-02-15",
+    "return_date": "2027-02-28",
+    "price_eur": 90,
+    "typical_eur": 207,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/BSL1502MAD28021?t=U218026757001802684400000145BSLMAD18038079001803816000000135MADBSL_dbdfef5e33860e9069d2585a9b4a0d5e_7948&search_date=24122026&expected_price_uuid=01a2a730-3586-8030-e5c2-e32d96d8cfd9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=d4n8xTVZKls7df3w4cY_Lg&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=90&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Μαδρίτη από 90 € με επιστροφή",
+      "summary": "Με επιστροφή με easyJet, 15 Φεβρουαρίου 2027 – 28 Φεβρουαρίου 2027: 57% κάτω από τη συνήθη τιμή των 207 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Βασιλεία προς Μαδρίτη με easyJet στα 90 €, περίπου 57% φθηνότερα από τα συνήθη 207 €.",
+        "Αναχώρηση: 15 Φεβρουαρίου 2027. Επιστροφή: 28 Φεβρουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Basel – Madrid ab 90 € hin und zurück",
+      "summary": "Hin- und Rückflug mit easyJet, 15. Februar 2027 – 28. Februar 2027: 57 % unter dem üblichen Preis von 207 €.",
+      "paragraphs": [
+        "Mit easyJet von Basel nach Madrid und zurück für 90 € – rund 57 % günstiger als die üblichen 207 €.",
+        "Hinflug: 15. Februar 2027. Rückflug: 28. Februar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Madrid dès 90 € aller-retour",
+      "summary": "Aller-retour avec easyJet, 15 février 2027 – 28 février 2027 : 57 % sous le prix habituel de 207 €.",
+      "paragraphs": [
+        "Un aller-retour Bâle – Madrid avec easyJet à 90 €, environ 57 % de moins que les 207 € habituels.",
+        "Aller : 15 février 2027. Retour : 28 février 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Madrid da 90 € andata e ritorno",
+      "summary": "Andata e ritorno con easyJet, 15 febbraio 2027 – 28 febbraio 2027: 57% in meno del solito prezzo di 207 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Basilea – Madrid con easyJet a 90 €, circa il 57% in meno dei soliti 207 €.",
+        "Andata: 15 febbraio 2027. Ritorno: 28 febbraio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Basel to Madrid from €90 return",
+      "summary": "Round trip with easyJet, 15 February 2027 – 28 February 2027: 57% below the usual €207.",
+      "paragraphs": [
+        "easyJet has a round trip from Basel to Madrid for €90, about 57% less than the usual €207.",
+        "Outbound: 15 February 2027. Return: 28 February 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "MAD",
+      "names": [
+        "Μαδρίτη",
+        "Madrid",
+        "Madrid",
+        "Madrid",
+        "Madrid"
+      ],
+      "group": "europe",
+      "lat": 40.49,
+      "lon": -3.57,
+      "country": "ES"
+    }
+  ]
+}

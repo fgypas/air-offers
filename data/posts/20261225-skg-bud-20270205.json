@@ -1,0 +1,94 @@
+{
+  "id": "20261225-skg-bud-20270205",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-BUD-20270205",
+    "origin": "SKG",
+    "destination": "BUD",
+    "airline": "Wizz Air",
+    "depart": "2027-02-05",
+    "return_date": "2027-02-07",
+    "price_eur": 40,
+    "typical_eur": 70,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/SKG0502BUD07021?t=W618018447001801847100000100SKGBUD18019812001801990500000095BUDSKG_34c1a2ba37033e9f0fc19f54db9c68f3_3489&search_date=25122026&expected_price_uuid=01a2ad2a-422a-8030-e1b3-4e2b5ddcd523&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aXESGnlepDgq5i8RyD9t_g&expected_price_source=share&expected_price_currency=eur&expected_price=40&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Βουδαπέστη από 40 € με επιστροφή",
+      "summary": "Με επιστροφή με Wizz Air, 5 Φεβρουαρίου 2027 – 7 Φεβρουαρίου 2027: 43% κάτω από τη συνήθη τιμή των 70 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Θεσσαλονίκη προς Βουδαπέστη με Wizz Air στα 40 €, περίπου 43% φθηνότερα από τα συνήθη 70 €.",
+        "Αναχώρηση: 5 Φεβρουαρίου 2027. Επιστροφή: 7 Φεβρουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Buda ab 40 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Wizz Air, 5. Februar 2027 – 7. Februar 2027: 43 % unter dem üblichen Preis von 70 €.",
+      "paragraphs": [
+        "Mit Wizz Air von Thessaloniki nach Buda und zurück für 40 € – rund 43 % günstiger als die üblichen 70 €.",
+        "Hinflug: 5. Februar 2027. Rückflug: 7. Februar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Buda dès 40 € aller-retour",
+      "summary": "Aller-retour avec Wizz Air, 5 février 2027 – 7 février 2027 : 43 % sous le prix habituel de 70 €.",
+      "paragraphs": [
+        "Un aller-retour Thessalonique – Buda avec Wizz Air à 40 €, environ 43 % de moins que les 70 € habituels.",
+        "Aller : 5 février 2027. Retour : 7 février 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Buda da 40 € andata e ritorno",
+      "summary": "Andata e ritorno con Wizz Air, 5 febbraio 2027 – 7 febbraio 2027: 43% in meno del solito prezzo di 70 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Salonicco – Buda con Wizz Air a 40 €, circa il 43% in meno dei soliti 70 €.",
+        "Andata: 5 febbraio 2027. Ritorno: 7 febbraio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki to Budapest from €40 return",
+      "summary": "Round trip with Wizz Air, 5 February 2027 – 7 February 2027: 43% below the usual €70.",
+      "paragraphs": [
+        "Wizz Air has a round trip from Thessaloniki to Budapest for €40, about 43% less than the usual €70.",
+        "Outbound: 5 February 2027. Return: 7 February 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    },
+    {
+      "code": "BUD",
+      "names": [
+        "Βουδαπέστη",
+        "Buda",
+        "Buda",
+        "Buda",
+        "Budapest"
+      ],
+      "group": "europe",
+      "lat": 47.4984056,
+      "lon": 19.0407578,
+      "country": "HU"
+    }
+  ]
+}
