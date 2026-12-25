@@ -1,0 +1,94 @@
+{
+  "id": "20261225-gva-mad-20270116",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-MAD-20270116",
+    "origin": "GVA",
+    "destination": "MAD",
+    "airline": "easyJet",
+    "depart": "2027-01-16",
+    "return_date": "2027-01-19",
+    "price_eur": 99,
+    "typical_eur": 194,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/GVA1601MAD19011?t=FR18000882001800128700000675GVASTNMAD18003579001800365100000120MADGVA_46f1e5704e8df519245da4cf361d83e0_8699&search_date=25122026&expected_price_uuid=01a2ad3a-e918-8031-2d79-d5bb3edcaf0f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wKkbW_pX3s4ucnlTcHgjHQ&expected_price_source=share&expected_price_currency=eur&expected_price=99&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Γενεύη – Μαδρίτη από 99 € με επιστροφή",
+      "summary": "Με επιστροφή με easyJet, 16 Ιανουαρίου 2027 – 19 Ιανουαρίου 2027: 49% κάτω από τη συνήθη τιμή των 194 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Γενεύη προς Μαδρίτη με easyJet στα 99 €, περίπου 49% φθηνότερα από τα συνήθη 194 €.",
+        "Αναχώρηση: 16 Ιανουαρίου 2027. Επιστροφή: 19 Ιανουαρίου 2027. 1 στάση.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Genf – Madrid ab 99 € hin und zurück",
+      "summary": "Hin- und Rückflug mit easyJet, 16. Januar 2027 – 19. Januar 2027: 49 % unter dem üblichen Preis von 194 €.",
+      "paragraphs": [
+        "Mit easyJet von Genf nach Madrid und zurück für 99 € – rund 49 % günstiger als die üblichen 194 €.",
+        "Hinflug: 16. Januar 2027. Rückflug: 19. Januar 2027. 1 Stopp.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Genève – Madrid dès 99 € aller-retour",
+      "summary": "Aller-retour avec easyJet, 16 janvier 2027 – 19 janvier 2027 : 49 % sous le prix habituel de 194 €.",
+      "paragraphs": [
+        "Un aller-retour Genève – Madrid avec easyJet à 99 €, environ 49 % de moins que les 194 € habituels.",
+        "Aller : 16 janvier 2027. Retour : 19 janvier 2027. 1 escale.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Ginevra – Madrid da 99 € andata e ritorno",
+      "summary": "Andata e ritorno con easyJet, 16 gennaio 2027 – 19 gennaio 2027: 49% in meno del solito prezzo di 194 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Ginevra – Madrid con easyJet a 99 €, circa il 49% in meno dei soliti 194 €.",
+        "Andata: 16 gennaio 2027. Ritorno: 19 gennaio 2027. 1 scalo.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Geneva to Madrid from €99 return",
+      "summary": "Round trip with easyJet, 16 January 2027 – 19 January 2027: 49% below the usual €194.",
+      "paragraphs": [
+        "easyJet has a round trip from Geneva to Madrid for €99, about 49% less than the usual €194.",
+        "Outbound: 16 January 2027. Return: 19 January 2027. 1 stop.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "MAD",
+      "names": [
+        "Μαδρίτη",
+        "Madrid",
+        "Madrid",
+        "Madrid",
+        "Madrid"
+      ],
+      "group": "europe",
+      "lat": 40.49,
+      "lon": -3.57,
+      "country": "ES"
+    }
+  ]
+}

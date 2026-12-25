@@ -1,0 +1,94 @@
+{
+  "id": "20261225-bsl-pmi-20270215",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-PMI-20270215",
+    "origin": "BSL",
+    "destination": "PMI",
+    "airline": "easyJet",
+    "depart": "2027-02-15",
+    "return_date": "2027-02-19",
+    "price_eur": 38,
+    "typical_eur": 96,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/BSL1502PMI19021?t=U218026790001802685600000110BSLPMI18030300001803036900000115PMIBSL_624ed01d639bbad981f045ff900ea80d_3381&search_date=23122026&expected_price_uuid=01a2a3e2-7e94-8030-671e-f9c8f9ce47ff&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=19cBgcroXaMgZL9CzoTgrA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=38&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Πάλμα ντε Μαγιόρκα από 38 € με επιστροφή",
+      "summary": "Με επιστροφή με easyJet, 15 Φεβρουαρίου 2027 – 19 Φεβρουαρίου 2027: 60% κάτω από τη συνήθη τιμή των 96 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Βασιλεία προς Πάλμα ντε Μαγιόρκα με easyJet στα 38 €, περίπου 60% φθηνότερα από τα συνήθη 96 €.",
+        "Αναχώρηση: 15 Φεβρουαρίου 2027. Επιστροφή: 19 Φεβρουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Basel – Palma de Mallorca ab 38 € hin und zurück",
+      "summary": "Hin- und Rückflug mit easyJet, 15. Februar 2027 – 19. Februar 2027: 60 % unter dem üblichen Preis von 96 €.",
+      "paragraphs": [
+        "Mit easyJet von Basel nach Palma de Mallorca und zurück für 38 € – rund 60 % günstiger als die üblichen 96 €.",
+        "Hinflug: 15. Februar 2027. Rückflug: 19. Februar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Palma de Mallorca dès 38 € aller-retour",
+      "summary": "Aller-retour avec easyJet, 15 février 2027 – 19 février 2027 : 60 % sous le prix habituel de 96 €.",
+      "paragraphs": [
+        "Un aller-retour Bâle – Palma de Mallorca avec easyJet à 38 €, environ 60 % de moins que les 96 € habituels.",
+        "Aller : 15 février 2027. Retour : 19 février 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Palma de Mallorca da 38 € andata e ritorno",
+      "summary": "Andata e ritorno con easyJet, 15 febbraio 2027 – 19 febbraio 2027: 60% in meno del solito prezzo di 96 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Basilea – Palma de Mallorca con easyJet a 38 €, circa il 60% in meno dei soliti 96 €.",
+        "Andata: 15 febbraio 2027. Ritorno: 19 febbraio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Basel to Palma from €38 return",
+      "summary": "Round trip with easyJet, 15 February 2027 – 19 February 2027: 60% below the usual €96.",
+      "paragraphs": [
+        "easyJet has a round trip from Basel to Palma for €38, about 60% less than the usual €96.",
+        "Outbound: 15 February 2027. Return: 19 February 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "PMI",
+      "names": [
+        "Πάλμα ντε Μαγιόρκα",
+        "Palma de Mallorca",
+        "Palma de Mallorca",
+        "Palma de Mallorca",
+        "Palma"
+      ],
+      "group": "europe",
+      "lat": 39.5696005,
+      "lon": 2.6501603,
+      "country": "ES"
+    }
+  ]
+}

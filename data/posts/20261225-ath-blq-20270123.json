@@ -1,0 +1,94 @@
+{
+  "id": "20261225-ath-blq-20270123",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "ATH-BLQ-20270123",
+    "origin": "ATH",
+    "destination": "BLQ",
+    "airline": "Ryanair",
+    "depart": "2027-01-23",
+    "return_date": "2027-01-27",
+    "price_eur": 106,
+    "typical_eur": 165,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/ATH2301BLQ27011?t=FR18007197001800724500000140ATHBLQ18010299001801052400000315BLQTIAATH_06a20a308a97f90aec9f41a402d192a8_9361&search_date=23122026&expected_price_uuid=01a2a18e-0768-8031-6258-853a09c381b2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Xr1luUjU3Dd2k1US1mwvYQ&expected_price_source=share&expected_price_currency=eur&expected_price=106&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Αθήνα – Μπολόνια από 106 € με επιστροφή",
+      "summary": "Με επιστροφή με Ryanair, 23 Ιανουαρίου 2027 – 27 Ιανουαρίου 2027: 36% κάτω από τη συνήθη τιμή των 165 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Αθήνα προς Μπολόνια με Ryanair στα 106 €, περίπου 36% φθηνότερα από τα συνήθη 165 €.",
+        "Αναχώρηση: 23 Ιανουαρίου 2027. Επιστροφή: 27 Ιανουαρίου 2027. 1 στάση.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Athen – Bologna ab 106 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Ryanair, 23. Januar 2027 – 27. Januar 2027: 36 % unter dem üblichen Preis von 165 €.",
+      "paragraphs": [
+        "Mit Ryanair von Athen nach Bologna und zurück für 106 € – rund 36 % günstiger als die üblichen 165 €.",
+        "Hinflug: 23. Januar 2027. Rückflug: 27. Januar 2027. 1 Stopp.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Athènes – Bologne dès 106 € aller-retour",
+      "summary": "Aller-retour avec Ryanair, 23 janvier 2027 – 27 janvier 2027 : 36 % sous le prix habituel de 165 €.",
+      "paragraphs": [
+        "Un aller-retour Athènes – Bologne avec Ryanair à 106 €, environ 36 % de moins que les 165 € habituels.",
+        "Aller : 23 janvier 2027. Retour : 27 janvier 2027. 1 escale.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Atene – Bologna da 106 € andata e ritorno",
+      "summary": "Andata e ritorno con Ryanair, 23 gennaio 2027 – 27 gennaio 2027: 36% in meno del solito prezzo di 165 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Atene – Bologna con Ryanair a 106 €, circa il 36% in meno dei soliti 165 €.",
+        "Andata: 23 gennaio 2027. Ritorno: 27 gennaio 2027. 1 scalo.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Athens to Bologna from €106 return",
+      "summary": "Round trip with Ryanair, 23 January 2027 – 27 January 2027: 36% below the usual €165.",
+      "paragraphs": [
+        "Ryanair has a round trip from Athens to Bologna for €106, about 36% less than the usual €165.",
+        "Outbound: 23 January 2027. Return: 27 January 2027. 1 stop.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ATH",
+      "names": [
+        "Αθήνα",
+        "Athen",
+        "Athènes",
+        "Atene",
+        "Athens"
+      ],
+      "group": "gr",
+      "lat": 37.94,
+      "lon": 23.94,
+      "country": "GR"
+    },
+    {
+      "code": "BLQ",
+      "names": [
+        "Μπολόνια",
+        "Bologna",
+        "Bologne",
+        "Bologna",
+        "Bologna"
+      ],
+      "group": "europe",
+      "lat": 44.4941903,
+      "lon": 11.3465185,
+      "country": "IT"
+    }
+  ]
+}

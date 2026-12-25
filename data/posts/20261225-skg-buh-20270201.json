@@ -1,0 +1,94 @@
+{
+  "id": "20261225-skg-buh-20270201",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-BUH-20270201",
+    "origin": "SKG",
+    "destination": "BUH",
+    "airline": "MW",
+    "depart": "2027-02-01",
+    "return_date": "2027-02-04",
+    "price_eur": 84,
+    "typical_eur": 140,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/SKG0102BUH04021?t=W618014874001801491900000075SKGOTP18017463001801842600001605BBUBUDSKG_390ea587c19ecb1e4c570380abc89961_7414&search_date=25122026&expected_price_uuid=01a2ab7c-6c87-8030-2e47-34b5b9de01e4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ncC_EPpvxXLIYynG2iA5mQ&expected_price_source=share&expected_price_currency=eur&expected_price=84&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Βουκουρέστι από 84 € με επιστροφή",
+      "summary": "Με επιστροφή με MW, 1 Φεβρουαρίου 2027 – 4 Φεβρουαρίου 2027: 40% κάτω από τη συνήθη τιμή των 140 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Θεσσαλονίκη προς Βουκουρέστι με MW στα 84 €, περίπου 40% φθηνότερα από τα συνήθη 140 €.",
+        "Αναχώρηση: 1 Φεβρουαρίου 2027. Επιστροφή: 4 Φεβρουαρίου 2027. 1 στάση.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Bukarest ab 84 € hin und zurück",
+      "summary": "Hin- und Rückflug mit MW, 1. Februar 2027 – 4. Februar 2027: 40 % unter dem üblichen Preis von 140 €.",
+      "paragraphs": [
+        "Mit MW von Thessaloniki nach Bukarest und zurück für 84 € – rund 40 % günstiger als die üblichen 140 €.",
+        "Hinflug: 1. Februar 2027. Rückflug: 4. Februar 2027. 1 Stopp.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Bucarest dès 84 € aller-retour",
+      "summary": "Aller-retour avec MW, 1 février 2027 – 4 février 2027 : 40 % sous le prix habituel de 140 €.",
+      "paragraphs": [
+        "Un aller-retour Thessalonique – Bucarest avec MW à 84 €, environ 40 % de moins que les 140 € habituels.",
+        "Aller : 1 février 2027. Retour : 4 février 2027. 1 escale.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Bucarest da 84 € andata e ritorno",
+      "summary": "Andata e ritorno con MW, 1 febbraio 2027 – 4 febbraio 2027: 40% in meno del solito prezzo di 140 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Salonicco – Bucarest con MW a 84 €, circa il 40% in meno dei soliti 140 €.",
+        "Andata: 1 febbraio 2027. Ritorno: 4 febbraio 2027. 1 scalo.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki to Bucharest from €84 return",
+      "summary": "Round trip with MW, 1 February 2027 – 4 February 2027: 40% below the usual €140.",
+      "paragraphs": [
+        "MW has a round trip from Thessaloniki to Bucharest for €84, about 40% less than the usual €140.",
+        "Outbound: 1 February 2027. Return: 4 February 2027. 1 stop.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    },
+    {
+      "code": "BUH",
+      "names": [
+        "Βουκουρέστι",
+        "Bukarest",
+        "Bucarest",
+        "Bucarest",
+        "Bucharest"
+      ],
+      "group": "europe",
+      "lat": 44.437711,
+      "lon": 26.097367,
+      "country": "RO"
+    }
+  ]
+}
