@@ -1,0 +1,94 @@
+{
+  "id": "20261225-bsl-beg-20270116",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-BEG-20270116",
+    "origin": "BSL",
+    "destination": "BEG",
+    "airline": "Lufthansa",
+    "depart": "2027-01-16",
+    "return_date": "2027-01-17",
+    "price_eur": 162,
+    "typical_eur": 429,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/BSL1601BEG17011?t=LH18001104001800143400000550BSLFRABEG18001839001800213900000500BEGVIEBSL_eac8ef16c56759716f9aee6d261e1b6c_14248&search_date=25122026&expected_price_uuid=01a2adea-1fd7-8030-eb3d-1e27def4fb42&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4Bp3e7xA9U9nXsDNmRYtVg&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=162&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Βελιγράδι από 162 € με επιστροφή",
+      "summary": "Με επιστροφή με Lufthansa, 16 Ιανουαρίου 2027 – 17 Ιανουαρίου 2027: 62% κάτω από τη συνήθη τιμή των 429 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Βασιλεία προς Βελιγράδι με Lufthansa στα 162 €, περίπου 62% φθηνότερα από τα συνήθη 429 €.",
+        "Αναχώρηση: 16 Ιανουαρίου 2027. Επιστροφή: 17 Ιανουαρίου 2027. 1 στάση.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Basel – Belgrad ab 162 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Lufthansa, 16. Januar 2027 – 17. Januar 2027: 62 % unter dem üblichen Preis von 429 €.",
+      "paragraphs": [
+        "Mit Lufthansa von Basel nach Belgrad und zurück für 162 € – rund 62 % günstiger als die üblichen 429 €.",
+        "Hinflug: 16. Januar 2027. Rückflug: 17. Januar 2027. 1 Stopp.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Belgrade dès 162 € aller-retour",
+      "summary": "Aller-retour avec Lufthansa, 16 janvier 2027 – 17 janvier 2027 : 62 % sous le prix habituel de 429 €.",
+      "paragraphs": [
+        "Un aller-retour Bâle – Belgrade avec Lufthansa à 162 €, environ 62 % de moins que les 429 € habituels.",
+        "Aller : 16 janvier 2027. Retour : 17 janvier 2027. 1 escale.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Belgrado da 162 € andata e ritorno",
+      "summary": "Andata e ritorno con Lufthansa, 16 gennaio 2027 – 17 gennaio 2027: 62% in meno del solito prezzo di 429 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Basilea – Belgrado con Lufthansa a 162 €, circa il 62% in meno dei soliti 429 €.",
+        "Andata: 16 gennaio 2027. Ritorno: 17 gennaio 2027. 1 scalo.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Basel to Belgrade from €162 return",
+      "summary": "Round trip with Lufthansa, 16 January 2027 – 17 January 2027: 62% below the usual €429.",
+      "paragraphs": [
+        "Lufthansa has a round trip from Basel to Belgrade for €162, about 62% less than the usual €429.",
+        "Outbound: 16 January 2027. Return: 17 January 2027. 1 stop.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "BEG",
+      "names": [
+        "Βελιγράδι",
+        "Belgrad",
+        "Belgrade",
+        "Belgrado",
+        "Belgrade"
+      ],
+      "group": "europe",
+      "lat": 44.786568,
+      "lon": 20.4489216,
+      "country": "RS"
+    }
+  ]
+}

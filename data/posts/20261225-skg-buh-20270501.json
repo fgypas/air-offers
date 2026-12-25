@@ -1,0 +1,94 @@
+{
+  "id": "20261225-skg-buh-20270501",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-BUH-20270501",
+    "origin": "SKG",
+    "destination": "BUH",
+    "airline": "TAROM",
+    "depart": "2027-05-01",
+    "return_date": "2027-05-04",
+    "price_eur": 83,
+    "typical_eur": 140,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/SKG0105BUH04051?t=RO18091812001809186000000080SKGOTP18094473001809452100000080OTPSKG_2ff9896f9dcd83fd62cffe7076e70e07_7433&search_date=20122026&expected_price_uuid=01a29486-2df0-8030-6387-689669910690&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qKcq-KXQWFVkf60b6beK2w&expected_price_source=share&expected_price_currency=eur&expected_price=83&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Βουκουρέστι από 83 € με επιστροφή",
+      "summary": "Με επιστροφή με TAROM, 1 Μαΐου 2027 – 4 Μαΐου 2027: 41% κάτω από τη συνήθη τιμή των 140 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Θεσσαλονίκη προς Βουκουρέστι με TAROM στα 83 €, περίπου 41% φθηνότερα από τα συνήθη 140 €.",
+        "Αναχώρηση: 1 Μαΐου 2027. Επιστροφή: 4 Μαΐου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Bukarest ab 83 € hin und zurück",
+      "summary": "Hin- und Rückflug mit TAROM, 1. Mai 2027 – 4. Mai 2027: 41 % unter dem üblichen Preis von 140 €.",
+      "paragraphs": [
+        "Mit TAROM von Thessaloniki nach Bukarest und zurück für 83 € – rund 41 % günstiger als die üblichen 140 €.",
+        "Hinflug: 1. Mai 2027. Rückflug: 4. Mai 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Bucarest dès 83 € aller-retour",
+      "summary": "Aller-retour avec TAROM, 1 mai 2027 – 4 mai 2027 : 41 % sous le prix habituel de 140 €.",
+      "paragraphs": [
+        "Un aller-retour Thessalonique – Bucarest avec TAROM à 83 €, environ 41 % de moins que les 140 € habituels.",
+        "Aller : 1 mai 2027. Retour : 4 mai 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Bucarest da 83 € andata e ritorno",
+      "summary": "Andata e ritorno con TAROM, 1 maggio 2027 – 4 maggio 2027: 41% in meno del solito prezzo di 140 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Salonicco – Bucarest con TAROM a 83 €, circa il 41% in meno dei soliti 140 €.",
+        "Andata: 1 maggio 2027. Ritorno: 4 maggio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki to Bucharest from €83 return",
+      "summary": "Round trip with TAROM, 1 May 2027 – 4 May 2027: 41% below the usual €140.",
+      "paragraphs": [
+        "TAROM has a round trip from Thessaloniki to Bucharest for €83, about 41% less than the usual €140.",
+        "Outbound: 1 May 2027. Return: 4 May 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    },
+    {
+      "code": "BUH",
+      "names": [
+        "Βουκουρέστι",
+        "Bukarest",
+        "Bucarest",
+        "Bucarest",
+        "Bucharest"
+      ],
+      "group": "europe",
+      "lat": 44.437711,
+      "lon": 26.097367,
+      "country": "RO"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "20261225-ath-vie-20270307",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "ATH-VIE-20270307",
+    "origin": "ATH",
+    "destination": "VIE",
+    "airline": "Ryanair",
+    "depart": "2027-03-07",
+    "return_date": "2027-03-14",
+    "price_eur": 73,
+    "typical_eur": 119,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/ATH0703VIE14031?t=FR18043992001804404300000145ATHVIE18050106001805022300000135VIEATH_93642ddba3b39a7777ab3bc4cf428221_6463&search_date=23122026&expected_price_uuid=01a2a3b9-196f-8031-6b20-2925283aabb6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9bIaIY0OaK8XJID1EdPGhw&expected_price_source=share&expected_price_currency=eur&expected_price=73&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Αθήνα – Βιέννη από 73 € με επιστροφή",
+      "summary": "Με επιστροφή με Ryanair, 7 Μαρτίου 2027 – 14 Μαρτίου 2027: 39% κάτω από τη συνήθη τιμή των 119 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Αθήνα προς Βιέννη με Ryanair στα 73 €, περίπου 39% φθηνότερα από τα συνήθη 119 €.",
+        "Αναχώρηση: 7 Μαρτίου 2027. Επιστροφή: 14 Μαρτίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Athen – Wien ab 73 € hin und zurück",
+      "summary": "Hin- und Rückflug mit Ryanair, 7. März 2027 – 14. März 2027: 39 % unter dem üblichen Preis von 119 €.",
+      "paragraphs": [
+        "Mit Ryanair von Athen nach Wien und zurück für 73 € – rund 39 % günstiger als die üblichen 119 €.",
+        "Hinflug: 7. März 2027. Rückflug: 14. März 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Athènes – Vienne dès 73 € aller-retour",
+      "summary": "Aller-retour avec Ryanair, 7 mars 2027 – 14 mars 2027 : 39 % sous le prix habituel de 119 €.",
+      "paragraphs": [
+        "Un aller-retour Athènes – Vienne avec Ryanair à 73 €, environ 39 % de moins que les 119 € habituels.",
+        "Aller : 7 mars 2027. Retour : 14 mars 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Atene – Vienna da 73 € andata e ritorno",
+      "summary": "Andata e ritorno con Ryanair, 7 marzo 2027 – 14 marzo 2027: 39% in meno del solito prezzo di 119 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Atene – Vienna con Ryanair a 73 €, circa il 39% in meno dei soliti 119 €.",
+        "Andata: 7 marzo 2027. Ritorno: 14 marzo 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Athens to Vienna from €73 return",
+      "summary": "Round trip with Ryanair, 7 March 2027 – 14 March 2027: 39% below the usual €119.",
+      "paragraphs": [
+        "Ryanair has a round trip from Athens to Vienna for €73, about 39% less than the usual €119.",
+        "Outbound: 7 March 2027. Return: 14 March 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ATH",
+      "names": [
+        "Αθήνα",
+        "Athen",
+        "Athènes",
+        "Atene",
+        "Athens"
+      ],
+      "group": "gr",
+      "lat": 37.94,
+      "lon": 23.94,
+      "country": "GR"
+    },
+    {
+      "code": "VIE",
+      "names": [
+        "Βιέννη",
+        "Wien",
+        "Vienne",
+        "Vienna",
+        "Vienna"
+      ],
+      "group": "europe",
+      "lat": 48.11,
+      "lon": 16.57,
+      "country": "AT"
+    }
+  ]
+}

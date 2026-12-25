@@ -2100,6 +2100,20 @@
     "country": "SI"
   },
   {
+    "code": "LOS",
+    "names": [
+      "Λάγος",
+      "Lagos",
+      "Lagos",
+      "Lagos",
+      "Lagos"
+    ],
+    "group": "africa",
+    "lat": 6.5243793,
+    "lon": 3.3792057,
+    "country": "NG"
+  },
+  {
     "code": "LPA",
     "names": [
       "Λας Πάλμας ντε Γκραν Κανάρια",
@@ -2492,6 +2506,20 @@
     "country": "RU"
   },
   {
+    "code": "ONT",
+    "names": [
+      "Ontario",
+      "Ontario",
+      "Ontario",
+      "Ontario",
+      "Ontario"
+    ],
+    "group": "americas",
+    "lat": 34.05,
+    "lon": -117.64,
+    "country": "US"
+  },
+  {
     "code": "OPO",
     "names": [
       "Πόρτο",
@@ -2518,6 +2546,20 @@
     "lat": 35.6969444,
     "lon": -0.6330556,
     "country": "DZ"
+  },
+  {
+    "code": "OSA",
+    "names": [
+      "Οσάκα",
+      "Ōsaka",
+      "Ōsaka",
+      "Osaka",
+      "Osaka"
+    ],
+    "group": "asia",
+    "lat": 34.6937378,
+    "lon": 135.5021651,
+    "country": "JP"
   },
   {
     "code": "OSL",
@@ -2574,6 +2616,20 @@
     "lat": 54.9832693,
     "lon": 82.8963831,
     "country": "RU"
+  },
+  {
+    "code": "OVD",
+    "names": [
+      "Asturias",
+      "Asturias",
+      "Asturias",
+      "Asturias",
+      "Asturias"
+    ],
+    "group": "europe",
+    "lat": 43.3619145,
+    "lon": -5.8493887,
+    "country": "ES"
   },
   {
     "code": "OXB",

@@ -1,0 +1,94 @@
+{
+  "id": "20261225-gva-alc-20270201",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-ALC-20270201",
+    "origin": "GVA",
+    "destination": "ALC",
+    "airline": "easyJet",
+    "depart": "2027-02-01",
+    "return_date": "2027-02-04",
+    "price_eur": 80,
+    "typical_eur": 185,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/GVA0102ALC04021?t=U218014661001801473300000120GVAALC18017319001801739400000125ALCGVA_212d14fbb5157f0e4f7f260137100e1c_7111&search_date=19122026&expected_price_uuid=01a28cd2-b5cc-8030-2067-ad709dc26145&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YKF63GVVpDy2i28_Bdqv-A&expected_price_source=share&expected_price_currency=eur&expected_price=80&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Γενεύη – Αλικάντε από 80 € με επιστροφή",
+      "summary": "Με επιστροφή με easyJet, 1 Φεβρουαρίου 2027 – 4 Φεβρουαρίου 2027: 57% κάτω από τη συνήθη τιμή των 185 €.",
+      "paragraphs": [
+        "Εισιτήριο με επιστροφή από Γενεύη προς Αλικάντε με easyJet στα 80 €, περίπου 57% φθηνότερα από τα συνήθη 185 €.",
+        "Αναχώρηση: 1 Φεβρουαρίου 2027. Επιστροφή: 4 Φεβρουαρίου 2027. Απευθείας.",
+        "Τέτοιες τιμές αλλάζουν γρήγορα, γι’ αυτό ελέγξτε σύντομα τη διαθεσιμότητα."
+      ]
+    },
+    "de": {
+      "title": "Genf – Alicante ab 80 € hin und zurück",
+      "summary": "Hin- und Rückflug mit easyJet, 1. Februar 2027 – 4. Februar 2027: 57 % unter dem üblichen Preis von 185 €.",
+      "paragraphs": [
+        "Mit easyJet von Genf nach Alicante und zurück für 80 € – rund 57 % günstiger als die üblichen 185 €.",
+        "Hinflug: 1. Februar 2027. Rückflug: 4. Februar 2027. Direkt.",
+        "Solche Preise ändern sich schnell – prüfen Sie die Verfügbarkeit bald."
+      ]
+    },
+    "fr": {
+      "title": "Genève – Alicante dès 80 € aller-retour",
+      "summary": "Aller-retour avec easyJet, 1 février 2027 – 4 février 2027 : 57 % sous le prix habituel de 185 €.",
+      "paragraphs": [
+        "Un aller-retour Genève – Alicante avec easyJet à 80 €, environ 57 % de moins que les 185 € habituels.",
+        "Aller : 1 février 2027. Retour : 4 février 2027. Direct.",
+        "Ces tarifs changent vite : vérifiez rapidement la disponibilité."
+      ]
+    },
+    "it": {
+      "title": "Ginevra – Alicante da 80 € andata e ritorno",
+      "summary": "Andata e ritorno con easyJet, 1 febbraio 2027 – 4 febbraio 2027: 57% in meno del solito prezzo di 185 €.",
+      "paragraphs": [
+        "Volo di andata e ritorno Ginevra – Alicante con easyJet a 80 €, circa il 57% in meno dei soliti 185 €.",
+        "Andata: 1 febbraio 2027. Ritorno: 4 febbraio 2027. Diretto.",
+        "Tariffe come questa cambiano in fretta: verifica presto la disponibilità."
+      ]
+    },
+    "en": {
+      "title": "Geneva to Alicante from €80 return",
+      "summary": "Round trip with easyJet, 1 February 2027 – 4 February 2027: 57% below the usual €185.",
+      "paragraphs": [
+        "easyJet has a round trip from Geneva to Alicante for €80, about 57% less than the usual €185.",
+        "Outbound: 1 February 2027. Return: 4 February 2027. Direct.",
+        "Fares like this change quickly, so check availability soon."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "ALC",
+      "names": [
+        "Αλικάντε",
+        "Alicante",
+        "Alicante",
+        "Alicante",
+        "Alicante"
+      ],
+      "group": "europe",
+      "lat": 38.34521,
+      "lon": -0.4809945,
+      "country": "ES"
+    }
+  ]
+}
