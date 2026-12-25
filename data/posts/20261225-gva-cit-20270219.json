@@ -1,0 +1,94 @@
+{
+  "id": "20261225-gva-cit-20270219",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-CIT-20270219",
+    "origin": "GVA",
+    "destination": "CIT",
+    "airline": "Pegasus Airlines",
+    "depart": "2027-02-19",
+    "return_date": "2027-02-26",
+    "price_eur": 163,
+    "typical_eur": 290,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/GVA1902CIT26021?t=PC18030447001803092700000560GVASAWCIT18036150001803639600000650CITSAWGVA_692cc89aa83e13f2a7fa1edb58f73acf_14319&search_date=24122026&expected_price_uuid=01a2a90a-2a23-8030-2afb-e80823320ed8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fo2hcGwTqx0Ot1IgsPApyQ&expected_price_source=share&expected_price_currency=eur&expected_price=163&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Φθηνές πτήσεις Γενεύη – Σίμκεντ από 163 €",
+      "summary": "Ταξίδι 7 νύχτες με την Pegasus Airlines, 19 – 26 Φεβ 2027: 163 € αντί για τα συνηθισμένα 290 €.",
+      "paragraphs": [
+        "Η διαδρομή Γενεύη – Σίμκεντ κοστίζει συνήθως γύρω στα 290 €. Αυτή τη στιγμή η Pegasus Airlines έχει εισιτήριο με επιστροφή στα 163 € – 44% λιγότερο.",
+        "Αναχώρηση την Παρασκευή 19 Φεβρουαρίου 2027 και επιστροφή την Παρασκευή 26 Φεβρουαρίου 2027 – 7 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Günstig von Genf nach Shimkent: ab 163 €",
+      "summary": "7 Nächte unterwegs mit Pegasus Airlines, 19. – 26. Feb. 2027: 163 € statt der üblichen 290 €.",
+      "paragraphs": [
+        "Die Strecke Genf – Shimkent kostet meist um die 290 €. Gerade bietet Pegasus Airlines einen Hin- und Rückflug für 163 € an – 44 % günstiger.",
+        "Hinflug am Freitag, 19. Februar 2027, Rückflug am Freitag, 26. Februar 2027 – 7 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Vols pas chers Genève – Shimkent dès 163 €",
+      "summary": "Un voyage de 7 nuits avec Pegasus Airlines, 19 – 26 févr. 2027 : 163 € au lieu des 290 € habituels.",
+      "paragraphs": [
+        "La ligne Genève – Shimkent coûte généralement autour de 290 €. En ce moment, Pegasus Airlines propose un aller-retour à 163 €, soit 44 % de moins.",
+        "Départ le vendredi 19 février 2027, retour le vendredi 26 février 2027 – 7 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Voli economici Ginevra – Shimkent da 163 €",
+      "summary": "Un viaggio di 7 notti con Pegasus Airlines, 19 – 26 feb 2027: 163 € invece dei soliti 290 €.",
+      "paragraphs": [
+        "La tratta Ginevra – Shimkent costa in genere intorno ai 290 €. In questo momento Pegasus Airlines offre un volo di andata e ritorno a 163 €, il 44% in meno.",
+        "Partenza venerdì 19 febbraio 2027, ritorno venerdì 26 febbraio 2027 – 7 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Cheap flights from Geneva to Shymkent from €163",
+      "summary": "7 nights away with Pegasus Airlines, 19 – 26 Feb 2027: €163 instead of the usual €290.",
+      "paragraphs": [
+        "Flights between Geneva and Shymkent usually cost around €290. Right now Pegasus Airlines has a round trip for €163 – 44% less.",
+        "You'd fly out on Friday 19 February 2027 and come back on Friday 26 February 2027 – 7 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "CIT",
+      "names": [
+        "Σίμκεντ",
+        "Shimkent",
+        "Shimkent",
+        "Shimkent",
+        "Shymkent"
+      ],
+      "group": "asia",
+      "lat": 42.3416847,
+      "lon": 69.590101,
+      "country": "KZ"
+    }
+  ]
+}

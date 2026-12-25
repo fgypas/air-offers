@@ -1,0 +1,94 @@
+{
+  "id": "20261225-bsl-tia-20270117",
+  "written_on": "2026-12-25",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-TIA-20270117",
+    "origin": "BSL",
+    "destination": "TIA",
+    "airline": "Wizz Air",
+    "depart": "2027-01-17",
+    "return_date": "2027-01-18",
+    "price_eur": 84,
+    "typical_eur": 160,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/BSL1701TIA18011?t=FR18001740001800196800000380BSLWROTIA18003090001800347700000645TIABUDBSL_53d4006d3533ea5d5e62a96babe6ed2d_7437&search_date=23122026&expected_price_uuid=01a2a4f5-268a-8030-6f67-b0fc031a26c2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RbXucFAQBmcLAc00EmWfHw&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=84&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Τίρανα με επιστροφή μόνο 84 €",
+      "summary": "Ταξίδι 1 νύχτα με την Wizz Air, 17 – 18 Ιαν 2027: 84 € αντί για τα συνηθισμένα 160 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Βασιλεία – Τίρανα με την Wizz Air στα 84 €. Συνήθως η διαδρομή κοστίζει γύρω στα 160 €, άρα είναι 48% φθηνότερα.",
+        "Αναχώρηση την Κυριακή 17 Ιανουαρίου 2027 και επιστροφή την Δευτέρα 18 Ιανουαρίου 2027 – 1 νύχτα. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Basel – Tirana retour für nur 84 €",
+      "summary": "1 Nacht unterwegs mit Wizz Air, 17. – 18. Jan. 2027: 84 € statt der üblichen 160 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Basel nach Tirana mit Wizz Air für 84 € gefunden. Normalerweise kostet die Strecke rund 160 € – das sind 48 % weniger.",
+        "Hinflug am Sonntag, 17. Januar 2027, Rückflug am Montag, 18. Januar 2027 – 1 Nacht. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Tirana aller-retour pour seulement 84 €",
+      "summary": "Un voyage de 1 nuit avec Wizz Air, 17 – 18 janv. 2027 : 84 € au lieu des 160 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Bâle – Tirana avec Wizz Air à 84 €. D’habitude, cette ligne coûte environ 160 € : c’est 48 % de moins.",
+        "Départ le dimanche 17 janvier 2027, retour le lundi 18 janvier 2027 – 1 nuit. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Tirana andata e ritorno a soli 84 €",
+      "summary": "Un viaggio di 1 notte con Wizz Air, 17 – 18 gen 2027: 84 € invece dei soliti 160 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Basilea – Tirana con Wizz Air a 84 €. Di solito la tratta costa circa 160 €: il 48% in meno.",
+        "Partenza domenica 17 gennaio 2027, ritorno lunedì 18 gennaio 2027 – 1 notte. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Basel to Tirana and back for just €84",
+      "summary": "1 night away with Wizz Air, 17 – 18 Jan 2027: €84 instead of the usual €160.",
+      "paragraphs": [
+        "We found a round trip from Basel to Tirana with Wizz Air for €84. This route usually costs around €160, so that's 48% less.",
+        "You'd fly out on Sunday 17 January 2027 and come back on Monday 18 January 2027 – 1 night. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "TIA",
+      "names": [
+        "Τίρανα",
+        "Tirana",
+        "Tirana",
+        "Tirana",
+        "Tirana"
+      ],
+      "group": "europe",
+      "lat": 41.3275459,
+      "lon": 19.8186982,
+      "country": "AL"
+    }
+  ]
+}
