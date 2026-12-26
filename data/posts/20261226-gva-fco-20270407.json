@@ -1,0 +1,94 @@
+{
+  "id": "20261226-gva-fco-20270407",
+  "written_on": "2026-12-26",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-FCO-20270407",
+    "origin": "GVA",
+    "destination": "FCO",
+    "airline": "easyJet",
+    "depart": "2027-04-07",
+    "return_date": "2027-04-14",
+    "price_eur": 90,
+    "typical_eur": 150,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/GVA0704ROM14041?t=U218071235001807128900000090GVAFCO18077061001807711800000095FCOGVA_e793abe445ee004866c2918503e56846_7854&search_date=26122026&expected_price_uuid=01a2b221-2d81-8031-6c71-9ffc441c5e9b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=L5acg0r5nfwJxt53uVck4A&expected_price_source=share&expected_price_currency=eur&expected_price=90&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Φθηνές πτήσεις Γενεύη – Ρώμη από 90 €",
+      "summary": "Ταξίδι 7 νύχτες με την easyJet, 7 – 14 Απρ 2027: 90 € αντί για τα συνηθισμένα 150 €.",
+      "paragraphs": [
+        "Η διαδρομή Γενεύη – Ρώμη κοστίζει συνήθως γύρω στα 150 €. Αυτή τη στιγμή η easyJet έχει εισιτήριο με επιστροφή στα 90 € – 40% λιγότερο.",
+        "Αναχώρηση την Τετάρτη 7 Απριλίου 2027 και επιστροφή την Τετάρτη 14 Απριλίου 2027 – 7 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Günstig von Genf nach Rom: ab 90 €",
+      "summary": "7 Nächte unterwegs mit easyJet, 7. – 14. Apr. 2027: 90 € statt der üblichen 150 €.",
+      "paragraphs": [
+        "Die Strecke Genf – Rom kostet meist um die 150 €. Gerade bietet easyJet einen Hin- und Rückflug für 90 € an – 40 % günstiger.",
+        "Hinflug am Mittwoch, 7. April 2027, Rückflug am Mittwoch, 14. April 2027 – 7 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Vols pas chers Genève – Rome dès 90 €",
+      "summary": "Un voyage de 7 nuits avec easyJet, 7 – 14 avr. 2027 : 90 € au lieu des 150 € habituels.",
+      "paragraphs": [
+        "La ligne Genève – Rome coûte généralement autour de 150 €. En ce moment, easyJet propose un aller-retour à 90 €, soit 40 % de moins.",
+        "Départ le mercredi 7 avril 2027, retour le mercredi 14 avril 2027 – 7 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Voli economici Ginevra – Roma da 90 €",
+      "summary": "Un viaggio di 7 notti con easyJet, 7 – 14 apr 2027: 90 € invece dei soliti 150 €.",
+      "paragraphs": [
+        "La tratta Ginevra – Roma costa in genere intorno ai 150 €. In questo momento easyJet offre un volo di andata e ritorno a 90 €, il 40% in meno.",
+        "Partenza mercoledì 7 aprile 2027, ritorno mercoledì 14 aprile 2027 – 7 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Cheap flights from Geneva to Rome from €90",
+      "summary": "7 nights away with easyJet, 7 – 14 Apr 2027: €90 instead of the usual €150.",
+      "paragraphs": [
+        "Flights between Geneva and Rome usually cost around €150. Right now easyJet has a round trip for €90 – 40% less.",
+        "You'd fly out on Wednesday 7 April 2027 and come back on Wednesday 14 April 2027 – 7 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "FCO",
+      "names": [
+        "Ρώμη",
+        "Rom",
+        "Rome",
+        "Roma",
+        "Rome"
+      ],
+      "group": "europe",
+      "lat": 41.8,
+      "lon": 12.25,
+      "country": "IT"
+    }
+  ]
+}

@@ -266,6 +266,20 @@
     "country": "RS"
   },
   {
+    "code": "BGI",
+    "names": [
+      "Μπριτζτάουν",
+      "Bridgetown",
+      "Bridgetown",
+      "Bridgetown",
+      "Bridgetown"
+    ],
+    "group": "americas",
+    "lat": 13.105882,
+    "lon": -59.613223,
+    "country": "BB"
+  },
+  {
     "code": "BGW",
     "names": [
       "Βαγδάτη",
@@ -541,8 +555,8 @@
       "Buenos Aires"
     ],
     "group": "americas",
-    "lat": -34.6084175,
-    "lon": -58.3731613,
+    "lat": -34.608318,
+    "lon": -58.373176,
     "country": "AR"
   },
   {
@@ -1395,8 +1409,8 @@
       "Alanya"
     ],
     "group": "europe",
-    "lat": 36.544443,
-    "lon": 31.995408,
+    "lat": 36.544543,
+    "lon": 31.995455,
     "country": "TR"
   },
   {

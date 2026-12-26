@@ -1,0 +1,94 @@
+{
+  "id": "20261226-bsl-pmi-20270214",
+  "written_on": "2026-12-26",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-PMI-20270214",
+    "origin": "BSL",
+    "destination": "PMI",
+    "airline": "easyJet",
+    "depart": "2027-02-14",
+    "return_date": "2027-02-17",
+    "price_eur": 72,
+    "typical_eur": 124,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/BSL1402PMI17021?t=U218026166001802623200000110BSLPMI18028548001802861700000115PMIBSL_71123853ceb4fc1c6239741e9b174c41_6411&search_date=20122026&expected_price_uuid=01a29318-2aed-8031-2762-8d0978fe0b88&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mxNsNe8Akgw8_MXgEWyMqQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=72&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Πάλμα ντε Μαγιόρκα με επιστροφή μόνο 72 €",
+      "summary": "Ταξίδι 3 νύχτες με την easyJet, 14 – 17 Φεβ 2027: 72 € αντί για τα συνηθισμένα 124 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Βασιλεία – Πάλμα ντε Μαγιόρκα με την easyJet στα 72 €. Συνήθως η διαδρομή κοστίζει γύρω στα 124 €, άρα είναι 42% φθηνότερα.",
+        "Αναχώρηση την Κυριακή 14 Φεβρουαρίου 2027 και επιστροφή την Τετάρτη 17 Φεβρουαρίου 2027 – 3 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Basel – Palma de Mallorca retour für nur 72 €",
+      "summary": "3 Nächte unterwegs mit easyJet, 14. – 17. Feb. 2027: 72 € statt der üblichen 124 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Basel nach Palma de Mallorca mit easyJet für 72 € gefunden. Normalerweise kostet die Strecke rund 124 € – das sind 42 % weniger.",
+        "Hinflug am Sonntag, 14. Februar 2027, Rückflug am Mittwoch, 17. Februar 2027 – 3 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Palma de Mallorca aller-retour pour seulement 72 €",
+      "summary": "Un voyage de 3 nuits avec easyJet, 14 – 17 févr. 2027 : 72 € au lieu des 124 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Bâle – Palma de Mallorca avec easyJet à 72 €. D’habitude, cette ligne coûte environ 124 € : c’est 42 % de moins.",
+        "Départ le dimanche 14 février 2027, retour le mercredi 17 février 2027 – 3 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Palma de Mallorca andata e ritorno a soli 72 €",
+      "summary": "Un viaggio di 3 notti con easyJet, 14 – 17 feb 2027: 72 € invece dei soliti 124 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Basilea – Palma de Mallorca con easyJet a 72 €. Di solito la tratta costa circa 124 €: il 42% in meno.",
+        "Partenza domenica 14 febbraio 2027, ritorno mercoledì 17 febbraio 2027 – 3 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Basel to Palma and back for just €72",
+      "summary": "3 nights away with easyJet, 14 – 17 Feb 2027: €72 instead of the usual €124.",
+      "paragraphs": [
+        "We found a round trip from Basel to Palma with easyJet for €72. This route usually costs around €124, so that's 42% less.",
+        "You'd fly out on Sunday 14 February 2027 and come back on Wednesday 17 February 2027 – 3 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "PMI",
+      "names": [
+        "Πάλμα ντε Μαγιόρκα",
+        "Palma de Mallorca",
+        "Palma de Mallorca",
+        "Palma de Mallorca",
+        "Palma"
+      ],
+      "group": "europe",
+      "lat": 39.5697,
+      "lon": 2.650101,
+      "country": "ES"
+    }
+  ]
+}
