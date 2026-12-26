@@ -7,7 +7,7 @@ deployment; this file covers what to know before changing things.
 ## Commands
 
 ```sh
-cargo test                                # 8 tests; run before every push
+cargo test                                # 12 tests; run before every push
 cargo run --release -- fetch              # fares, travel warnings, price history -> data/
 cargo run --release -- write [--max N] [--no-ai]   # new deal posts -> data/posts/
 cargo run --release -- build              # static site -> dist/
@@ -33,6 +33,9 @@ sample fares are used and the site shows a "sample" banner. A full fetch takes a
 - `src/site.rs`: page frame, home, posts, finder, sitemap, feeds.
 - `src/routes.rs`: route pages (`flights/zrh-lis.html`) and airport pages (`from/zrh.html`).
 - `src/about.rs`: the About page text in five languages.
+- `src/holidays.rs`: public and school holidays for Greece and the 26 cantons, the notes on
+  fare cards, the finder's holiday data and the `holidays-*.html` pages. `assets/finder.js`
+  repeats the note logic in the browser; keep the two in step.
 - `src/i18n.rs`: `STRINGS` table, date and price formatting.
 - `assets/`: `style.css`, `site.js`, `finder.js`, embedded into the binary with `include_str!`.
 - `data/`: committed by the daily bot (posts, history, advisories, places). `data/fares.json`
@@ -50,6 +53,10 @@ sample fares are used and the site shows a "sample" banner. A full fetch takes a
 - **Destinations under a travel warning are never shown.** Anything that lists fares or posts
   must go through the exclusion (`excluded_countries`); keep the last saved list when the feed
   is down rather than showing everything.
+- **Holiday dates come from official sources** (listed at the top of `holidays.rs`). Public
+  holidays are calculated. Swiss school holidays are a table copied from the yearly EDK sheet
+  and cover 2027 only: **add the 2028 sheet by mid-2027**. Holidays kept in only part of a
+  canton get an asterisk and never count as a day off on a fare card.
 - **HTML is built with `format!` and raw strings `r#"..."#`.** A `"#` inside one ends it:
   write SVG colours as names or `rgb()` (`fill="white"`), not `fill="#fff"`. Escape all data
   with `esc()`.

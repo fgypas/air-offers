@@ -107,8 +107,10 @@ pub fn fare_card(lang: Lang, fare: &Fare) -> String {
   <div class="price-row"><span class="price">{price}</span>{saving}</div>
   <div class="when">{when}</div>
   <div class="tags"><span>{stops}</span><span>{airline}</span></div>
+  {holidays}
   {action}
 </article>"#,
+        holidays = crate::holidays::fare_note(lang, fare),
         group = d.group.key(),
         o = esc(o.name(lang)),
         d = esc(d.name(lang)),

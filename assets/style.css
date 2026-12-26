@@ -268,7 +268,7 @@ footer .logo { color: #39a0ff; }
 @media (max-width: 640px) {
   .top { gap: .55rem 1rem; padding-top: .65rem; padding-bottom: .55rem; }
   .langs { margin-left: auto; }
-  .top nav { order: 3; flex-basis: 100%; margin-left: -.75rem; }
+  .top nav { order: 3; flex-basis: 100%; margin-left: -.5rem; }
   .stats div { flex: 1; min-width: 6rem; padding: .6rem .8rem; }
   .stats span { font-size: .78rem; hyphens: auto; overflow-wrap: anywhere; }
   .langs a { padding: .3rem .42rem; }
@@ -306,3 +306,24 @@ footer .logo { color: #39a0ff; }
   background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--blue);
   border-radius: 14px; padding: 1.1rem 1.3rem; box-shadow: var(--shadow);
 }
+
+/* Public and school holidays */
+.hol { font-size: .85rem; margin: 0 0 .5rem; padding: .5rem .7rem; border-radius: 10px; background: color-mix(in srgb, var(--sun) 28%, var(--card)); }
+.hol b { display: block; font-size: .88rem; }
+.hol.school { background: var(--soft); font-weight: 600; }
+.hol + .button { margin-top: auto; }
+.farebox .hol { margin-bottom: 1rem; }
+.bridge { padding: 1.25rem 0; border-top: 1px solid var(--line); }
+.bridge-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; margin-bottom: .4rem; }
+.bridge-head h3 { margin: 0; font-size: 1.15rem; }
+.bridge-head span { color: var(--muted); }
+.where { margin: 0 0 .9rem; font-size: .85rem; color: var(--muted); }
+.links.plain li { padding: .6rem .9rem; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.links.plain b { display: block; }
+.table { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.table table { border-collapse: collapse; width: 100%; font-size: .88rem; }
+.table th, .table td { text-align: left; padding: .5rem .8rem; white-space: nowrap; border-bottom: 1px solid var(--line); }
+.table thead th { font-size: .78rem; color: var(--muted); }
+.table tbody tr:last-child > * { border-bottom: 0; }
+.table tbody th span { color: var(--muted); font-weight: 500; }
+@media (max-width: 640px) { .top nav { gap: 0; overflow-x: auto; scrollbar-width: none; } .top nav a { padding: .35rem .5rem; font-size: .85rem; white-space: nowrap; } }

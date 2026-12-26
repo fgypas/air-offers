@@ -10,6 +10,7 @@ mod about;
 mod advisories;
 mod fares;
 mod history;
+mod holidays;
 mod i18n;
 mod places;
 mod routes;

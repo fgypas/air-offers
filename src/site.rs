@@ -11,6 +11,7 @@ use crate::i18n::{self, fmt_date, fmt_range, fmt_eur, stops_text, t, Lang};
 use crate::places::{self, Group, OriginKind, PLACES};
 use crate::about;
 use crate::history::History;
+use crate::holidays;
 use crate::routes::{self, Route};
 use crate::writer::Post;
 use std::collections::BTreeMap;
@@ -121,6 +122,12 @@ pub fn build(fares: &FareSet, all_posts: &[Post], history: &History, out: &Path)
         fs::write(dir.join("about.html"), about::about_page(lang, fares))?;
         sitemap.push(format!("{}/about.html", lang.code()));
         pages += 1;
+        for greece in [false, true] {
+            let (rel, html) = holidays::holiday_page(lang, fares, greece);
+            fs::write(dir.join(rel), html)?;
+            sitemap.push(format!("{}/{rel}", lang.code()));
+            pages += 1;
+        }
         fs::write(dir.join("feed.xml"), feed(lang, &listed[..listed.len().min(FEED_LIMIT)]))?;
         sitemap.push(format!("{}/index.html", lang.code()));
         sitemap.push(format!("{}/finder.html", lang.code()));
@@ -236,6 +243,7 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
   <nav>
     <a href="{root}{code}/index.html">{offers}</a>
     <a href="{root}{code}/finder.html">{finder}</a>
+    <a href="{root}{code}/{hol_page}">{hol}</a>
     <a href="{root}{code}/about.html">{about}</a>
   </nav>
   <div class="langs">{switcher}</div>
@@ -247,7 +255,7 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
 <footer>
   <div class="foot">
     <a class="brand" href="{root}{code}/index.html"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="currentColor"/><path fill="white" d="M51 28.5 36 26 26 10h-5l5 16-11 1.5-4-5H7l3 9.5-3 9.5h4l4-5L26 38l-5 16h5l10-16 15-2.5c2.5-.4 2.5-6.6 0-7Z"/></svg>air-offers<span>.com</span></a>
-    <nav><a href="{root}{code}/index.html">{offers}</a><a href="{root}{code}/finder.html">{finder}</a><a href="{root}{code}/about.html">{about}</a></nav>
+    <nav><a href="{root}{code}/index.html">{offers}</a><a href="{root}{code}/finder.html">{finder}</a><a href="{root}{code}/{hol_page}">{hol}</a><a href="{root}{code}/about.html">{about}</a></nav>
   </div>
   <p class="foot-trust">{trust_only} {trust_pay}</p>
   <p>{footer} · {updated}</p>
@@ -261,6 +269,8 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
         description = esc(description),
         offers = esc(t(lang, "nav_offers")),
         finder = esc(t(lang, "nav_finder")),
+        hol = esc(t(lang, "nav_holidays")),
+        hol_page = holidays::default_page(lang),
         about = esc(t(lang, "nav_about")),
         trust_only = esc(t(lang, "trust_only")),
         trust_pay = esc(t(lang, "trust_pay")),
@@ -401,6 +411,7 @@ fn post_page(lang: Lang, fares: &FareSet, post: &Post, rel: &str, routes: &BTree
     <dt>{l_air}</dt><dd>{airline}</dd>
     <dt>✈</dt><dd>{stops}</dd>
   </dl>
+  {hol_note}
   {booking}
   <p class="book-note">{book_note}</p>
   </div>
@@ -410,6 +421,7 @@ fn post_page(lang: Lang, fares: &FareSet, post: &Post, rel: &str, routes: &BTree
 </article>"#,
         more = more_dates(lang, post, routes),
         book_note = esc(t(lang, "book_note")),
+        hol_note = holidays::fare_note(lang, fare),
         all = esc(t(lang, "all_offers")),
         title = esc(&text.title),
         summary = esc(&text.summary),
@@ -497,8 +509,17 @@ fn finder_page(lang: Lang, fares: &FareSet) -> String {
         .map(|k| format!(r#"<option value="{}">{}</option>"#, &k[5..], esc(t(lang, k))))
         .concat();
 
+    let holiday_names: serde_json::Map<_, _> =
+        holidays::NAMES.iter().map(|(k, n)| (k.to_string(), n[lang.index()].into())).collect();
+    let mut canton_list: Vec<_> = holidays::CANTONS.iter().map(|(c, n)| (n[lang.index()], *c)).collect();
+    canton_list.sort();
+    let cantons: String = canton_list
+        .iter()
+        .map(|(n, c)| format!(r#"<option value="{c}">{} ({c})</option>"#, esc(n)))
+        .collect();
     let data = serde_json::json!({
         "lang": lang.code(),
+        "holidays": holiday_names,
         "strings": i18n::all_strings(lang),
     });
 
@@ -510,6 +531,8 @@ fn finder_page(lang: Lang, fares: &FareSet) -> String {
   <label>{l_to}<select name="to">{to}</select></label>
   <label>{l_max} <output name="maxOut"></output><input type="range" name="max" min="30" max="1500" step="10" value="1500"></label>
   <label>{l_month}<select name="month"><option value="">{any_month}</option></select></label>
+  <label>{l_time}<select name="time"><option value="">{time_any}</option><option value="public">{time_public}</option><option value="school">{time_school}</option></select></label>
+  <label>{l_canton}<select name="canton"><option value="">{canton_auto}</option>{cantons}</select></label>
   <label>{l_sort}<select name="sort">{sorts}</select></label>
   <label class="check"><input type="checkbox" name="direct"> {direct}</label>
 </form>
@@ -526,6 +549,12 @@ fn finder_page(lang: Lang, fares: &FareSet) -> String {
         l_max = esc(t(lang, "max_price")),
         l_month = esc(t(lang, "month")),
         any_month = esc(t(lang, "any_month")),
+        l_time = esc(t(lang, "time_off")),
+        time_any = esc(t(lang, "time_any")),
+        time_public = esc(t(lang, "time_public")),
+        time_school = esc(t(lang, "time_school")),
+        l_canton = esc(t(lang, "canton")),
+        canton_auto = esc(t(lang, "canton_auto")),
         l_sort = esc(t(lang, "sort")),
         direct = esc(t(lang, "direct_only")),
         data = script_json(&data),
@@ -674,6 +703,7 @@ fn write_finder_data(set: &FareSet, out: &Path) -> std::io::Result<()> {
         })
         .collect();
     fs::write(out.join("data/fares.json"), serde_json::json!({ "today": set.generated_on, "fares": fares }).to_string())?;
+    fs::write(out.join("data/holidays.json"), holidays::finder_data(set.generated_on).to_string())?;
     let mut used: Vec<&str> = set.fares.iter().flat_map(|f| [f.origin.as_str(), f.destination.as_str()]).collect();
     used.sort_unstable();
     used.dedup();
