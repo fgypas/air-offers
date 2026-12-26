@@ -1,0 +1,94 @@
+{
+  "id": "20261226-ath-mla-20270122",
+  "written_on": "2026-12-26",
+  "written_by": "template",
+  "fare": {
+    "id": "ATH-MLA-20270122",
+    "origin": "ATH",
+    "destination": "MLA",
+    "airline": "Ryanair",
+    "depart": "2027-01-22",
+    "return_date": "2027-01-29",
+    "price_eur": 51,
+    "typical_eur": 118,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/ATH2201MLA29011?t=FR18006543001800657300000110ATHMLA18012483001801257600000095MLAATH_0bf068a396b96be2b01fec9b0aa328b5_4477&search_date=26122026&expected_price_uuid=01a2b0ca-abe1-8030-a5a9-9a7e4397e233&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lJKvHXvOg-IlJBWOwPU3aQ&expected_price_source=share&expected_price_currency=eur&expected_price=51&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Αθήνα – Μάλτα: 51 € με επιστροφή, 57% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 7 νύχτες με την Ryanair, 22 – 29 Ιαν 2027: 51 € αντί για τα συνηθισμένα 118 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για χειμώνα, αυτή η τιμή αξίζει μια ματιά: Αθήνα – Μάλτα και πίσω με 51 €, ενώ συνήθως κοστίζει περίπου 118 €.",
+        "Αναχώρηση την Παρασκευή 22 Ιανουαρίου 2027 και επιστροφή την Παρασκευή 29 Ιανουαρίου 2027 – 7 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Athen – Valletta: 51 € retour, 57 % unter dem üblichen Preis",
+      "summary": "7 Nächte unterwegs mit Ryanair, 22. – 29. Jan. 2027: 51 € statt der üblichen 118 €.",
+      "paragraphs": [
+        "Falls Sie für den Winter eine Reise planen, lohnt sich ein Blick: Athen – Valletta und zurück für 51 €, sonst kostet die Strecke etwa 118 €.",
+        "Hinflug am Freitag, 22. Januar 2027, Rückflug am Freitag, 29. Januar 2027 – 7 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Athènes – Malte : 51 € aller-retour, 57 % sous le prix habituel",
+      "summary": "Un voyage de 7 nuits avec Ryanair, 22 – 29 janv. 2027 : 51 € au lieu des 118 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir cet hiver, ce prix mérite un coup d’œil : Athènes – Malte aller-retour pour 51 €, alors que la ligne coûte d’habitude environ 118 €.",
+        "Départ le vendredi 22 janvier 2027, retour le vendredi 29 janvier 2027 – 7 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Atene – La Valletta: 51 € andata e ritorno, il 57% sotto il solito prezzo",
+      "summary": "Un viaggio di 7 notti con Ryanair, 22 – 29 gen 2027: 51 € invece dei soliti 118 €.",
+      "paragraphs": [
+        "Se pensavi di partire quest’inverno, questo prezzo merita un’occhiata: Atene – La Valletta andata e ritorno a 51 €, mentre di solito la tratta costa circa 118 €.",
+        "Partenza venerdì 22 gennaio 2027, ritorno venerdì 29 gennaio 2027 – 7 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Athens – Malta: €51 return, 57% under the usual price",
+      "summary": "7 nights away with Ryanair, 22 – 29 Jan 2027: €51 instead of the usual €118.",
+      "paragraphs": [
+        "If you've been thinking about a trip this winter, this one is worth a look: Athens to Malta and back for €51, when the route usually costs about €118.",
+        "You'd fly out on Friday 22 January 2027 and come back on Friday 29 January 2027 – 7 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ATH",
+      "names": [
+        "Αθήνα",
+        "Athen",
+        "Athènes",
+        "Atene",
+        "Athens"
+      ],
+      "group": "gr",
+      "lat": 37.94,
+      "lon": 23.94,
+      "country": "GR"
+    },
+    {
+      "code": "MLA",
+      "names": [
+        "Μάλτα",
+        "Valletta",
+        "Malte",
+        "La Valletta",
+        "Malta"
+      ],
+      "group": "europe",
+      "lat": 35.849877,
+      "lon": 14.495359,
+      "country": "MT"
+    }
+  ]
+}

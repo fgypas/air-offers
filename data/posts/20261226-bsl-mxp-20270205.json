@@ -1,0 +1,94 @@
+{
+  "id": "20261226-bsl-mxp-20270205",
+  "written_on": "2026-12-26",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-MXP-20270205",
+    "origin": "BSL",
+    "destination": "MXP",
+    "airline": "Wizz Air",
+    "depart": "2027-02-05",
+    "return_date": "2027-02-07",
+    "price_eur": 112,
+    "typical_eur": 233,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/BSL0502MIL07021?t=W618018153001801857300000700BSLWMIWAWBGY18019971001802080200001385MXPBCNBSL_8c3c3db62ad4c6ec58e042130b42080f_9854&search_date=25122026&expected_price_uuid=01a2ad25-6beb-8030-2376-1ae23191e50e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EgXn_Fa5rYjOikgrNxRpQQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=112&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Μιλάνο με επιστροφή μόνο 112 €",
+      "summary": "Ένα μεγάλο Σαββατοκύριακο με την Wizz Air, 5 – 7 Φεβ 2027: 112 € αντί για τα συνηθισμένα 233 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Βασιλεία – Μιλάνο με την Wizz Air στα 112 €. Συνήθως η διαδρομή κοστίζει γύρω στα 233 €, άρα είναι 52% φθηνότερα.",
+        "Αναχώρηση την Παρασκευή 5 Φεβρουαρίου 2027 και επιστροφή την Κυριακή 7 Φεβρουαρίου 2027 – 2 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Basel – Mailand retour für nur 112 €",
+      "summary": "Ein verlängertes Wochenende mit Wizz Air, 5. – 7. Feb. 2027: 112 € statt der üblichen 233 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Basel nach Mailand mit Wizz Air für 112 € gefunden. Normalerweise kostet die Strecke rund 233 € – das sind 52 % weniger.",
+        "Hinflug am Freitag, 5. Februar 2027, Rückflug am Sonntag, 7. Februar 2027 – 2 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Milan aller-retour pour seulement 112 €",
+      "summary": "Un week-end prolongé avec Wizz Air, 5 – 7 févr. 2027 : 112 € au lieu des 233 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Bâle – Milan avec Wizz Air à 112 €. D’habitude, cette ligne coûte environ 233 € : c’est 52 % de moins.",
+        "Départ le vendredi 5 février 2027, retour le dimanche 7 février 2027 – 2 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Milano andata e ritorno a soli 112 €",
+      "summary": "Un weekend lungo con Wizz Air, 5 – 7 feb 2027: 112 € invece dei soliti 233 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Basilea – Milano con Wizz Air a 112 €. Di solito la tratta costa circa 233 €: il 52% in meno.",
+        "Partenza venerdì 5 febbraio 2027, ritorno domenica 7 febbraio 2027 – 2 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Basel to Milan and back for just €112",
+      "summary": "A long weekend with Wizz Air, 5 – 7 Feb 2027: €112 instead of the usual €233.",
+      "paragraphs": [
+        "We found a round trip from Basel to Milan with Wizz Air for €112. This route usually costs around €233, so that's 52% less.",
+        "You'd fly out on Friday 5 February 2027 and come back on Sunday 7 February 2027 – 2 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "MXP",
+      "names": [
+        "Μιλάνο",
+        "Mailand",
+        "Milan",
+        "Milano",
+        "Milan"
+      ],
+      "group": "europe",
+      "lat": 45.63,
+      "lon": 8.72,
+      "country": "IT"
+    }
+  ]
+}

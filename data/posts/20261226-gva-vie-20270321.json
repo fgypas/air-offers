@@ -1,0 +1,94 @@
+{
+  "id": "20261226-gva-vie-20270321",
+  "written_on": "2026-12-26",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-VIE-20270321",
+    "origin": "GVA",
+    "destination": "VIE",
+    "airline": "easyJet",
+    "depart": "2027-03-21",
+    "return_date": "2027-03-24",
+    "price_eur": 137,
+    "typical_eur": 238,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/GVA2103VIE24031?t=FR18056211001805649900000480GVALINBGYVIE18059025001805926800000405VIEFCOGVA_18658748b96ec34aa4d82d8581c5baf9_12055&search_date=25122026&expected_price_uuid=01a2aefa-75b6-8030-2ad4-13dabb515942&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=A1jPj1gMfytFjCUjtb-7OA&expected_price_source=share&expected_price_currency=eur&expected_price=137&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Γενεύη – Βιέννη με επιστροφή μόνο 137 €",
+      "summary": "Ταξίδι 3 νύχτες με την easyJet, 21 – 24 Μαρ 2027: 137 € αντί για τα συνηθισμένα 238 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Γενεύη – Βιέννη με την easyJet στα 137 €. Συνήθως η διαδρομή κοστίζει γύρω στα 238 €, άρα είναι 42% φθηνότερα.",
+        "Αναχώρηση την Κυριακή 21 Μαρτίου 2027 και επιστροφή την Τετάρτη 24 Μαρτίου 2027 – 3 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Genf – Wien retour für nur 137 €",
+      "summary": "3 Nächte unterwegs mit easyJet, 21. – 24. März 2027: 137 € statt der üblichen 238 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Genf nach Wien mit easyJet für 137 € gefunden. Normalerweise kostet die Strecke rund 238 € – das sind 42 % weniger.",
+        "Hinflug am Sonntag, 21. März 2027, Rückflug am Mittwoch, 24. März 2027 – 3 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Genève – Vienne aller-retour pour seulement 137 €",
+      "summary": "Un voyage de 3 nuits avec easyJet, 21 – 24 mars 2027 : 137 € au lieu des 238 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Genève – Vienne avec easyJet à 137 €. D’habitude, cette ligne coûte environ 238 € : c’est 42 % de moins.",
+        "Départ le dimanche 21 mars 2027, retour le mercredi 24 mars 2027 – 3 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Ginevra – Vienna andata e ritorno a soli 137 €",
+      "summary": "Un viaggio di 3 notti con easyJet, 21 – 24 mar 2027: 137 € invece dei soliti 238 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Ginevra – Vienna con easyJet a 137 €. Di solito la tratta costa circa 238 €: il 42% in meno.",
+        "Partenza domenica 21 marzo 2027, ritorno mercoledì 24 marzo 2027 – 3 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Geneva to Vienna and back for just €137",
+      "summary": "3 nights away with easyJet, 21 – 24 Mar 2027: €137 instead of the usual €238.",
+      "paragraphs": [
+        "We found a round trip from Geneva to Vienna with easyJet for €137. This route usually costs around €238, so that's 42% less.",
+        "You'd fly out on Sunday 21 March 2027 and come back on Wednesday 24 March 2027 – 3 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "VIE",
+      "names": [
+        "Βιέννη",
+        "Wien",
+        "Vienne",
+        "Vienna",
+        "Vienna"
+      ],
+      "group": "europe",
+      "lat": 48.11,
+      "lon": 16.57,
+      "country": "AT"
+    }
+  ]
+}

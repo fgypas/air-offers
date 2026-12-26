@@ -9,8 +9,8 @@
       "Abidjan"
     ],
     "group": "africa",
-    "lat": 5.3599517,
-    "lon": -4.0082563,
+    "lat": 5.359852,
+    "lon": -4.008249,
     "country": "CI"
   },
   {
@@ -23,8 +23,8 @@
       "Accra"
     ],
     "group": "africa",
-    "lat": 5.6037168,
-    "lon": -0.1869644,
+    "lat": 5.556009,
+    "lon": -0.196999,
     "country": "GH"
   },
   {
@@ -37,8 +37,8 @@
       "Arrecife"
     ],
     "group": "europe",
-    "lat": 28.9651694,
-    "lon": -13.5550363,
+    "lat": 28.965069,
+    "lon": -13.55509,
     "country": "ES"
   },
   {
@@ -51,8 +51,8 @@
       "Addis Ababa"
     ],
     "group": "africa",
-    "lat": 8.9806034,
-    "lon": 38.7577605,
+    "lat": 8.980703,
+    "lon": 38.757803,
     "country": "ET"
   },
   {
@@ -65,8 +65,8 @@
       "Adler/Sochi"
     ],
     "group": "europe",
-    "lat": 43.4343234,
-    "lon": 39.9339462,
+    "lat": 43.585189,
+    "lon": 39.720333,
     "country": "RU"
   },
   {
@@ -79,8 +79,8 @@
       "Agadir"
     ],
     "group": "africa",
-    "lat": 30.4277547,
-    "lon": -9.5981072,
+    "lat": 30.427655,
+    "lon": -9.598079,
     "country": "MA"
   },
   {
@@ -93,8 +93,8 @@
       "Malaga"
     ],
     "group": "europe",
-    "lat": 36.7196484,
-    "lon": -4.4200163,
+    "lat": 36.719548,
+    "lon": -4.419991,
     "country": "ES"
   },
   {
@@ -107,8 +107,8 @@
       "Augusta"
     ],
     "group": "americas",
-    "lat": 33.474246,
-    "lon": -82.00967,
+    "lat": 33.471051,
+    "lon": -81.974919,
     "country": "US"
   },
   {
@@ -121,8 +121,8 @@
       "Auckland"
     ],
     "group": "oceania",
-    "lat": -36.8484597,
-    "lon": 174.7633315,
+    "lat": -36.84836,
+    "lon": 174.763291,
     "country": "NZ"
   },
   {
@@ -135,8 +135,8 @@
       "Almaty"
     ],
     "group": "asia",
-    "lat": 43.2220146,
-    "lon": 76.8512485,
+    "lat": 43.221915,
+    "lon": 76.851244,
     "country": "KZ"
   },
   {
@@ -149,8 +149,8 @@
       "Alicante"
     ],
     "group": "europe",
-    "lat": 38.34521,
-    "lon": -0.4809945,
+    "lat": 38.34511,
+    "lon": -0.481036,
     "country": "ES"
   },
   {
@@ -163,8 +163,8 @@
       "Algiers"
     ],
     "group": "africa",
-    "lat": 36.753768,
-    "lon": 3.0587561,
+    "lat": 36.753668,
+    "lon": 3.058813,
     "country": "DZ"
   },
   {
@@ -177,8 +177,8 @@
       "Kayseri"
     ],
     "group": "europe",
-    "lat": 38.720489,
-    "lon": 35.482597,
+    "lat": 38.720389,
+    "lon": 35.482563,
     "country": "TR"
   },
   {
@@ -191,8 +191,8 @@
       "Atlanta"
     ],
     "group": "americas",
-    "lat": 33.7489954,
-    "lon": -84.3879824,
+    "lat": 33.749095,
+    "lon": -84.388011,
     "country": "US"
   },
   {
@@ -205,8 +205,8 @@
       "Abu Dhabi"
     ],
     "group": "mideast",
-    "lat": 24.453884,
-    "lon": 54.3773438,
+    "lat": 24.453984,
+    "lon": 54.377342,
     "country": "AE"
   },
   {
@@ -219,8 +219,8 @@
       "Antalya"
     ],
     "group": "europe",
-    "lat": 36.8968908,
-    "lon": 30.7133233,
+    "lat": 36.896991,
+    "lon": 30.713303,
     "country": "TR"
   },
   {
@@ -233,8 +233,8 @@
       "Andijan"
     ],
     "group": "asia",
-    "lat": 40.8153561,
-    "lon": 72.28375,
+    "lat": 40.815256,
+    "lon": 72.283801,
     "country": "UZ"
   },
   {
@@ -247,8 +247,8 @@
       "Baku"
     ],
     "group": "europe",
-    "lat": 40.4092617,
-    "lon": 49.8670924,
+    "lat": 40.409162,
+    "lon": 49.867035,
     "country": "AZ"
   },
   {
@@ -261,8 +261,8 @@
       "Belgrade"
     ],
     "group": "europe",
-    "lat": 44.786568,
-    "lon": 20.4489216,
+    "lat": 44.786668,
+    "lon": 20.448958,
     "country": "RS"
   },
   {
@@ -275,8 +275,8 @@
       "Baghdad"
     ],
     "group": "mideast",
-    "lat": 33.315241,
-    "lon": 44.3660671,
+    "lat": 33.315341,
+    "lon": 44.366087,
     "country": "IQ"
   },
   {
@@ -294,6 +294,20 @@
     "country": "GB"
   },
   {
+    "code": "BIO",
+    "names": [
+      "Μπιλμπάο",
+      "Bilbao",
+      "Bilbao",
+      "Bilbao",
+      "Bilbao"
+    ],
+    "group": "europe",
+    "lat": 43.256863,
+    "lon": -2.92344,
+    "country": "ES"
+  },
+  {
     "code": "BJS",
     "names": [
       "Πεκίνο",
@@ -303,8 +317,8 @@
       "Beijing"
     ],
     "group": "asia",
-    "lat": 39.904214,
-    "lon": 116.407413,
+    "lat": 39.904314,
+    "lon": 116.407392,
     "country": "CN"
   },
   {
@@ -317,8 +331,8 @@
       "Bamako"
     ],
     "group": "africa",
-    "lat": 12.6392316,
-    "lon": -8.0028892,
+    "lat": 12.639332,
+    "lon": -8.002906,
     "country": "ML"
   },
   {
@@ -331,8 +345,8 @@
       "Bologna"
     ],
     "group": "europe",
-    "lat": 44.4941903,
-    "lon": 11.3465185,
+    "lat": 44.49429,
+    "lon": 11.34658,
     "country": "IT"
   },
   {
@@ -345,8 +359,8 @@
       "Bengaluru"
     ],
     "group": "asia",
-    "lat": 12.9715987,
-    "lon": 77.5945627,
+    "lat": 12.971499,
+    "lon": 77.594547,
     "country": "IN"
   },
   {
@@ -359,8 +373,8 @@
       "Nashville"
     ],
     "group": "americas",
-    "lat": 36.1626638,
-    "lon": -86.7816016,
+    "lat": 36.162764,
+    "lon": -86.78154,
     "country": "US"
   },
   {
@@ -373,8 +387,8 @@
       "Bordeaux"
     ],
     "group": "europe",
-    "lat": 44.837789,
-    "lon": -0.57918,
+    "lat": 44.837689,
+    "lon": -0.579159,
     "country": "FR"
   },
   {
@@ -387,8 +401,8 @@
       "Bogota"
     ],
     "group": "americas",
-    "lat": 4.7109886,
-    "lon": -74.072092,
+    "lat": 4.711089,
+    "lon": -74.072117,
     "country": "CO"
   },
   {
@@ -401,8 +415,8 @@
       "Mumbai"
     ],
     "group": "asia",
-    "lat": 19.0759837,
-    "lon": 72.8776559,
+    "lat": 19.075884,
+    "lon": 72.87763,
     "country": "IN"
   },
   {
@@ -415,8 +429,8 @@
       "Boston"
     ],
     "group": "americas",
-    "lat": 42.3584308,
-    "lon": -71.0597732,
+    "lat": 42.358331,
+    "lon": -71.059809,
     "country": "US"
   },
   {
@@ -429,8 +443,8 @@
       "Bremen"
     ],
     "group": "europe",
-    "lat": 53.0792962,
-    "lon": 8.8016936,
+    "lat": 53.079396,
+    "lon": 8.801624,
     "country": "DE"
   },
   {
@@ -443,8 +457,8 @@
       "Bari"
     ],
     "group": "europe",
-    "lat": 41.1259998,
-    "lon": 16.8683784,
+    "lat": 41.1259,
+    "lon": 16.86836,
     "country": "IT"
   },
   {
@@ -457,8 +471,8 @@
       "Bristol"
     ],
     "group": "europe",
-    "lat": 51.454513,
-    "lon": -2.58791,
+    "lat": 51.454413,
+    "lon": -2.587872,
     "country": "GB"
   },
   {
@@ -471,8 +485,8 @@
       "Brussels"
     ],
     "group": "europe",
-    "lat": 50.8503396,
-    "lon": 4.3517103,
+    "lat": 50.85024,
+    "lon": 4.35166,
     "country": "BE"
   },
   {
@@ -485,8 +499,8 @@
       "Bishkek"
     ],
     "group": "asia",
-    "lat": 42.8746212,
-    "lon": 74.5697617,
+    "lat": 42.874721,
+    "lon": 74.569797,
     "country": "KG"
   },
   {
@@ -499,8 +513,8 @@
       "Bratislava"
     ],
     "group": "europe",
-    "lat": 48.1485965,
-    "lon": 17.1077478,
+    "lat": 48.148696,
+    "lon": 17.107676,
     "country": "SK"
   },
   {
@@ -513,8 +527,8 @@
       "Budapest"
     ],
     "group": "europe",
-    "lat": 47.4984056,
-    "lon": 19.0407578,
+    "lat": 47.498506,
+    "lon": 19.040742,
     "country": "HU"
   },
   {
@@ -541,8 +555,8 @@
       "Buffalo"
     ],
     "group": "americas",
-    "lat": 42.8864468,
-    "lon": -78.8783689,
+    "lat": 42.886347,
+    "lon": -78.878351,
     "country": "US"
   },
   {
@@ -555,8 +569,8 @@
       "Bucharest"
     ],
     "group": "europe",
-    "lat": 44.437711,
-    "lon": 26.097367,
+    "lat": 44.437811,
+    "lon": 26.097394,
     "country": "RO"
   },
   {
@@ -569,8 +583,8 @@
       "Batumi"
     ],
     "group": "europe",
-    "lat": 41.6167547,
-    "lon": 41.6367455,
+    "lat": 41.616855,
+    "lon": 41.636703,
     "country": "GE"
   },
   {
@@ -583,8 +597,8 @@
       "Guangzhou"
     ],
     "group": "asia",
-    "lat": 23.12911,
-    "lon": 113.264385,
+    "lat": 23.12921,
+    "lon": 113.264429,
     "country": "CN"
   },
   {
@@ -597,8 +611,8 @@
       "Cebu City"
     ],
     "group": "asia",
-    "lat": 10.313333,
-    "lon": 123.98278,
+    "lat": 10.316768,
+    "lon": 123.890798,
     "country": "PH"
   },
   {
@@ -611,8 +625,8 @@
       "Cologne"
     ],
     "group": "europe",
-    "lat": 50.9406645,
-    "lon": 6.9599115,
+    "lat": 50.940564,
+    "lon": 6.959924,
     "country": "DE"
   },
   {
@@ -625,8 +639,8 @@
       "Chicago"
     ],
     "group": "americas",
-    "lat": 41.8781136,
-    "lon": -87.6297982,
+    "lat": 41.878214,
+    "lon": -87.629834,
     "country": "US"
   },
   {
@@ -639,8 +653,8 @@
       "Shymkent"
     ],
     "group": "asia",
-    "lat": 42.3416847,
-    "lon": 69.590101,
+    "lat": 42.341785,
+    "lon": 69.590114,
     "country": "KZ"
   },
   {
@@ -653,8 +667,8 @@
       "Coimbatore"
     ],
     "group": "asia",
-    "lat": 11.0168445,
-    "lon": 76.9558321,
+    "lat": 11.016744,
+    "lon": 76.955812,
     "country": "IN"
   },
   {
@@ -667,8 +681,8 @@
       "Conakry"
     ],
     "group": "africa",
-    "lat": 9.6411855,
-    "lon": -13.5784012,
+    "lat": 9.509242,
+    "lon": -13.712289,
     "country": "GN"
   },
   {
@@ -681,8 +695,8 @@
       "Colombo"
     ],
     "group": "asia",
-    "lat": 6.927468,
-    "lon": 79.848358,
+    "lat": 6.927568,
+    "lon": 79.848344,
     "country": "LK"
   },
   {
@@ -695,8 +709,8 @@
       "Casablanca"
     ],
     "group": "africa",
-    "lat": 33.533333,
-    "lon": -7.583333,
+    "lat": 33.533433,
+    "lon": -7.583282,
     "country": "MA"
   },
   {
@@ -723,8 +737,8 @@
       "Kochi"
     ],
     "group": "asia",
-    "lat": 9.9312328,
-    "lon": 76.2673041,
+    "lat": 9.931333,
+    "lon": 76.267337,
     "country": "IN"
   },
   {
@@ -737,8 +751,8 @@
       "Cotonou"
     ],
     "group": "africa",
-    "lat": 6.3702928,
-    "lon": 2.3912362,
+    "lat": 6.370393,
+    "lon": 2.391192,
     "country": "BJ"
   },
   {
@@ -751,8 +765,8 @@
       "Cape Town"
     ],
     "group": "africa",
-    "lat": -33.9248685,
-    "lon": 18.4240553,
+    "lat": -33.924969,
+    "lon": 18.424066,
     "country": "ZA"
   },
   {
@@ -765,8 +779,8 @@
       "Catania"
     ],
     "group": "europe",
-    "lat": 37.5078772,
-    "lon": 15.0830304,
+    "lat": 37.507777,
+    "lon": 15.083051,
     "country": "IT"
   },
   {
@@ -779,8 +793,8 @@
       "Chengdu"
     ],
     "group": "asia",
-    "lat": 30.572815,
-    "lon": 104.066801,
+    "lat": 30.572915,
+    "lon": 104.066827,
     "country": "CN"
   },
   {
@@ -793,8 +807,8 @@
       "Cancun"
     ],
     "group": "americas",
-    "lat": 21.161908,
-    "lon": -86.8515279,
+    "lat": 21.162008,
+    "lon": -86.851515,
     "country": "MX"
   },
   {
@@ -807,8 +821,8 @@
       "Cincinnati"
     ],
     "group": "americas",
-    "lat": 39.1031182,
-    "lon": -84.5120196,
+    "lat": 39.103218,
+    "lon": -84.512015,
     "country": "US"
   },
   {
@@ -821,8 +835,8 @@
       "Constantine"
     ],
     "group": "africa",
-    "lat": 36.360155,
-    "lon": 6.642433,
+    "lat": 36.360055,
+    "lon": 6.64245,
     "country": "DZ"
   },
   {
@@ -835,8 +849,8 @@
       "Dhaka"
     ],
     "group": "asia",
-    "lat": 23.810332,
-    "lon": 90.4125181,
+    "lat": 23.810432,
+    "lon": 90.412511,
     "country": "BD"
   },
   {
@@ -849,8 +863,8 @@
       "Da Nang"
     ],
     "group": "asia",
-    "lat": 16.055399,
-    "lon": 108.20298,
+    "lat": 16.055299,
+    "lon": 108.202992,
     "country": "VN"
   },
   {
@@ -863,8 +877,8 @@
       "Dar Es Salaam"
     ],
     "group": "africa",
-    "lat": -6.792354,
-    "lon": 39.2083284,
+    "lat": -6.792454,
+    "lon": 39.208376,
     "country": "TZ"
   },
   {
@@ -877,8 +891,8 @@
       "Dubrovnik"
     ],
     "group": "europe",
-    "lat": 42.56072,
-    "lon": 18.260616,
+    "lat": 42.640193,
+    "lon": 18.108401,
     "country": "HR"
   },
   {
@@ -891,8 +905,8 @@
       "New Delhi"
     ],
     "group": "asia",
-    "lat": 28.6139391,
-    "lon": 77.2090212,
+    "lat": 28.614039,
+    "lon": 77.209017,
     "country": "IN"
   },
   {
@@ -905,8 +919,8 @@
       "Dallas"
     ],
     "group": "americas",
-    "lat": 32.7766642,
-    "lon": -96.7969879,
+    "lat": 32.776564,
+    "lon": -96.796997,
     "country": "US"
   },
   {
@@ -919,8 +933,8 @@
       "Djanet"
     ],
     "group": "africa",
-    "lat": 24.465279,
-    "lon": 9.488889,
+    "lat": 24.555091,
+    "lon": 9.485235,
     "country": "DZ"
   },
   {
@@ -933,8 +947,8 @@
       "Douala"
     ],
     "group": "africa",
-    "lat": 4.0510564,
-    "lon": 9.7678687,
+    "lat": 4.050956,
+    "lon": 9.767867,
     "country": "CM"
   },
   {
@@ -947,8 +961,8 @@
       "Doha"
     ],
     "group": "mideast",
-    "lat": 25.2854473,
-    "lon": 51.5310398,
+    "lat": 25.285347,
+    "lon": 51.531042,
     "country": "QA"
   },
   {
@@ -961,8 +975,8 @@
       "Denpasar (Bali)"
     ],
     "group": "asia",
-    "lat": -8.6704582,
-    "lon": 115.2126293,
+    "lat": -8.670558,
+    "lon": 115.212579,
     "country": "ID"
   },
   {
@@ -975,8 +989,8 @@
       "Dortmund"
     ],
     "group": "europe",
-    "lat": 51.5135872,
-    "lon": 7.4652981,
+    "lat": 51.513487,
+    "lon": 7.465301,
     "country": "DE"
   },
   {
@@ -989,8 +1003,8 @@
       "Dublin"
     ],
     "group": "europe",
-    "lat": 53.3498053,
-    "lon": -6.2603097,
+    "lat": 53.349905,
+    "lon": -6.260267,
     "country": "IE"
   },
   {
@@ -1003,8 +1017,8 @@
       "Dusseldorf"
     ],
     "group": "europe",
-    "lat": 51.2249429,
-    "lon": 6.7756524,
+    "lat": 51.224843,
+    "lon": 6.775613,
     "country": "DE"
   },
   {
@@ -1017,8 +1031,8 @@
       "Dushanbe"
     ],
     "group": "asia",
-    "lat": 38.5597722,
-    "lon": 68.7870384,
+    "lat": 38.559672,
+    "lon": 68.787021,
     "country": "TJ"
   },
   {
@@ -1031,8 +1045,8 @@
       "Entebbe"
     ],
     "group": "africa",
-    "lat": 0.0511839,
-    "lon": 32.463708,
+    "lat": 0.051284,
+    "lon": 32.463729,
     "country": "UG"
   },
   {
@@ -1045,8 +1059,8 @@
       "Erbil"
     ],
     "group": "mideast",
-    "lat": 36.190073,
-    "lon": 43.9930303,
+    "lat": 36.190173,
+    "lon": 43.992994,
     "country": "IQ"
   },
   {
@@ -1073,8 +1087,8 @@
       "Edinburgh"
     ],
     "group": "europe",
-    "lat": 55.9501755,
-    "lon": -3.1875359,
+    "lat": 55.950076,
+    "lon": -3.187599,
     "country": "GB"
   },
   {
@@ -1087,8 +1101,8 @@
       "Kefallinia"
     ],
     "group": "gr",
-    "lat": 38.118057,
-    "lon": 20.505556,
+    "lat": 38.117957,
+    "lon": 20.505516,
     "country": "GR"
   },
   {
@@ -1101,8 +1115,8 @@
       "Eindhoven"
     ],
     "group": "europe",
-    "lat": 51.441642,
-    "lon": 5.4697225,
+    "lat": 51.441742,
+    "lon": 5.469723,
     "country": "NL"
   },
   {
@@ -1129,8 +1143,8 @@
       "Yerevan"
     ],
     "group": "europe",
-    "lat": 40.1872023,
-    "lon": 44.515209,
+    "lat": 40.187102,
+    "lon": 44.515147,
     "country": "AM"
   },
   {
@@ -1143,8 +1157,8 @@
       "Sorvágur"
     ],
     "group": "europe",
-    "lat": 62.066666,
-    "lon": -7.266667,
+    "lat": 62.066566,
+    "lon": -7.266741,
     "country": "FO"
   },
   {
@@ -1157,8 +1171,8 @@
       "Kinshasa"
     ],
     "group": "africa",
-    "lat": -4.4419311,
-    "lon": 15.2662931,
+    "lat": -4.322034,
+    "lon": 15.311911,
     "country": "CD"
   },
   {
@@ -1171,9 +1185,23 @@
       "Karlsruhe"
     ],
     "group": "europe",
-    "lat": 49.0080848,
-    "lon": 8.4037563,
+    "lat": 49.007985,
+    "lon": 8.403722,
     "country": "DE"
+  },
+  {
+    "code": "FLR",
+    "names": [
+      "Φλωρεντία",
+      "Florenz",
+      "Florence",
+      "Firenze",
+      "Florence"
+    ],
+    "group": "europe",
+    "lat": 43.768632,
+    "lon": 11.256904,
+    "country": "IT"
   },
   {
     "code": "FMM",
@@ -1185,8 +1213,8 @@
       "Memmingen"
     ],
     "group": "europe",
-    "lat": 47.98861,
-    "lon": 10.239444,
+    "lat": 47.986313,
+    "lon": 10.180654,
     "country": "DE"
   },
   {
@@ -1199,8 +1227,8 @@
       "Fort Myers"
     ],
     "group": "americas",
-    "lat": 26.640628,
-    "lon": -81.8723084,
+    "lat": 26.640728,
+    "lon": -81.872359,
     "country": "US"
   },
   {
@@ -1213,8 +1241,8 @@
       "Funchal"
     ],
     "group": "europe",
-    "lat": 32.6669328,
-    "lon": -16.9240554,
+    "lat": 32.666833,
+    "lon": -16.924052,
     "country": "PT"
   },
   {
@@ -1227,8 +1255,8 @@
       "Fortaleza"
     ],
     "group": "americas",
-    "lat": -3.7327144,
-    "lon": -38.5269981,
+    "lat": -3.732614,
+    "lon": -38.527004,
     "country": "BR"
   },
   {
@@ -1241,8 +1269,8 @@
       "Frankfurt"
     ],
     "group": "europe",
-    "lat": 50.050735,
-    "lon": 8.570773,
+    "lat": 50.110472,
+    "lon": 8.682291,
     "country": "DE"
   },
   {
@@ -1255,8 +1283,8 @@
       "St Pierre"
     ],
     "group": "asia",
-    "lat": 46.916668,
-    "lon": -56.166668,
+    "lat": 46.777778,
+    "lon": -56.177636,
     "country": "PM"
   },
   {
@@ -1269,8 +1297,8 @@
       "Puerto del Rosario"
     ],
     "group": "europe",
-    "lat": 28.450605,
-    "lon": -13.869893,
+    "lat": 28.500476,
+    "lon": -13.862747,
     "country": "ES"
   },
   {
@@ -1283,8 +1311,8 @@
       "Gillette"
     ],
     "group": "americas",
-    "lat": 44.346355,
-    "lon": -105.532684,
+    "lat": 44.291041,
+    "lon": -105.502341,
     "country": "US"
   },
   {
@@ -1297,8 +1325,8 @@
       "Gdansk"
     ],
     "group": "europe",
-    "lat": 54.3520252,
-    "lon": 18.6466384,
+    "lat": 54.351925,
+    "lon": 18.646636,
     "country": "PL"
   },
   {
@@ -1339,8 +1367,8 @@
       "Nizhniy Novgorod"
     ],
     "group": "europe",
-    "lat": 56.3268684,
-    "lon": 44.0058793,
+    "lat": 56.326768,
+    "lon": 44.005956,
     "country": "RU"
   },
   {
@@ -1353,8 +1381,8 @@
       "Gothenburg"
     ],
     "group": "europe",
-    "lat": 57.6969943,
-    "lon": 11.9865,
+    "lat": 57.696894,
+    "lon": 11.986558,
     "country": "SE"
   },
   {
@@ -1381,8 +1409,8 @@
       "Hannover"
     ],
     "group": "europe",
-    "lat": 52.3720683,
-    "lon": 9.7356861,
+    "lat": 52.371968,
+    "lon": 9.73571,
     "country": "DE"
   },
   {
@@ -1395,8 +1423,8 @@
       "Hamburg"
     ],
     "group": "europe",
-    "lat": 53.553813,
-    "lon": 9.991586,
+    "lat": 53.553913,
+    "lon": 9.991543,
     "country": "DE"
   },
   {
@@ -1409,8 +1437,8 @@
       "Hanoi"
     ],
     "group": "asia",
-    "lat": 21.0277644,
-    "lon": 105.8341598,
+    "lat": 21.027864,
+    "lon": 105.83411,
     "country": "VN"
   },
   {
@@ -1423,8 +1451,8 @@
       "Havana"
     ],
     "group": "americas",
-    "lat": 23.1135925,
-    "lon": -82.3665956,
+    "lat": 23.113692,
+    "lon": -82.366547,
     "country": "CU"
   },
   {
@@ -1437,8 +1465,8 @@
       "Helsinki"
     ],
     "group": "europe",
-    "lat": 60.1698557,
-    "lon": 24.9383791,
+    "lat": 60.169956,
+    "lon": 24.938307,
     "country": "FI"
   },
   {
@@ -1451,8 +1479,8 @@
       "Hong Kong"
     ],
     "group": "asia",
-    "lat": 22.3193039,
-    "lon": 114.1693611,
+    "lat": 22.319204,
+    "lon": 114.169383,
     "country": "HK"
   },
   {
@@ -1465,8 +1493,8 @@
       "Phuket"
     ],
     "group": "asia",
-    "lat": 7.9519331,
-    "lon": 98.3380884,
+    "lat": 7.952033,
+    "lon": 98.338105,
     "country": "TH"
   },
   {
@@ -1479,8 +1507,8 @@
       "Harare"
     ],
     "group": "africa",
-    "lat": -17.8251657,
-    "lon": 31.03351,
+    "lat": -17.825066,
+    "lon": 31.033545,
     "country": "ZW"
   },
   {
@@ -1493,8 +1521,8 @@
       "Hurghada"
     ],
     "group": "africa",
-    "lat": 27.2578957,
-    "lon": 33.8116067,
+    "lat": 27.257996,
+    "lon": 33.811629,
     "country": "EG"
   },
   {
@@ -1507,8 +1535,8 @@
       "Chita"
     ],
     "group": "europe",
-    "lat": 52.0515032,
-    "lon": 113.4711906,
+    "lat": 52.051603,
+    "lon": 113.471153,
     "country": "RU"
   },
   {
@@ -1521,8 +1549,8 @@
       "Iasi"
     ],
     "group": "europe",
-    "lat": 47.1584549,
-    "lon": 27.6014418,
+    "lat": 47.158555,
+    "lon": 27.601439,
     "country": "RO"
   },
   {
@@ -1535,8 +1563,8 @@
       "Ibiza"
     ],
     "group": "europe",
-    "lat": 38.876595,
-    "lon": 1.367803,
+    "lat": 38.912042,
+    "lon": 1.424396,
     "country": "ES"
   },
   {
@@ -1549,8 +1577,8 @@
       "Izhevsk"
     ],
     "group": "europe",
-    "lat": 56.8618601,
-    "lon": 53.2324284,
+    "lat": 56.86176,
+    "lon": 53.232381,
     "country": "RU"
   },
   {
@@ -1563,8 +1591,8 @@
       "Irkutsk"
     ],
     "group": "europe",
-    "lat": 52.2869741,
-    "lon": 104.3050183,
+    "lat": 52.287074,
+    "lon": 104.304963,
     "country": "RU"
   },
   {
@@ -1577,8 +1605,8 @@
       "Ioannina"
     ],
     "group": "gr",
-    "lat": 39.6650288,
-    "lon": 20.8537466,
+    "lat": 39.665129,
+    "lon": 20.853793,
     "country": "GR"
   },
   {
@@ -1591,8 +1619,8 @@
       "Islamabad"
     ],
     "group": "asia",
-    "lat": 33.6844202,
-    "lon": 73.0478848,
+    "lat": 33.68452,
+    "lon": 73.047856,
     "country": "PK"
   },
   {
@@ -1605,8 +1633,8 @@
       "Izmir"
     ],
     "group": "europe",
-    "lat": 38.423734,
-    "lon": 27.142826,
+    "lat": 38.423634,
+    "lon": 27.142857,
     "country": "TR"
   },
   {
@@ -1619,8 +1647,8 @@
       "Jeddah"
     ],
     "group": "mideast",
-    "lat": 21.485811,
-    "lon": 39.1925048,
+    "lat": 21.485911,
+    "lon": 39.19254,
     "country": "SA"
   },
   {
@@ -1633,8 +1661,8 @@
       "Ikaria Island"
     ],
     "group": "gr",
-    "lat": 37.666668,
-    "lon": 26.333332,
+    "lat": 37.611343,
+    "lon": 26.29295,
     "country": "GR"
   },
   {
@@ -1661,8 +1689,8 @@
       "Kilimanjaro"
     ],
     "group": "africa",
-    "lat": -3.424123,
-    "lon": 37.065342,
+    "lat": -3.424223,
+    "lon": 37.065379,
     "country": "TZ"
   },
   {
@@ -1675,8 +1703,8 @@
       "Juba"
     ],
     "group": "africa",
-    "lat": 4.859363,
-    "lon": 31.57125,
+    "lat": 4.859463,
+    "lon": 31.57124,
     "country": "SS"
   },
   {
@@ -1689,8 +1717,8 @@
       "Kabul"
     ],
     "group": "asia",
-    "lat": 34.56069,
-    "lon": 69.21152,
+    "lat": 34.532841,
+    "lon": 69.165926,
     "country": "AF"
   },
   {
@@ -1703,8 +1731,8 @@
       "Krabi"
     ],
     "group": "asia",
-    "lat": 8.097281,
-    "lon": 98.98062,
+    "lat": 8.059154,
+    "lon": 98.918791,
     "country": "TH"
   },
   {
@@ -1717,8 +1745,8 @@
       "Kaliningrad"
     ],
     "group": "europe",
-    "lat": 54.7104264,
-    "lon": 20.4522144,
+    "lat": 54.710526,
+    "lon": 20.452213,
     "country": "RU"
   },
   {
@@ -1731,8 +1759,8 @@
       "Kos"
     ],
     "group": "gr",
-    "lat": 36.793056,
-    "lon": 27.095278,
+    "lat": 36.893932,
+    "lon": 27.28668,
     "country": "GR"
   },
   {
@@ -1745,8 +1773,8 @@
       "Karachi"
     ],
     "group": "asia",
-    "lat": 24.8607343,
-    "lon": 67.0011364,
+    "lat": 24.860634,
+    "lon": 67.001153,
     "country": "PK"
   },
   {
@@ -1759,8 +1787,8 @@
       "Krasnoyarsk"
     ],
     "group": "europe",
-    "lat": 56.18113,
-    "lon": 92.48286,
+    "lat": 56.009194,
+    "lon": 92.872698,
     "country": "RU"
   },
   {
@@ -1773,8 +1801,8 @@
       "Kalamata"
     ],
     "group": "gr",
-    "lat": 37.0366386,
-    "lon": 22.1143716,
+    "lat": 37.036739,
+    "lon": 22.114424,
     "country": "GR"
   },
   {
@@ -1787,8 +1815,8 @@
       "Krakow"
     ],
     "group": "europe",
-    "lat": 50.0646501,
-    "lon": 19.9449799,
+    "lat": 50.06475,
+    "lon": 19.945042,
     "country": "PL"
   },
   {
@@ -1801,8 +1829,8 @@
       "Kiruna"
     ],
     "group": "europe",
-    "lat": 67.82222,
-    "lon": 20.345833,
+    "lat": 67.82212,
+    "lon": 20.345928,
     "country": "SE"
   },
   {
@@ -1815,8 +1843,8 @@
       "Krasnodar"
     ],
     "group": "europe",
-    "lat": 45.0392674,
-    "lon": 38.9872209,
+    "lat": 45.039167,
+    "lon": 38.987224,
     "country": "RU"
   },
   {
@@ -1829,8 +1857,8 @@
       "Kastoria"
     ],
     "group": "gr",
-    "lat": 40.450832,
-    "lon": 21.273333,
+    "lat": 40.518077,
+    "lon": 21.26887,
     "country": "GR"
   },
   {
@@ -1843,8 +1871,8 @@
       "Kathmandu"
     ],
     "group": "asia",
-    "lat": 27.7172453,
-    "lon": 85.3239605,
+    "lat": 27.717345,
+    "lon": 85.323987,
     "country": "NP"
   },
   {
@@ -1871,8 +1899,8 @@
       "Katowice"
     ],
     "group": "europe",
-    "lat": 50.2648919,
-    "lon": 19.0237815,
+    "lat": 50.264792,
+    "lon": 19.023801,
     "country": "PL"
   },
   {
@@ -1885,8 +1913,8 @@
       "Samara"
     ],
     "group": "europe",
-    "lat": 53.203772,
-    "lon": 50.1606382,
+    "lat": 53.203672,
+    "lon": 50.160613,
     "country": "RU"
   },
   {
@@ -1899,8 +1927,8 @@
       "Kuala Lumpur"
     ],
     "group": "asia",
-    "lat": 3.139003,
-    "lon": 101.686855,
+    "lat": 3.139103,
+    "lon": 101.686894,
     "country": "MY"
   },
   {
@@ -1913,8 +1941,8 @@
       "Kutaisi"
     ],
     "group": "europe",
-    "lat": 42.2662428,
-    "lon": 42.7180019,
+    "lat": 42.266343,
+    "lon": 42.718059,
     "country": "GE"
   },
   {
@@ -1927,8 +1955,8 @@
       "Kavala"
     ],
     "group": "gr",
-    "lat": 40.937607,
-    "lon": 24.412866,
+    "lat": 40.937707,
+    "lon": 24.412894,
     "country": "GR"
   },
   {
@@ -1941,8 +1969,8 @@
       "Kuwait City"
     ],
     "group": "mideast",
-    "lat": 29.375859,
-    "lon": 47.9774052,
+    "lat": 29.375959,
+    "lon": 47.977432,
     "country": "KW"
   },
   {
@@ -1955,8 +1983,8 @@
       "Konya"
     ],
     "group": "europe",
-    "lat": 37.8746429,
-    "lon": 32.4931554,
+    "lat": 37.874743,
+    "lon": 32.493134,
     "country": "TR"
   },
   {
@@ -1969,8 +1997,8 @@
       "Kazan"
     ],
     "group": "europe",
-    "lat": 55.7878944,
-    "lon": 49.1233294,
+    "lat": 55.787794,
+    "lon": 49.123305,
     "country": "RU"
   },
   {
@@ -1983,8 +2011,8 @@
       "Las Vegas"
     ],
     "group": "americas",
-    "lat": 36.1699412,
-    "lon": -115.1398296,
+    "lat": 36.169841,
+    "lon": -115.139813,
     "country": "US"
   },
   {
@@ -1997,8 +2025,8 @@
       "Los Angeles"
     ],
     "group": "americas",
-    "lat": 34.0522342,
-    "lon": -118.2436849,
+    "lat": 34.052334,
+    "lon": -118.243735,
     "country": "US"
   },
   {
@@ -2011,8 +2039,8 @@
       "Khujand"
     ],
     "group": "asia",
-    "lat": 40.2735091,
-    "lon": 69.6392354,
+    "lat": 40.273609,
+    "lon": 69.639229,
     "country": "TJ"
   },
   {
@@ -2025,8 +2053,8 @@
       "Saint Petersburg"
     ],
     "group": "europe",
-    "lat": 59.9310584,
-    "lon": 30.3609096,
+    "lat": 59.930958,
+    "lon": 30.360821,
     "country": "RU"
   },
   {
@@ -2053,8 +2081,8 @@
       "Leipzig/Halle"
     ],
     "group": "europe",
-    "lat": 51.4220814,
-    "lon": 12.2203805,
+    "lat": 51.422181,
+    "lon": 12.220447,
     "country": "DE"
   },
   {
@@ -2067,8 +2095,8 @@
       "Langkawi"
     ],
     "group": "asia",
-    "lat": 6.342174,
-    "lon": 99.7314,
+    "lat": 6.31994,
+    "lon": 99.850079,
     "country": "MY"
   },
   {
@@ -2081,8 +2109,8 @@
       "Lahore"
     ],
     "group": "asia",
-    "lat": 31.5203696,
-    "lon": 74.3587473,
+    "lat": 31.52047,
+    "lon": 74.358698,
     "country": "PK"
   },
   {
@@ -2095,8 +2123,8 @@
       "Ljubljana"
     ],
     "group": "europe",
-    "lat": 46.0569465,
-    "lon": 14.5057515,
+    "lat": 46.057047,
+    "lon": 14.505702,
     "country": "SI"
   },
   {
@@ -2109,8 +2137,8 @@
       "Lagos"
     ],
     "group": "africa",
-    "lat": 6.5243793,
-    "lon": 3.3792057,
+    "lat": 6.524479,
+    "lon": 3.379193,
     "country": "NG"
   },
   {
@@ -2123,8 +2151,8 @@
       "Las Palmas"
     ],
     "group": "europe",
-    "lat": 28.1235459,
-    "lon": -15.4362574,
+    "lat": 28.123446,
+    "lon": -15.436289,
     "country": "ES"
   },
   {
@@ -2137,9 +2165,23 @@
       "Liverpool"
     ],
     "group": "europe",
-    "lat": 53.4083714,
-    "lon": -2.9915726,
+    "lat": 53.408471,
+    "lon": -2.991604,
     "country": "GB"
+  },
+  {
+    "code": "LUX",
+    "names": [
+      "Λουξεμβούργο",
+      "Luxemburg",
+      "Luxembourg",
+      "Lussemburgo",
+      "Luxembourg"
+    ],
+    "group": "europe",
+    "lat": 49.610454,
+    "lon": 6.130108,
+    "country": "LU"
   },
   {
     "code": "LXS",
@@ -2151,8 +2193,8 @@
       "Limnos"
     ],
     "group": "gr",
-    "lat": 39.923904,
-    "lon": 25.233446,
+    "lat": 39.924004,
+    "lon": 25.233463,
     "country": "GR"
   },
   {
@@ -2165,8 +2207,8 @@
       "Lyon"
     ],
     "group": "europe",
-    "lat": 45.764043,
-    "lon": 4.835659,
+    "lat": 45.764143,
+    "lon": 4.835714,
     "country": "FR"
   },
   {
@@ -2179,8 +2221,8 @@
       "Chennai"
     ],
     "group": "asia",
-    "lat": 13.0826802,
-    "lon": 80.2707184,
+    "lat": 13.08258,
+    "lon": 80.270756,
     "country": "IN"
   },
   {
@@ -2193,8 +2235,8 @@
       "Manchester"
     ],
     "group": "europe",
-    "lat": 53.4807125,
-    "lon": -2.2343765,
+    "lat": 53.480612,
+    "lon": -2.234296,
     "country": "GB"
   },
   {
@@ -2207,8 +2249,8 @@
       "Manaus"
     ],
     "group": "americas",
-    "lat": -3.1190275,
-    "lon": -60.0217314,
+    "lat": -3.119128,
+    "lon": -60.021693,
     "country": "BR"
   },
   {
@@ -2221,8 +2263,8 @@
       "Muscat"
     ],
     "group": "mideast",
-    "lat": 23.5880307,
-    "lon": 58.3828717,
+    "lat": 23.588131,
+    "lon": 58.382876,
     "country": "OM"
   },
   {
@@ -2235,8 +2277,8 @@
       "Makhachkala"
     ],
     "group": "europe",
-    "lat": 42.9666308,
-    "lon": 47.5126285,
+    "lat": 42.966531,
+    "lon": 47.512621,
     "country": "RU"
   },
   {
@@ -2263,9 +2305,23 @@
       "Miami"
     ],
     "group": "americas",
-    "lat": 25.7616798,
-    "lon": -80.1917902,
+    "lat": 25.76178,
+    "lon": -80.191813,
     "country": "US"
+  },
+  {
+    "code": "MJT",
+    "names": [
+      "Μυτιλήνη",
+      "Mytilini",
+      "Mytilène",
+      "Mitilene",
+      "Mytilene"
+    ],
+    "group": "gr",
+    "lat": 39.104628,
+    "lon": 26.553687,
+    "country": "GR"
   },
   {
     "code": "MLA",
@@ -2277,8 +2333,8 @@
       "Malta"
     ],
     "group": "europe",
-    "lat": 35.849777,
-    "lon": 14.495401,
+    "lat": 35.849877,
+    "lon": 14.495359,
     "country": "MT"
   },
   {
@@ -2291,9 +2347,23 @@
       "Male"
     ],
     "group": "asia",
-    "lat": 4.1754959,
-    "lon": 73.5093474,
+    "lat": 4.175596,
+    "lon": 73.509349,
     "country": "MV"
+  },
+  {
+    "code": "MLO",
+    "names": [
+      "Μήλος",
+      "Milos",
+      "Milos",
+      "Milos",
+      "Milos"
+    ],
+    "group": "gr",
+    "lat": 36.745447,
+    "lon": 24.426558,
+    "country": "GR"
   },
   {
     "code": "MNL",
@@ -2305,8 +2375,8 @@
       "Manila"
     ],
     "group": "asia",
-    "lat": 14.5995124,
-    "lon": 120.9842195,
+    "lat": 14.599412,
+    "lon": 120.984253,
     "country": "PH"
   },
   {
@@ -2319,8 +2389,8 @@
       "Moscow"
     ],
     "group": "europe",
-    "lat": 55.755786,
-    "lon": 37.617633,
+    "lat": 55.755886,
+    "lon": 37.617551,
     "country": "RU"
   },
   {
@@ -2333,8 +2403,8 @@
       "Montpellier"
     ],
     "group": "europe",
-    "lat": 43.610769,
-    "lon": 3.876716,
+    "lat": 43.610669,
+    "lon": 3.876662,
     "country": "FR"
   },
   {
@@ -2347,8 +2417,8 @@
       "Marseille"
     ],
     "group": "europe",
-    "lat": 43.296482,
-    "lon": 5.36978,
+    "lat": 43.296582,
+    "lon": 5.369769,
     "country": "FR"
   },
   {
@@ -2361,8 +2431,8 @@
       "Mauritius"
     ],
     "group": "africa",
-    "lat": -20.1608912,
-    "lon": 57.5012222,
+    "lat": -20.160791,
+    "lon": 57.501235,
     "country": "MU"
   },
   {
@@ -2375,8 +2445,8 @@
       "Mineralnye Vody"
     ],
     "group": "europe",
-    "lat": 44.211675,
-    "lon": 43.1238527,
+    "lat": 44.211775,
+    "lon": 43.123883,
     "country": "RU"
   },
   {
@@ -2389,8 +2459,8 @@
       "Minsk"
     ],
     "group": "europe",
-    "lat": 53.9,
-    "lon": 27.5666667,
+    "lat": 53.9001,
+    "lon": 27.566661,
     "country": "BY"
   },
   {
@@ -2403,8 +2473,8 @@
       "Munich"
     ],
     "group": "europe",
-    "lat": 48.1391265,
-    "lon": 11.5801863,
+    "lat": 48.139227,
+    "lon": 11.580132,
     "country": "DE"
   },
   {
@@ -2417,8 +2487,8 @@
       "Naples"
     ],
     "group": "europe",
-    "lat": 40.8517983,
-    "lon": 14.26812,
+    "lat": 40.851898,
+    "lon": 14.26813,
     "country": "IT"
   },
   {
@@ -2431,8 +2501,8 @@
       "Nice"
     ],
     "group": "europe",
-    "lat": 43.7101728,
-    "lon": 7.2619532,
+    "lat": 43.710073,
+    "lon": 7.261997,
     "country": "FR"
   },
   {
@@ -2445,8 +2515,8 @@
       "Nha Trang"
     ],
     "group": "asia",
-    "lat": 12.2387911,
-    "lon": 109.1967488,
+    "lat": 12.238691,
+    "lon": 109.19671,
     "country": "VN"
   },
   {
@@ -2459,8 +2529,8 @@
       "Al-Najaf"
     ],
     "group": "mideast",
-    "lat": 32.0106646,
-    "lon": 44.3265272,
+    "lat": 32.010765,
+    "lon": 44.326501,
     "country": "IQ"
   },
   {
@@ -2473,8 +2543,8 @@
       "Astana"
     ],
     "group": "asia",
-    "lat": 51.147222,
-    "lon": 71.422222,
+    "lat": 51.147322,
+    "lon": 71.422215,
     "country": "KZ"
   },
   {
@@ -2487,8 +2557,8 @@
       "Vladikavkaz"
     ],
     "group": "europe",
-    "lat": 43.0252344,
-    "lon": 44.6659759,
+    "lat": 43.025134,
+    "lon": 44.66602,
     "country": "RU"
   },
   {
@@ -2501,8 +2571,8 @@
       "Omsk"
     ],
     "group": "europe",
-    "lat": 54.9913545,
-    "lon": 73.3645204,
+    "lat": 54.991454,
+    "lon": 73.364449,
     "country": "RU"
   },
   {
@@ -2515,8 +2585,8 @@
       "Ontario"
     ],
     "group": "americas",
-    "lat": 34.05,
-    "lon": -117.64,
+    "lat": 34.0501,
+    "lon": -117.639969,
     "country": "US"
   },
   {
@@ -2529,8 +2599,8 @@
       "Porto"
     ],
     "group": "europe",
-    "lat": 41.1579438,
-    "lon": -8.6291053,
+    "lat": 41.157844,
+    "lon": -8.629112,
     "country": "PT"
   },
   {
@@ -2543,8 +2613,8 @@
       "Oran"
     ],
     "group": "africa",
-    "lat": 35.6969444,
-    "lon": -0.6330556,
+    "lat": 35.696844,
+    "lon": -0.633114,
     "country": "DZ"
   },
   {
@@ -2557,8 +2627,8 @@
       "Osaka"
     ],
     "group": "asia",
-    "lat": 34.6937378,
-    "lon": 135.5021651,
+    "lat": 34.693838,
+    "lon": 135.502128,
     "country": "JP"
   },
   {
@@ -2571,8 +2641,8 @@
       "Oslo"
     ],
     "group": "europe",
-    "lat": 59.9138688,
-    "lon": 10.7522454,
+    "lat": 59.913969,
+    "lon": 10.752283,
     "country": "NO"
   },
   {
@@ -2585,8 +2655,8 @@
       "Osh"
     ],
     "group": "asia",
-    "lat": 40.5139985,
-    "lon": 72.8160976,
+    "lat": 40.514098,
+    "lon": 72.816068,
     "country": "KG"
   },
   {
@@ -2599,8 +2669,8 @@
       "Oujda"
     ],
     "group": "africa",
-    "lat": 34.681962,
-    "lon": -1.900155,
+    "lat": 34.682062,
+    "lon": -1.900101,
     "country": "MA"
   },
   {
@@ -2613,8 +2683,8 @@
       "Novosibirsk"
     ],
     "group": "europe",
-    "lat": 54.9832693,
-    "lon": 82.8963831,
+    "lat": 54.983169,
+    "lon": 82.896332,
     "country": "RU"
   },
   {
@@ -2627,8 +2697,8 @@
       "Asturias"
     ],
     "group": "europe",
-    "lat": 43.3619145,
-    "lon": -5.8493887,
+    "lat": 43.362014,
+    "lon": -5.849376,
     "country": "ES"
   },
   {
@@ -2655,8 +2725,8 @@
       "Ponta Delgada"
     ],
     "group": "europe",
-    "lat": 37.743847,
-    "lon": -25.696468,
+    "lat": 37.743747,
+    "lon": -25.696451,
     "country": "PT"
   },
   {
@@ -2669,8 +2739,8 @@
       "Perm"
     ],
     "group": "europe",
-    "lat": 58.0091683,
-    "lon": 56.2269674,
+    "lat": 58.009068,
+    "lon": 56.226996,
     "country": "RU"
   },
   {
@@ -2683,8 +2753,8 @@
       "Petrozavodsk"
     ],
     "group": "europe",
-    "lat": 61.7781617,
-    "lon": 34.3640395,
+    "lat": 61.778062,
+    "lon": 34.363963,
     "country": "RU"
   },
   {
@@ -2697,8 +2767,8 @@
       "Paphos"
     ],
     "group": "europe",
-    "lat": 34.71155,
-    "lon": 32.489105,
+    "lat": 34.776183,
+    "lon": 32.426409,
     "country": "CY"
   },
   {
@@ -2711,8 +2781,8 @@
       "Palma"
     ],
     "group": "europe",
-    "lat": 39.5696005,
-    "lon": 2.6501603,
+    "lat": 39.5697,
+    "lon": 2.650101,
     "country": "ES"
   },
   {
@@ -2725,9 +2795,23 @@
       "Palermo"
     ],
     "group": "europe",
-    "lat": 38.11569,
-    "lon": 13.3614868,
+    "lat": 38.11559,
+    "lon": 13.361512,
     "country": "IT"
+  },
+  {
+    "code": "PNH",
+    "names": [
+      "Πνομ Πεν",
+      "Phnom Penh",
+      "Phnom Penh",
+      "Phnom Penh",
+      "Phnom Penh"
+    ],
+    "group": "asia",
+    "lat": 11.556474,
+    "lon": 104.928211,
+    "country": "KH"
   },
   {
     "code": "POP",
@@ -2739,8 +2823,8 @@
       "Puerto Plata"
     ],
     "group": "americas",
-    "lat": 19.7807686,
-    "lon": -70.6871091,
+    "lat": 19.780669,
+    "lon": -70.687107,
     "country": "DO"
   },
   {
@@ -2753,8 +2837,8 @@
       "Poznan"
     ],
     "group": "europe",
-    "lat": 52.406374,
-    "lon": 16.9251681,
+    "lat": 52.406474,
+    "lon": 16.925226,
     "country": "PL"
   },
   {
@@ -2767,8 +2851,8 @@
       "Pristina"
     ],
     "group": "europe",
-    "lat": 42.573612,
-    "lon": 21.035557,
+    "lat": 42.666614,
+    "lon": 21.166781,
     "country": "XK"
   },
   {
@@ -2795,8 +2879,8 @@
       "Punta Cana"
     ],
     "group": "americas",
-    "lat": 18.562477,
-    "lon": -68.364,
+    "lat": 18.562577,
+    "lon": -68.363964,
     "country": "DO"
   },
   {
@@ -2809,8 +2893,8 @@
       "Praia"
     ],
     "group": "africa",
-    "lat": 14.93305,
-    "lon": -23.5133267,
+    "lat": 14.93295,
+    "lon": -23.513318,
     "country": "CV"
   },
   {
@@ -2823,8 +2907,8 @@
       "Rabat"
     ],
     "group": "africa",
-    "lat": 33.9715904,
-    "lon": -6.8498129,
+    "lat": 33.97169,
+    "lon": -6.849851,
     "country": "MA"
   },
   {
@@ -2837,8 +2921,8 @@
       "Reykjavik"
     ],
     "group": "europe",
-    "lat": 64.146582,
-    "lon": -21.9426354,
+    "lat": 64.146482,
+    "lon": -21.942528,
     "country": "IS"
   },
   {
@@ -2851,8 +2935,8 @@
       "Orenburg"
     ],
     "group": "europe",
-    "lat": 51.7666482,
-    "lon": 55.1004538,
+    "lat": 51.766548,
+    "lon": 55.100487,
     "country": "RU"
   },
   {
@@ -2865,8 +2949,8 @@
       "Rio de Janeiro"
     ],
     "group": "americas",
-    "lat": -22.9068467,
-    "lon": -43.1728965,
+    "lat": -22.906747,
+    "lon": -43.172902,
     "country": "BR"
   },
   {
@@ -2879,8 +2963,8 @@
       "Riga"
     ],
     "group": "europe",
-    "lat": 56.9496487,
-    "lon": 24.1051865,
+    "lat": 56.949549,
+    "lon": 24.105116,
     "country": "LV"
   },
   {
@@ -2893,8 +2977,8 @@
       "Chisinau"
     ],
     "group": "europe",
-    "lat": 47.0104529,
-    "lon": 28.8638102,
+    "lat": 47.010353,
+    "lon": 28.863778,
     "country": "MD"
   },
   {
@@ -2907,8 +2991,8 @@
       "Rotterdam"
     ],
     "group": "europe",
-    "lat": 51.924216,
-    "lon": 4.481776,
+    "lat": 51.924116,
+    "lon": 4.481851,
     "country": "NL"
   },
   {
@@ -2921,8 +3005,8 @@
       "Saratov"
     ],
     "group": "europe",
-    "lat": 51.5461754,
-    "lon": 46.0154123,
+    "lat": 51.546275,
+    "lon": 46.015478,
     "country": "RU"
   },
   {
@@ -2935,8 +3019,8 @@
       "Saint-Denis"
     ],
     "group": "africa",
-    "lat": -20.892,
-    "lon": 55.511875,
+    "lat": -20.878792,
+    "lon": 55.448075,
     "country": "RE"
   },
   {
@@ -2949,8 +3033,8 @@
       "Rovaniemi"
     ],
     "group": "europe",
-    "lat": 66.559044,
-    "lon": 25.829609,
+    "lat": 66.499918,
+    "lon": 25.733468,
     "country": "FI"
   },
   {
@@ -2963,8 +3047,8 @@
       "Rize"
     ],
     "group": "europe",
-    "lat": 41.024722,
-    "lon": 40.522222,
+    "lat": 41.024822,
+    "lon": 40.522159,
     "country": "TR"
   },
   {
@@ -2977,8 +3061,8 @@
       "San Salvador"
     ],
     "group": "americas",
-    "lat": 13.6929403,
-    "lon": -89.2181911,
+    "lat": 13.69284,
+    "lon": -89.218191,
     "country": "SV"
   },
   {
@@ -2991,8 +3075,8 @@
       "San Diego"
     ],
     "group": "americas",
-    "lat": 32.7153292,
-    "lon": -117.1572551,
+    "lat": 32.715429,
+    "lon": -117.157259,
     "country": "US"
   },
   {
@@ -3005,8 +3089,8 @@
       "Sao Paulo"
     ],
     "group": "americas",
-    "lat": -23.5505199,
-    "lon": -46.6333094,
+    "lat": -23.55042,
+    "lon": -46.633322,
     "country": "BR"
   },
   {
@@ -3019,8 +3103,8 @@
       "Santiago"
     ],
     "group": "americas",
-    "lat": -33.4488897,
-    "lon": -70.6692655,
+    "lat": -33.44879,
+    "lon": -70.669263,
     "country": "CL"
   },
   {
@@ -3033,8 +3117,8 @@
       "Santo Domingo"
     ],
     "group": "americas",
-    "lat": 18.4860575,
-    "lon": -69.9312117,
+    "lat": 18.485958,
+    "lon": -69.931263,
     "country": "DO"
   },
   {
@@ -3047,8 +3131,8 @@
       "Seattle"
     ],
     "group": "americas",
-    "lat": 47.6062095,
-    "lon": -122.3320708,
+    "lat": 47.606109,
+    "lon": -122.332033,
     "country": "US"
   },
   {
@@ -3061,8 +3145,8 @@
       "Seoul"
     ],
     "group": "asia",
-    "lat": 37.566535,
-    "lon": 126.9779692,
+    "lat": 37.566435,
+    "lon": 126.977934,
     "country": "KR"
   },
   {
@@ -3075,8 +3159,8 @@
       "Mahe"
     ],
     "group": "africa",
-    "lat": -4.6826693,
-    "lon": 55.480396,
+    "lat": -4.623675,
+    "lon": 55.454368,
     "country": "SC"
   },
   {
@@ -3089,8 +3173,8 @@
       "Ho Chi Minh City"
     ],
     "group": "asia",
-    "lat": 10.8230989,
-    "lon": 106.6296638,
+    "lat": 10.822999,
+    "lon": 106.62966,
     "country": "VN"
   },
   {
@@ -3103,8 +3187,8 @@
       "Shanghai"
     ],
     "group": "asia",
-    "lat": 31.230393,
-    "lon": 121.473704,
+    "lat": 31.230493,
+    "lon": 121.473667,
     "country": "CN"
   },
   {
@@ -3117,8 +3201,8 @@
       "Sharjah"
     ],
     "group": "mideast",
-    "lat": 25.3462553,
-    "lon": 55.4209317,
+    "lat": 25.346155,
+    "lon": 55.420937,
     "country": "AE"
   },
   {
@@ -3131,8 +3215,8 @@
       "Sal"
     ],
     "group": "africa",
-    "lat": 16.734695,
-    "lon": -22.943613,
+    "lat": 16.734595,
+    "lon": -22.943583,
     "country": "CV"
   },
   {
@@ -3145,8 +3229,8 @@
       "San Jose Del Cabo"
     ],
     "group": "americas",
-    "lat": 23.162354,
-    "lon": -109.717285,
+    "lat": 23.061761,
+    "lon": -109.711356,
     "country": "MX"
   },
   {
@@ -3159,8 +3243,8 @@
       "Sarajevo"
     ],
     "group": "europe",
-    "lat": 43.8562586,
-    "lon": 18.4130763,
+    "lat": 43.856159,
+    "lon": 18.413025,
     "country": "BA"
   },
   {
@@ -3187,8 +3271,8 @@
       "Samarkand"
     ],
     "group": "asia",
-    "lat": 39.627012,
-    "lon": 66.9749731,
+    "lat": 39.627112,
+    "lon": 66.974946,
     "country": "UZ"
   },
   {
@@ -3201,8 +3285,8 @@
       "Skopje"
     ],
     "group": "europe",
-    "lat": 42.0050274,
-    "lon": 21.4407659,
+    "lat": 42.005127,
+    "lon": 21.440756,
     "country": "MK"
   },
   {
@@ -3215,8 +3299,8 @@
       "Sialkot"
     ],
     "group": "asia",
-    "lat": 32.4944991,
-    "lon": 74.5228916,
+    "lat": 32.494599,
+    "lon": 74.522939,
     "country": "PK"
   },
   {
@@ -3229,8 +3313,8 @@
       "Salalah"
     ],
     "group": "mideast",
-    "lat": 17.0193843,
-    "lon": 54.1107505,
+    "lat": 17.019484,
+    "lon": 54.110733,
     "country": "OM"
   },
   {
@@ -3243,8 +3327,8 @@
       "Samos"
     ],
     "group": "gr",
-    "lat": 37.69145,
-    "lon": 26.914417,
+    "lat": 37.758107,
+    "lon": 26.97433,
     "country": "GR"
   },
   {
@@ -3257,8 +3341,8 @@
       "Sofia"
     ],
     "group": "europe",
-    "lat": 42.6977082,
-    "lon": 23.3218675,
+    "lat": 42.697608,
+    "lon": 23.32184,
     "country": "BG"
   },
   {
@@ -3271,8 +3355,8 @@
       "Santa Cruz De La Palma"
     ],
     "group": "europe",
-    "lat": 28.626389,
-    "lon": -17.755556,
+    "lat": 28.683413,
+    "lon": -17.764232,
     "country": "ES"
   },
   {
@@ -3285,8 +3369,8 @@
       "Split"
     ],
     "group": "europe",
-    "lat": 43.5081323,
-    "lon": 16.4401935,
+    "lat": 43.508032,
+    "lon": 16.440209,
     "country": "HR"
   },
   {
@@ -3299,8 +3383,8 @@
       "Santa Cruz"
     ],
     "group": "americas",
-    "lat": -17.8145819,
-    "lon": -63.1560853,
+    "lat": -17.814482,
+    "lon": -63.156038,
     "country": "BO"
   },
   {
@@ -3313,8 +3397,8 @@
       "Sharm el Sheikh"
     ],
     "group": "africa",
-    "lat": 27.979357,
-    "lon": 34.385254,
+    "lat": 27.915908,
+    "lon": 34.330001,
     "country": "EG"
   },
   {
@@ -3327,8 +3411,8 @@
       "Santiago"
     ],
     "group": "americas",
-    "lat": 19.401829,
-    "lon": -70.60208,
+    "lat": 19.451622,
+    "lon": -70.697094,
     "country": "DO"
   },
   {
@@ -3341,8 +3425,8 @@
       "Stockholm"
     ],
     "group": "europe",
-    "lat": 59.3327881,
-    "lon": 18.0644881,
+    "lat": 59.332688,
+    "lon": 18.064573,
     "country": "SE"
   },
   {
@@ -3355,8 +3439,8 @@
       "Stuttgart"
     ],
     "group": "europe",
-    "lat": 48.7771056,
-    "lon": 9.1807688,
+    "lat": 48.777006,
+    "lon": 9.180702,
     "country": "DE"
   },
   {
@@ -3369,8 +3453,8 @@
       "Stavropol"
     ],
     "group": "europe",
-    "lat": 45.0454764,
-    "lon": 41.9683431,
+    "lat": 45.045576,
+    "lon": 41.968302,
     "country": "RU"
   },
   {
@@ -3383,8 +3467,8 @@
       "Sevilla"
     ],
     "group": "europe",
-    "lat": 37.38264,
-    "lon": -5.9962951,
+    "lat": 37.38274,
+    "lon": -5.996306,
     "country": "ES"
   },
   {
@@ -3397,9 +3481,23 @@
       "Yekaterinburg"
     ],
     "group": "europe",
-    "lat": 56.8430993,
-    "lon": 60.6454086,
+    "lat": 56.842999,
+    "lon": 60.645413,
     "country": "RU"
+  },
+  {
+    "code": "SXB",
+    "names": [
+      "Στρασβούργο",
+      "Straßburg",
+      "Strasbourg",
+      "Strasburgo",
+      "Strasbourg"
+    ],
+    "group": "europe",
+    "lat": 48.583048,
+    "lon": 7.74785,
+    "country": "FR"
   },
   {
     "code": "SYD",
@@ -3425,8 +3523,8 @@
       "Sanya"
     ],
     "group": "asia",
-    "lat": 18.252847,
-    "lon": 109.511909,
+    "lat": 18.252947,
+    "lon": 109.511886,
     "country": "CN"
   },
   {
@@ -3439,8 +3537,8 @@
       "Salzburg"
     ],
     "group": "europe",
-    "lat": 47.80949,
-    "lon": 13.05501,
+    "lat": 47.80939,
+    "lon": 13.054985,
     "country": "AT"
   },
   {
@@ -3453,8 +3551,8 @@
       "Shenzhen"
     ],
     "group": "asia",
-    "lat": 22.543099,
-    "lon": 114.057868,
+    "lat": 22.543199,
+    "lon": 114.057848,
     "country": "CN"
   },
   {
@@ -3467,8 +3565,8 @@
       "Tashkent"
     ],
     "group": "asia",
-    "lat": 41.2994958,
-    "lon": 69.2400734,
+    "lat": 41.299596,
+    "lon": 69.240022,
     "country": "UZ"
   },
   {
@@ -3481,8 +3579,8 @@
       "Tbilisi"
     ],
     "group": "europe",
-    "lat": 41.7151377,
-    "lon": 44.827096,
+    "lat": 41.715038,
+    "lon": 44.82707,
     "country": "GE"
   },
   {
@@ -3495,8 +3593,8 @@
       "Tenerife"
     ],
     "group": "europe",
-    "lat": 28.2915637,
-    "lon": -16.6291304,
+    "lat": 28.466741,
+    "lon": -16.249922,
     "country": "ES"
   },
   {
@@ -3509,8 +3607,8 @@
       "Podgorica"
     ],
     "group": "europe",
-    "lat": 42.4304196,
-    "lon": 19.2593642,
+    "lat": 42.43032,
+    "lon": 19.259417,
     "country": "ME"
   },
   {
@@ -3523,8 +3621,8 @@
       "Tirgu Mures"
     ],
     "group": "europe",
-    "lat": 46.5385862,
-    "lon": 24.5514392,
+    "lat": 46.538486,
+    "lon": 24.55151,
     "country": "RO"
   },
   {
@@ -3537,8 +3635,8 @@
       "Tirana"
     ],
     "group": "europe",
-    "lat": 41.3275459,
-    "lon": 19.8186982,
+    "lat": 41.327646,
+    "lon": 19.818652,
     "country": "AL"
   },
   {
@@ -3551,8 +3649,8 @@
       "Tyumen"
     ],
     "group": "europe",
-    "lat": 57.1553394,
-    "lon": 65.5618637,
+    "lat": 57.155439,
+    "lon": 65.561864,
     "country": "RU"
   },
   {
@@ -3565,8 +3663,8 @@
       "Antananarivo"
     ],
     "group": "africa",
-    "lat": -18.8791902,
-    "lon": 47.5079055,
+    "lat": -18.87929,
+    "lon": 47.507858,
     "country": "MG"
   },
   {
@@ -3579,8 +3677,8 @@
       "Tromso"
     ],
     "group": "europe",
-    "lat": 69.67983,
-    "lon": 18.907343,
+    "lat": 69.67993,
+    "lon": 18.907366,
     "country": "NO"
   },
   {
@@ -3593,8 +3691,8 @@
       "Taipei"
     ],
     "group": "asia",
-    "lat": 25.0329694,
-    "lon": 121.5654177,
+    "lat": 25.032869,
+    "lon": 121.56541,
     "country": "TW"
   },
   {
@@ -3607,8 +3705,8 @@
       "Tulum"
     ],
     "group": "americas",
-    "lat": 20.211944,
-    "lon": -87.465833,
+    "lat": 20.211844,
+    "lon": -87.465799,
     "country": "MX"
   },
   {
@@ -3621,8 +3719,8 @@
       "Trondheim"
     ],
     "group": "europe",
-    "lat": 63.4305149,
-    "lon": 10.3950528,
+    "lat": 63.430615,
+    "lon": 10.395119,
     "country": "NO"
   },
   {
@@ -3635,8 +3733,8 @@
       "Thiruvananthapuram"
     ],
     "group": "asia",
-    "lat": 8.5241391,
-    "lon": 76.9366376,
+    "lat": 8.524039,
+    "lon": 76.936636,
     "country": "IN"
   },
   {
@@ -3649,8 +3747,8 @@
       "Tunis"
     ],
     "group": "africa",
-    "lat": 36.8064948,
-    "lon": 10.1815316,
+    "lat": 36.806595,
+    "lon": 10.181566,
     "country": "TN"
   },
   {
@@ -3663,8 +3761,8 @@
       "Tuzla"
     ],
     "group": "europe",
-    "lat": 44.5374611,
-    "lon": 18.6734687,
+    "lat": 44.537561,
+    "lon": 18.67347,
     "country": "BA"
   },
   {
@@ -3677,8 +3775,8 @@
       "Ulaanbaatar"
     ],
     "group": "asia",
-    "lat": 47.8863988,
-    "lon": 106.9057439,
+    "lat": 47.886499,
+    "lon": 106.905794,
     "country": "MN"
   },
   {
@@ -3691,8 +3789,8 @@
       "Ufa"
     ],
     "group": "europe",
-    "lat": 54.7387621,
-    "lon": 55.9720554,
+    "lat": 54.738662,
+    "lon": 55.972002,
     "country": "RU"
   },
   {
@@ -3705,8 +3803,8 @@
       "Quito"
     ],
     "group": "americas",
-    "lat": -0.1806532,
-    "lon": -78.4678382,
+    "lat": -0.180553,
+    "lon": -78.467824,
     "country": "EC"
   },
   {
@@ -3719,8 +3817,8 @@
       "Ulyanovsk"
     ],
     "group": "europe",
-    "lat": 54.3214798,
-    "lon": 48.3856504,
+    "lat": 54.32158,
+    "lon": 48.385601,
     "country": "RU"
   },
   {
@@ -3733,8 +3831,8 @@
       "Ushuaia"
     ],
     "group": "americas",
-    "lat": -54.8019121,
-    "lon": -68.3029511,
+    "lat": -54.801812,
+    "lon": -68.302978,
     "country": "AR"
   },
   {
@@ -3747,8 +3845,8 @@
       "Koh Samui"
     ],
     "group": "asia",
-    "lat": 9.555315,
-    "lon": 100.0628,
+    "lat": 9.535769,
+    "lon": 99.935664,
     "country": "TH"
   },
   {
@@ -3761,9 +3859,23 @@
       "Pattaya"
     ],
     "group": "asia",
-    "lat": 12.9235557,
-    "lon": 100.8824551,
+    "lat": 12.923456,
+    "lon": 100.882506,
     "country": "TH"
+  },
+  {
+    "code": "UUD",
+    "names": [
+      "Ουλάν Ουντέ",
+      "Ulan Ude",
+      "Ulan Ude",
+      "Ulan Ude",
+      "Ulan-Ude"
+    ],
+    "group": "europe",
+    "lat": 51.83369,
+    "lon": 107.584066,
+    "country": "RU"
   },
   {
     "code": "UUS",
@@ -3775,8 +3887,8 @@
       "Yuzhno-Sakhalinsk"
     ],
     "group": "europe",
-    "lat": 46.9640949,
-    "lon": 142.7284716,
+    "lat": 46.964195,
+    "lon": 142.728523,
     "country": "RU"
   },
   {
@@ -3789,9 +3901,23 @@
       "Van"
     ],
     "group": "europe",
-    "lat": 38.5012085,
-    "lon": 43.3729793,
+    "lat": 38.501308,
+    "lon": 43.372938,
     "country": "TR"
+  },
+  {
+    "code": "VAR",
+    "names": [
+      "Βάρνα",
+      "Warna",
+      "Varna",
+      "Varna",
+      "Varna"
+    ],
+    "group": "europe",
+    "lat": 43.21395,
+    "lon": 27.914792,
+    "country": "BG"
   },
   {
     "code": "VAS",
@@ -3803,8 +3929,8 @@
       "Sivas"
     ],
     "group": "europe",
-    "lat": 39.750545,
-    "lon": 37.0150217,
+    "lat": 39.750445,
+    "lon": 37.015065,
     "country": "TR"
   },
   {
@@ -3817,8 +3943,8 @@
       "Venice"
     ],
     "group": "europe",
-    "lat": 45.4408474,
-    "lon": 12.3155151,
+    "lat": 45.440947,
+    "lon": 12.315491,
     "country": "IT"
   },
   {
@@ -3831,8 +3957,8 @@
       "Valencia"
     ],
     "group": "europe",
-    "lat": 39.4699075,
-    "lon": -0.3762881,
+    "lat": 39.469807,
+    "lon": -0.376277,
     "country": "ES"
   },
   {
@@ -3845,8 +3971,8 @@
       "Vilnius"
     ],
     "group": "europe",
-    "lat": 54.6871555,
-    "lon": 25.2796514,
+    "lat": 54.687256,
+    "lon": 25.279576,
     "country": "LT"
   },
   {
@@ -3859,8 +3985,8 @@
       "Volgograd"
     ],
     "group": "europe",
-    "lat": 48.708048,
-    "lon": 44.5133035,
+    "lat": 48.707948,
+    "lon": 44.513361,
     "country": "RU"
   },
   {
@@ -3873,8 +3999,8 @@
       "Sao Vicente"
     ],
     "group": "africa",
-    "lat": 16.8280067,
-    "lon": -24.9754175,
+    "lat": 16.828107,
+    "lon": -24.975406,
     "country": "CV"
   },
   {
@@ -3887,8 +4013,8 @@
       "Warsaw"
     ],
     "group": "europe",
-    "lat": 52.2296756,
-    "lon": 21.0122287,
+    "lat": 52.229776,
+    "lon": 21.012172,
     "country": "PL"
   },
   {
@@ -3901,8 +4027,8 @@
       "Wroclaw"
     ],
     "group": "europe",
-    "lat": 51.1078852,
-    "lon": 17.0385376,
+    "lat": 51.107785,
+    "lon": 17.038586,
     "country": "PL"
   },
   {
@@ -3915,8 +4041,8 @@
       "Yaounde"
     ],
     "group": "africa",
-    "lat": 3.8480325,
-    "lon": 11.5020752,
+    "lat": 3.847932,
+    "lon": 11.502107,
     "country": "CM"
   },
   {
@@ -3929,8 +4055,8 @@
       "Quebec"
     ],
     "group": "americas",
-    "lat": 46.8138783,
-    "lon": -71.2079809,
+    "lat": 46.813778,
+    "lon": -71.207929,
     "country": "CA"
   },
   {
@@ -3943,8 +4069,8 @@
       "Vancouver"
     ],
     "group": "americas",
-    "lat": 49.2827291,
-    "lon": -123.1207375,
+    "lat": 49.282829,
+    "lon": -123.120746,
     "country": "CA"
   },
   {
@@ -3957,8 +4083,8 @@
       "Calgary"
     ],
     "group": "americas",
-    "lat": 51.0447331,
-    "lon": -114.0718831,
+    "lat": 51.044833,
+    "lon": -114.071841,
     "country": "CA"
   },
   {
@@ -3971,8 +4097,8 @@
       "Zagreb"
     ],
     "group": "europe",
-    "lat": 45.8150108,
-    "lon": 15.9819189,
+    "lat": 45.815111,
+    "lon": 15.981986,
     "country": "HR"
   },
   {
@@ -3985,8 +4111,8 @@
       "Zanzibar"
     ],
     "group": "africa",
-    "lat": -6.165193,
-    "lon": 39.1989144,
+    "lat": -6.165093,
+    "lon": 39.198911,
     "country": "TZ"
   },
   {
@@ -3999,8 +4125,8 @@
       "Zakinthos"
     ],
     "group": "gr",
-    "lat": 37.755833,
-    "lon": 20.888332,
+    "lat": 37.782964,
+    "lon": 20.896125,
     "country": "GR"
   }
 ]

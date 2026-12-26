@@ -1,0 +1,94 @@
+{
+  "id": "20261226-skg-bts-20261230",
+  "written_on": "2026-12-26",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-BTS-20261230",
+    "origin": "SKG",
+    "destination": "BTS",
+    "airline": "Ryanair",
+    "depart": "2026-12-30",
+    "return_date": "2027-01-01",
+    "price_eur": 70,
+    "typical_eur": 108,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/SKG3012BTS01011?t=FR17986686001798671600000110SKGBTS17988027001798812600000105BTSSKG_5e6630dacbd55eb984eae9da1996238f_6125&search_date=25122026&expected_price_uuid=01a2af0a-57f7-8030-6385-058ec1a37c0e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eHedwuKVUkqh3GFIYJe_ug&expected_price_source=share&expected_price_currency=eur&expected_price=70&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Μπρατισλάβα με επιστροφή μόνο 70 €",
+      "summary": "Ταξίδι 2 νύχτες με την Ryanair, 30 Δεκ 2026 – 1 Ιαν 2027: 70 € αντί για τα συνηθισμένα 108 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Θεσσαλονίκη – Μπρατισλάβα με την Ryanair στα 70 €. Συνήθως η διαδρομή κοστίζει γύρω στα 108 €, άρα είναι 35% φθηνότερα.",
+        "Αναχώρηση την Τετάρτη 30 Δεκεμβρίου 2026 και επιστροφή την Παρασκευή 1 Ιανουαρίου 2027 – 2 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Bratislava retour für nur 70 €",
+      "summary": "2 Nächte unterwegs mit Ryanair, 30. Dez. 2026 – 1. Jan. 2027: 70 € statt der üblichen 108 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Thessaloniki nach Bratislava mit Ryanair für 70 € gefunden. Normalerweise kostet die Strecke rund 108 € – das sind 35 % weniger.",
+        "Hinflug am Mittwoch, 30. Dezember 2026, Rückflug am Freitag, 1. Januar 2027 – 2 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Bratislava aller-retour pour seulement 70 €",
+      "summary": "Un voyage de 2 nuits avec Ryanair, 30 déc. 2026 – 1 janv. 2027 : 70 € au lieu des 108 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Thessalonique – Bratislava avec Ryanair à 70 €. D’habitude, cette ligne coûte environ 108 € : c’est 35 % de moins.",
+        "Départ le mercredi 30 décembre 2026, retour le vendredi 1 janvier 2027 – 2 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Bratislava andata e ritorno a soli 70 €",
+      "summary": "Un viaggio di 2 notti con Ryanair, 30 dic 2026 – 1 gen 2027: 70 € invece dei soliti 108 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Salonicco – Bratislava con Ryanair a 70 €. Di solito la tratta costa circa 108 €: il 35% in meno.",
+        "Partenza mercoledì 30 dicembre 2026, ritorno venerdì 1 gennaio 2027 – 2 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki to Bratislava and back for just €70",
+      "summary": "2 nights away with Ryanair, 30 Dec 2026 – 1 Jan 2027: €70 instead of the usual €108.",
+      "paragraphs": [
+        "We found a round trip from Thessaloniki to Bratislava with Ryanair for €70. This route usually costs around €108, so that's 35% less.",
+        "You'd fly out on Wednesday 30 December 2026 and come back on Friday 1 January 2027 – 2 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    },
+    {
+      "code": "BTS",
+      "names": [
+        "Μπρατισλάβα",
+        "Bratislava",
+        "Bratislava",
+        "Bratislava",
+        "Bratislava"
+      ],
+      "group": "europe",
+      "lat": 48.148696,
+      "lon": 17.107676,
+      "country": "SK"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "20261226-zrh-rak-20270123",
+  "written_on": "2026-12-26",
+  "written_by": "template",
+  "fare": {
+    "id": "ZRH-RAK-20270123",
+    "origin": "ZRH",
+    "destination": "RAK",
+    "airline": "easyJet",
+    "depart": "2027-01-23",
+    "return_date": "2027-01-30",
+    "price_eur": 74,
+    "typical_eur": 230,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/ZRH2301RAK30011?t=U218007143001800723900000220ZRHRAK18013005001801316400000205RAKZRH_1c026880b3be0bfcd6f10e9abb43688f_6571&search_date=22122026&expected_price_uuid=01a29dc2-7dbe-8030-e3f8-731d3cb81f3f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=q-nlP1l2WMkToE6g_Q1aWw&expected_price_source=share&expected_price_currency=eur&expected_price=74&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Ζυρίχη – Μαρακές: 74 € με επιστροφή, 68% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 7 νύχτες με την easyJet, 23 – 30 Ιαν 2027: 74 € αντί για τα συνηθισμένα 230 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για χειμώνα, αυτή η τιμή αξίζει μια ματιά: Ζυρίχη – Μαρακές και πίσω με 74 €, ενώ συνήθως κοστίζει περίπου 230 €.",
+        "Αναχώρηση το Σάββατο 23 Ιανουαρίου 2027 και επιστροφή το Σάββατο 30 Ιανουαρίου 2027 – 7 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Zürich – Marrakesch: 74 € retour, 68 % unter dem üblichen Preis",
+      "summary": "7 Nächte unterwegs mit easyJet, 23. – 30. Jan. 2027: 74 € statt der üblichen 230 €.",
+      "paragraphs": [
+        "Falls Sie für den Winter eine Reise planen, lohnt sich ein Blick: Zürich – Marrakesch und zurück für 74 €, sonst kostet die Strecke etwa 230 €.",
+        "Hinflug am Samstag, 23. Januar 2027, Rückflug am Samstag, 30. Januar 2027 – 7 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Zurich – Marrakech : 74 € aller-retour, 68 % sous le prix habituel",
+      "summary": "Un voyage de 7 nuits avec easyJet, 23 – 30 janv. 2027 : 74 € au lieu des 230 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir cet hiver, ce prix mérite un coup d’œil : Zurich – Marrakech aller-retour pour 74 €, alors que la ligne coûte d’habitude environ 230 €.",
+        "Départ le samedi 23 janvier 2027, retour le samedi 30 janvier 2027 – 7 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Zurigo – Marrakech: 74 € andata e ritorno, il 68% sotto il solito prezzo",
+      "summary": "Un viaggio di 7 notti con easyJet, 23 – 30 gen 2027: 74 € invece dei soliti 230 €.",
+      "paragraphs": [
+        "Se pensavi di partire quest’inverno, questo prezzo merita un’occhiata: Zurigo – Marrakech andata e ritorno a 74 €, mentre di solito la tratta costa circa 230 €.",
+        "Partenza sabato 23 gennaio 2027, ritorno sabato 30 gennaio 2027 – 7 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Zurich – Marrakesh: €74 return, 68% under the usual price",
+      "summary": "7 nights away with easyJet, 23 – 30 Jan 2027: €74 instead of the usual €230.",
+      "paragraphs": [
+        "If you've been thinking about a trip this winter, this one is worth a look: Zurich to Marrakesh and back for €74, when the route usually costs about €230.",
+        "You'd fly out on Saturday 23 January 2027 and come back on Saturday 30 January 2027 – 7 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ZRH",
+      "names": [
+        "Ζυρίχη",
+        "Zürich",
+        "Zurich",
+        "Zurigo",
+        "Zurich"
+      ],
+      "group": "ch",
+      "lat": 47.46,
+      "lon": 8.55,
+      "country": "CH"
+    },
+    {
+      "code": "RAK",
+      "names": [
+        "Μαρακές",
+        "Marrakesch",
+        "Marrakech",
+        "Marrakech",
+        "Marrakesh"
+      ],
+      "group": "africa",
+      "lat": 31.61,
+      "lon": -8.04,
+      "country": "MA"
+    }
+  ]
+}
