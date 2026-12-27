@@ -1,0 +1,94 @@
+{
+  "id": "20261227-ath-pfo-20270116",
+  "written_on": "2026-12-27",
+  "written_by": "template",
+  "fare": {
+    "id": "ATH-PFO-20270116",
+    "origin": "ATH",
+    "destination": "PFO",
+    "airline": "Ryanair",
+    "depart": "2027-01-16",
+    "return_date": "2027-01-18",
+    "price_eur": 53,
+    "typical_eur": 119,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/ATH1601PFO18011?t=FR18001116001800117300000095ATHPFO18002595001800265800000105PFOATH_b0928c48c0a58c9d38af49e2864ae208_4645&search_date=25122026&expected_price_uuid=01a2acc1-87d1-8030-6415-728ea9a35ad7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EW-99QRt3wUvfI-pdtIYNw&expected_price_source=share&expected_price_currency=eur&expected_price=53&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Αθήνα – Πάφος με επιστροφή μόνο 53 €",
+      "summary": "Ένα μεγάλο Σαββατοκύριακο με την Ryanair, 16 – 18 Ιαν 2027: 53 € αντί για τα συνηθισμένα 119 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Αθήνα – Πάφος με την Ryanair στα 53 €. Συνήθως η διαδρομή κοστίζει γύρω στα 119 €, άρα είναι 55% φθηνότερα.",
+        "Αναχώρηση το Σάββατο 16 Ιανουαρίου 2027 και επιστροφή την Δευτέρα 18 Ιανουαρίου 2027 – 2 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Athen – Paphos retour für nur 53 €",
+      "summary": "Ein verlängertes Wochenende mit Ryanair, 16. – 18. Jan. 2027: 53 € statt der üblichen 119 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Athen nach Paphos mit Ryanair für 53 € gefunden. Normalerweise kostet die Strecke rund 119 € – das sind 55 % weniger.",
+        "Hinflug am Samstag, 16. Januar 2027, Rückflug am Montag, 18. Januar 2027 – 2 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Athènes – Paphos aller-retour pour seulement 53 €",
+      "summary": "Un week-end prolongé avec Ryanair, 16 – 18 janv. 2027 : 53 € au lieu des 119 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Athènes – Paphos avec Ryanair à 53 €. D’habitude, cette ligne coûte environ 119 € : c’est 55 % de moins.",
+        "Départ le samedi 16 janvier 2027, retour le lundi 18 janvier 2027 – 2 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Atene – Pafo andata e ritorno a soli 53 €",
+      "summary": "Un weekend lungo con Ryanair, 16 – 18 gen 2027: 53 € invece dei soliti 119 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Atene – Pafo con Ryanair a 53 €. Di solito la tratta costa circa 119 €: il 55% in meno.",
+        "Partenza sabato 16 gennaio 2027, ritorno lunedì 18 gennaio 2027 – 2 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Athens to Paphos and back for just €53",
+      "summary": "A long weekend with Ryanair, 16 – 18 Jan 2027: €53 instead of the usual €119.",
+      "paragraphs": [
+        "We found a round trip from Athens to Paphos with Ryanair for €53. This route usually costs around €119, so that's 55% less.",
+        "You'd fly out on Saturday 16 January 2027 and come back on Monday 18 January 2027 – 2 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ATH",
+      "names": [
+        "Αθήνα",
+        "Athen",
+        "Athènes",
+        "Atene",
+        "Athens"
+      ],
+      "group": "gr",
+      "lat": 37.94,
+      "lon": 23.94,
+      "country": "GR"
+    },
+    {
+      "code": "PFO",
+      "names": [
+        "Πάφος",
+        "Paphos",
+        "Paphos",
+        "Pafo",
+        "Paphos"
+      ],
+      "group": "europe",
+      "lat": 34.776183,
+      "lon": 32.426409,
+      "country": "CY"
+    }
+  ]
+}

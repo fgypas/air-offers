@@ -1,0 +1,94 @@
+{
+  "id": "20261227-skg-bud-20270109",
+  "written_on": "2026-12-27",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-BUD-20270109",
+    "origin": "SKG",
+    "destination": "BUD",
+    "airline": "Wizz Air",
+    "depart": "2027-01-09",
+    "return_date": "2027-01-16",
+    "price_eur": 43,
+    "typical_eur": 70,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/SKG0901BUD16011?t=W617995353001799537700000100SKGBUD18000810001800090600000100BUDSKG_da87fb95d3385325168b12ad8fc33681_3766&search_date=26122026&expected_price_uuid=01a2b3bd-442d-8030-af41-2a77bea5d006&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hXoePu-23LSgVH1dUE3pzw&expected_price_source=share&expected_price_currency=eur&expected_price=43&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Βουδαπέστη με επιστροφή μόνο 43 €",
+      "summary": "Ταξίδι 7 νύχτες με την Wizz Air, 9 – 16 Ιαν 2027: 43 € αντί για τα συνηθισμένα 70 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Θεσσαλονίκη – Βουδαπέστη με την Wizz Air στα 43 €. Συνήθως η διαδρομή κοστίζει γύρω στα 70 €, άρα είναι 39% φθηνότερα.",
+        "Αναχώρηση το Σάββατο 9 Ιανουαρίου 2027 και επιστροφή το Σάββατο 16 Ιανουαρίου 2027 – 7 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Buda retour für nur 43 €",
+      "summary": "7 Nächte unterwegs mit Wizz Air, 9. – 16. Jan. 2027: 43 € statt der üblichen 70 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Thessaloniki nach Buda mit Wizz Air für 43 € gefunden. Normalerweise kostet die Strecke rund 70 € – das sind 39 % weniger.",
+        "Hinflug am Samstag, 9. Januar 2027, Rückflug am Samstag, 16. Januar 2027 – 7 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Buda aller-retour pour seulement 43 €",
+      "summary": "Un voyage de 7 nuits avec Wizz Air, 9 – 16 janv. 2027 : 43 € au lieu des 70 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Thessalonique – Buda avec Wizz Air à 43 €. D’habitude, cette ligne coûte environ 70 € : c’est 39 % de moins.",
+        "Départ le samedi 9 janvier 2027, retour le samedi 16 janvier 2027 – 7 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Buda andata e ritorno a soli 43 €",
+      "summary": "Un viaggio di 7 notti con Wizz Air, 9 – 16 gen 2027: 43 € invece dei soliti 70 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Salonicco – Buda con Wizz Air a 43 €. Di solito la tratta costa circa 70 €: il 39% in meno.",
+        "Partenza sabato 9 gennaio 2027, ritorno sabato 16 gennaio 2027 – 7 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki to Budapest and back for just €43",
+      "summary": "7 nights away with Wizz Air, 9 – 16 Jan 2027: €43 instead of the usual €70.",
+      "paragraphs": [
+        "We found a round trip from Thessaloniki to Budapest with Wizz Air for €43. This route usually costs around €70, so that's 39% less.",
+        "You'd fly out on Saturday 9 January 2027 and come back on Saturday 16 January 2027 – 7 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    },
+    {
+      "code": "BUD",
+      "names": [
+        "Βουδαπέστη",
+        "Buda",
+        "Buda",
+        "Buda",
+        "Budapest"
+      ],
+      "group": "europe",
+      "lat": 47.498506,
+      "lon": 19.040742,
+      "country": "HU"
+    }
+  ]
+}

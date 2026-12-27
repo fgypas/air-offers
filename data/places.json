@@ -448,6 +448,20 @@
     "country": "US"
   },
   {
+    "code": "BPN",
+    "names": [
+      "Μπαλικπαπάν",
+      "Balikpapan",
+      "Balikpapan",
+      "Balikpapan",
+      "Balikpapan"
+    ],
+    "group": "asia",
+    "lat": -1.238027,
+    "lon": 116.85287,
+    "country": "ID"
+  },
+  {
     "code": "BRE",
     "names": [
       "Βρέμη",
@@ -602,6 +616,20 @@
     "country": "GE"
   },
   {
+    "code": "BVC",
+    "names": [
+      "Boa Vista",
+      "Boa Vista",
+      "Boa Vista",
+      "Boa Vista",
+      "Boa Vista"
+    ],
+    "group": "africa",
+    "lat": 16.083232,
+    "lon": -22.833365,
+    "country": "CV"
+  },
+  {
     "code": "CAN",
     "names": [
       "Κουανγκτσόου",
@@ -628,6 +656,20 @@
     "lat": 10.316768,
     "lon": 123.890798,
     "country": "PH"
+  },
+  {
+    "code": "CEK",
+    "names": [
+      "Τσελιάμπινσκ",
+      "Tscheljabinsk",
+      "Tcheliabinsk",
+      "Čeljabinsk",
+      "Chelyabinsk"
+    ],
+    "group": "europe",
+    "lat": 55.164342,
+    "lon": 61.436766,
+    "country": "RU"
   },
   {
     "code": "CGN",
@@ -737,8 +779,8 @@
       "Chiang Mai"
     ],
     "group": "asia",
-    "lat": 18.7952876,
-    "lon": 98.9620002,
+    "lat": 18.795188,
+    "lon": 98.961993,
     "country": "TH"
   },
   {
@@ -938,6 +980,20 @@
     "country": "US"
   },
   {
+    "code": "DJE",
+    "names": [
+      "Τζέρμπα",
+      "Djerba",
+      "Djerba",
+      "Djerba",
+      "Djerba"
+    ],
+    "group": "africa",
+    "lat": 33.866569,
+    "lon": 10.850016,
+    "country": "TN"
+  },
+  {
     "code": "DJG",
     "names": [
       "Ντζανέτ",
@@ -1048,6 +1104,20 @@
     "lat": 38.559672,
     "lon": 68.787021,
     "country": "TJ"
+  },
+  {
+    "code": "DZA",
+    "names": [
+      "Μαμουτζού",
+      "Mamoudzou",
+      "Mamoudzou",
+      "Mamoudzou",
+      "Mamoudzou"
+    ],
+    "group": "africa",
+    "lat": -12.781049,
+    "lon": 45.227829,
+    "country": "YT"
   },
   {
     "code": "EBB",
@@ -1358,6 +1428,20 @@
     "country": "TR"
   },
   {
+    "code": "GOA",
+    "names": [
+      "Γένοβα",
+      "Genua",
+      "Gênes",
+      "Genova",
+      "Genoa"
+    ],
+    "group": "europe",
+    "lat": 44.40555,
+    "lon": 8.946322,
+    "country": "IT"
+  },
+  {
     "code": "GOI",
     "names": [
       "Γκόα",
@@ -1367,8 +1451,8 @@
       "Goa"
     ],
     "group": "asia",
-    "lat": 15.2993265,
-    "lon": 74.123996,
+    "lat": 15.299226,
+    "lon": 74.124022,
     "country": "IN"
   },
   {
@@ -1689,8 +1773,8 @@
       "Jakarta"
     ],
     "group": "asia",
-    "lat": -6.211544,
-    "lon": 106.845172,
+    "lat": -6.211644,
+    "lon": 106.845182,
     "country": "ID"
   },
   {
@@ -1750,6 +1834,20 @@
     "country": "TH"
   },
   {
+    "code": "KEJ",
+    "names": [
+      "Κέμεροβο",
+      "Kemerowo",
+      "Kemerovo",
+      "Kemerovo",
+      "Kemerovo"
+    ],
+    "group": "europe",
+    "lat": 55.344923,
+    "lon": 86.062342,
+    "country": "RU"
+  },
+  {
     "code": "KGD",
     "names": [
       "Καλίνινγκραντ",
@@ -1790,6 +1888,20 @@
     "lat": 24.860634,
     "lon": 67.001153,
     "country": "PK"
+  },
+  {
+    "code": "KHV",
+    "names": [
+      "Χαμπάροφσκ",
+      "Chabarowsk",
+      "Khabarovsk",
+      "Habarovsk",
+      "Khabarovsk"
+    ],
+    "group": "europe",
+    "lat": 48.481543,
+    "lon": 135.072,
+    "country": "RU"
   },
   {
     "code": "KJA",
@@ -2422,6 +2534,20 @@
     "country": "FR"
   },
   {
+    "code": "MQM",
+    "names": [
+      "Μαρντίν",
+      "Mardin",
+      "Mardin",
+      "Mardin",
+      "Mardin"
+    ],
+    "group": "europe",
+    "lat": 37.312803,
+    "lon": 40.73398,
+    "country": "TR"
+  },
+  {
     "code": "MRS",
     "names": [
       "Μασσαλία",
@@ -2492,6 +2618,20 @@
     "country": "DE"
   },
   {
+    "code": "MVD",
+    "names": [
+      "Μοντεβιδέο",
+      "Montevideo",
+      "Montevideo",
+      "Montevideo",
+      "Montevideo"
+    ],
+    "group": "americas",
+    "lat": -34.901013,
+    "lon": -56.164527,
+    "country": "UY"
+  },
+  {
     "code": "NAP",
     "names": [
       "Νάπολη",
@@ -2560,6 +2700,20 @@
     "lat": 51.147322,
     "lon": 71.422215,
     "country": "KZ"
+  },
+  {
+    "code": "NUE",
+    "names": [
+      "Νυρεμβέργη",
+      "Nürnberg",
+      "Nuremberg",
+      "Norimberga",
+      "Nuremberg"
+    ],
+    "group": "europe",
+    "lat": 49.45042,
+    "lon": 11.080421,
+    "country": "DE"
   },
   {
     "code": "OGZ",
@@ -2769,6 +2923,20 @@
     "group": "europe",
     "lat": 61.778062,
     "lon": 34.363963,
+    "country": "RU"
+  },
+  {
+    "code": "PEZ",
+    "names": [
+      "Πένζα",
+      "Pensa",
+      "Penza",
+      "Penza",
+      "Penza"
+    ],
+    "group": "europe",
+    "lat": 53.22739,
+    "lon": 44.999992,
     "country": "RU"
   },
   {
@@ -3122,6 +3290,20 @@
     "country": "CL"
   },
   {
+    "code": "SCQ",
+    "names": [
+      "Σαντιάγο δε Κομποστέλα",
+      "Santiago de Compostela",
+      "St Jacques de Compostelle",
+      "Santiago di Compostela",
+      "Santiago De Compostela"
+    ],
+    "group": "europe",
+    "lat": 42.878313,
+    "lon": -8.544824,
+    "country": "ES"
+  },
+  {
     "code": "SDQ",
     "names": [
       "Σάντο Ντομίγκο",
@@ -3374,6 +3556,20 @@
     "country": "ES"
   },
   {
+    "code": "SPK",
+    "names": [
+      "Σαππόρο",
+      "Sapporo",
+      "Sapporo",
+      "Sapporo",
+      "Sapporo"
+    ],
+    "group": "asia",
+    "lat": 43.062196,
+    "lon": 141.354325,
+    "country": "JP"
+  },
+  {
     "code": "SPU",
     "names": [
       "Σπλιτ",
@@ -3400,6 +3596,20 @@
     "lat": -17.814482,
     "lon": -63.156038,
     "country": "BO"
+  },
+  {
+    "code": "SSA",
+    "names": [
+      "Σαλβαδόρ",
+      "Salvador",
+      "Salvador",
+      "Salvador",
+      "Salvador"
+    ],
+    "group": "americas",
+    "lat": -12.977649,
+    "lon": -38.501595,
+    "country": "BR"
   },
   {
     "code": "SSH",
@@ -3470,6 +3680,20 @@
     "lat": 45.045576,
     "lon": 41.968302,
     "country": "RU"
+  },
+  {
+    "code": "SUF",
+    "names": [
+      "Λαμετσία Τέρμε",
+      "Lamezia Terme",
+      "Lamezia Terme",
+      "Lamezia Terme",
+      "Lamezia Terme"
+    ],
+    "group": "europe",
+    "lat": 38.962812,
+    "lon": 16.309211,
+    "country": "IT"
   },
   {
     "code": "SVQ",
@@ -3696,6 +3920,20 @@
     "country": "NO"
   },
   {
+    "code": "TPA",
+    "names": [
+      "Tampa",
+      "Tampa",
+      "Tampa",
+      "Tampa",
+      "Tampa"
+    ],
+    "group": "americas",
+    "lat": 27.949536,
+    "lon": -82.46511,
+    "country": "US"
+  },
+  {
     "code": "TPE",
     "names": [
       "Ταϊπέι",
@@ -3736,6 +3974,20 @@
     "lat": 63.430615,
     "lon": 10.395119,
     "country": "NO"
+  },
+  {
+    "code": "TRS",
+    "names": [
+      "Τεργέστη",
+      "Triest",
+      "Trieste",
+      "Trieste",
+      "Trieste"
+    ],
+    "group": "europe",
+    "lat": 45.649626,
+    "lon": 13.776864,
+    "country": "IT"
   },
   {
     "code": "TRV",

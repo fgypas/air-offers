@@ -1,0 +1,94 @@
+{
+  "id": "20261227-gva-mad-20270127",
+  "written_on": "2026-12-27",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-MAD-20270127",
+    "origin": "GVA",
+    "destination": "MAD",
+    "airline": "easyJet",
+    "depart": "2027-01-27",
+    "return_date": "2027-01-29",
+    "price_eur": 98,
+    "typical_eur": 186,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/GVA2701MAD29011?t=W418010425001801074600000535GVALINMXPMAD18012549001801261800000115MADGVA_a6fc435132fc488c83eea42b74cbf956_8622&search_date=27122026&expected_price_uuid=01a2b6cd-66ca-8031-67a5-a8b0c3840513&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y2OeyElEcRQ5ObWulgRchw&expected_price_source=share&expected_price_currency=eur&expected_price=98&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Γενεύη – Μαδρίτη: 98 € με επιστροφή, 47% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 2 νύχτες με την easyJet, 27 – 29 Ιαν 2027: 98 € αντί για τα συνηθισμένα 186 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για χειμώνα, αυτή η τιμή αξίζει μια ματιά: Γενεύη – Μαδρίτη και πίσω με 98 €, ενώ συνήθως κοστίζει περίπου 186 €.",
+        "Αναχώρηση την Τετάρτη 27 Ιανουαρίου 2027 και επιστροφή την Παρασκευή 29 Ιανουαρίου 2027 – 2 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Genf – Madrid: 98 € retour, 47 % unter dem üblichen Preis",
+      "summary": "2 Nächte unterwegs mit easyJet, 27. – 29. Jan. 2027: 98 € statt der üblichen 186 €.",
+      "paragraphs": [
+        "Falls Sie für den Winter eine Reise planen, lohnt sich ein Blick: Genf – Madrid und zurück für 98 €, sonst kostet die Strecke etwa 186 €.",
+        "Hinflug am Mittwoch, 27. Januar 2027, Rückflug am Freitag, 29. Januar 2027 – 2 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Genève – Madrid : 98 € aller-retour, 47 % sous le prix habituel",
+      "summary": "Un voyage de 2 nuits avec easyJet, 27 – 29 janv. 2027 : 98 € au lieu des 186 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir cet hiver, ce prix mérite un coup d’œil : Genève – Madrid aller-retour pour 98 €, alors que la ligne coûte d’habitude environ 186 €.",
+        "Départ le mercredi 27 janvier 2027, retour le vendredi 29 janvier 2027 – 2 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Ginevra – Madrid: 98 € andata e ritorno, il 47% sotto il solito prezzo",
+      "summary": "Un viaggio di 2 notti con easyJet, 27 – 29 gen 2027: 98 € invece dei soliti 186 €.",
+      "paragraphs": [
+        "Se pensavi di partire quest’inverno, questo prezzo merita un’occhiata: Ginevra – Madrid andata e ritorno a 98 €, mentre di solito la tratta costa circa 186 €.",
+        "Partenza mercoledì 27 gennaio 2027, ritorno venerdì 29 gennaio 2027 – 2 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Geneva – Madrid: €98 return, 47% under the usual price",
+      "summary": "2 nights away with easyJet, 27 – 29 Jan 2027: €98 instead of the usual €186.",
+      "paragraphs": [
+        "If you've been thinking about a trip this winter, this one is worth a look: Geneva to Madrid and back for €98, when the route usually costs about €186.",
+        "You'd fly out on Wednesday 27 January 2027 and come back on Friday 29 January 2027 – 2 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "MAD",
+      "names": [
+        "Μαδρίτη",
+        "Madrid",
+        "Madrid",
+        "Madrid",
+        "Madrid"
+      ],
+      "group": "europe",
+      "lat": 40.49,
+      "lon": -3.57,
+      "country": "ES"
+    }
+  ]
+}

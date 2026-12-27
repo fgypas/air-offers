@@ -1,0 +1,94 @@
+{
+  "id": "20261227-her-lhr-20270401",
+  "written_on": "2026-12-27",
+  "written_by": "template",
+  "fare": {
+    "id": "HER-LHR-20270401",
+    "origin": "HER",
+    "destination": "LHR",
+    "airline": "easyJet",
+    "depart": "2027-04-01",
+    "return_date": "2027-04-04",
+    "price_eur": 91,
+    "typical_eur": 139,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/HER0104LON04041?t=U218065877001806595200000245HERLGW18068229001806843900000230LGWHER_fca868dfdd3d822c46aa3b519faf0523_8011&search_date=26122026&expected_price_uuid=01a2b358-ba41-8031-2f7a-503cd1a07904&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ixP7EELRabrETsYG2uGrZQ&expected_price_source=share&expected_price_currency=eur&expected_price=91&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Φθηνές πτήσεις Ηράκλειο – Λονδίνο από 91 €",
+      "summary": "Ένα μεγάλο Σαββατοκύριακο με την easyJet, 1 – 4 Απρ 2027: 91 € αντί για τα συνηθισμένα 139 €.",
+      "paragraphs": [
+        "Η διαδρομή Ηράκλειο – Λονδίνο κοστίζει συνήθως γύρω στα 139 €. Αυτή τη στιγμή η easyJet έχει εισιτήριο με επιστροφή στα 91 € – 35% λιγότερο.",
+        "Αναχώρηση την Πέμπτη 1 Απριλίου 2027 και επιστροφή την Κυριακή 4 Απριλίου 2027 – 3 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Günstig von Heraklion nach London: ab 91 €",
+      "summary": "Ein verlängertes Wochenende mit easyJet, 1. – 4. Apr. 2027: 91 € statt der üblichen 139 €.",
+      "paragraphs": [
+        "Die Strecke Heraklion – London kostet meist um die 139 €. Gerade bietet easyJet einen Hin- und Rückflug für 91 € an – 35 % günstiger.",
+        "Hinflug am Donnerstag, 1. April 2027, Rückflug am Sonntag, 4. April 2027 – 3 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Vols pas chers Héraklion – Londres dès 91 €",
+      "summary": "Un week-end prolongé avec easyJet, 1 – 4 avr. 2027 : 91 € au lieu des 139 € habituels.",
+      "paragraphs": [
+        "La ligne Héraklion – Londres coûte généralement autour de 139 €. En ce moment, easyJet propose un aller-retour à 91 €, soit 35 % de moins.",
+        "Départ le jeudi 1 avril 2027, retour le dimanche 4 avril 2027 – 3 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Voli economici Heraklion – Londra da 91 €",
+      "summary": "Un weekend lungo con easyJet, 1 – 4 apr 2027: 91 € invece dei soliti 139 €.",
+      "paragraphs": [
+        "La tratta Heraklion – Londra costa in genere intorno ai 139 €. In questo momento easyJet offre un volo di andata e ritorno a 91 €, il 35% in meno.",
+        "Partenza giovedì 1 aprile 2027, ritorno domenica 4 aprile 2027 – 3 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Cheap flights from Heraklion to London from €91",
+      "summary": "A long weekend with easyJet, 1 – 4 Apr 2027: €91 instead of the usual €139.",
+      "paragraphs": [
+        "Flights between Heraklion and London usually cost around €139. Right now easyJet has a round trip for €91 – 35% less.",
+        "You'd fly out on Thursday 1 April 2027 and come back on Sunday 4 April 2027 – 3 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "HER",
+      "names": [
+        "Ηράκλειο",
+        "Heraklion",
+        "Héraklion",
+        "Heraklion",
+        "Heraklion"
+      ],
+      "group": "gr",
+      "lat": 35.34,
+      "lon": 25.18,
+      "country": "GR"
+    },
+    {
+      "code": "LHR",
+      "names": [
+        "Λονδίνο",
+        "London",
+        "Londres",
+        "Londra",
+        "London"
+      ],
+      "group": "europe",
+      "lat": 51.47,
+      "lon": -0.45,
+      "country": "GB"
+    }
+  ]
+}

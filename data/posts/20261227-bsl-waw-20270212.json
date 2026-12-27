@@ -1,0 +1,94 @@
+{
+  "id": "20261227-bsl-waw-20270212",
+  "written_on": "2026-12-27",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-WAW-20270212",
+    "origin": "BSL",
+    "destination": "WAW",
+    "airline": "Wizz Air",
+    "depart": "2027-02-12",
+    "return_date": "2027-02-14",
+    "price_eur": 46,
+    "typical_eur": 109,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/BSL1202WAW14021?t=W618024201001802427000000115BSLWMI18025836001802590800000120WMIBSL_b91e5bf7b0605ccba89e11171eaf46fd_4050&search_date=27122026&expected_price_uuid=01a2b6c8-593b-8030-eceb-7575912ddaf9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ncHtetAylGKg2ouciaMX2g&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=46&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Βαρσοβία: 46 € με επιστροφή, 58% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ένα μεγάλο Σαββατοκύριακο με την Wizz Air, 12 – 14 Φεβ 2027: 46 € αντί για τα συνηθισμένα 109 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για χειμώνα, αυτή η τιμή αξίζει μια ματιά: Βασιλεία – Βαρσοβία και πίσω με 46 €, ενώ συνήθως κοστίζει περίπου 109 €.",
+        "Αναχώρηση την Παρασκευή 12 Φεβρουαρίου 2027 και επιστροφή την Κυριακή 14 Φεβρουαρίου 2027 – 2 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Basel – Warschau: 46 € retour, 58 % unter dem üblichen Preis",
+      "summary": "Ein verlängertes Wochenende mit Wizz Air, 12. – 14. Feb. 2027: 46 € statt der üblichen 109 €.",
+      "paragraphs": [
+        "Falls Sie für den Winter eine Reise planen, lohnt sich ein Blick: Basel – Warschau und zurück für 46 €, sonst kostet die Strecke etwa 109 €.",
+        "Hinflug am Freitag, 12. Februar 2027, Rückflug am Sonntag, 14. Februar 2027 – 2 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Varsovie : 46 € aller-retour, 58 % sous le prix habituel",
+      "summary": "Un week-end prolongé avec Wizz Air, 12 – 14 févr. 2027 : 46 € au lieu des 109 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir cet hiver, ce prix mérite un coup d’œil : Bâle – Varsovie aller-retour pour 46 €, alors que la ligne coûte d’habitude environ 109 €.",
+        "Départ le vendredi 12 février 2027, retour le dimanche 14 février 2027 – 2 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Varsavia: 46 € andata e ritorno, il 58% sotto il solito prezzo",
+      "summary": "Un weekend lungo con Wizz Air, 12 – 14 feb 2027: 46 € invece dei soliti 109 €.",
+      "paragraphs": [
+        "Se pensavi di partire quest’inverno, questo prezzo merita un’occhiata: Basilea – Varsavia andata e ritorno a 46 €, mentre di solito la tratta costa circa 109 €.",
+        "Partenza venerdì 12 febbraio 2027, ritorno domenica 14 febbraio 2027 – 2 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Basel – Warsaw: €46 return, 58% under the usual price",
+      "summary": "A long weekend with Wizz Air, 12 – 14 Feb 2027: €46 instead of the usual €109.",
+      "paragraphs": [
+        "If you've been thinking about a trip this winter, this one is worth a look: Basel to Warsaw and back for €46, when the route usually costs about €109.",
+        "You'd fly out on Friday 12 February 2027 and come back on Sunday 14 February 2027 – 2 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "WAW",
+      "names": [
+        "Βαρσοβία",
+        "Warschau",
+        "Varsovie",
+        "Varsavia",
+        "Warsaw"
+      ],
+      "group": "europe",
+      "lat": 52.229776,
+      "lon": 21.012172,
+      "country": "PL"
+    }
+  ]
+}
