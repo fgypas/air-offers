@@ -1,0 +1,94 @@
+{
+  "id": "20261228-ams-rho-20270508",
+  "written_on": "2026-12-28",
+  "written_by": "template",
+  "fare": {
+    "id": "AMS-RHO-20270508",
+    "origin": "AMS",
+    "destination": "RHO",
+    "airline": "easyJet",
+    "depart": "2027-05-08",
+    "return_date": "2027-05-13",
+    "price_eur": 172,
+    "typical_eur": 288,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/AMS0805RHO13051?t=HV18097827001809799800000225AMSRHO18102360001810246800000240RHOAMS_a62c18d2a8fa991ea9e6e516d1697146_15099&search_date=27122026&expected_price_uuid=01a2b938-7f2c-8040-2c0d-0c32a8fd93aa&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Gm1_M5rW5nWDH-sKMU5v-Q&expected_price_source=share&expected_price_currency=eur&expected_price=172&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Άμστερνταμ – Ρόδος με επιστροφή μόνο 172 €",
+      "summary": "Ταξίδι 5 νύχτες με την easyJet, 8 – 13 Μαΐ 2027: 172 € αντί για τα συνηθισμένα 288 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Άμστερνταμ – Ρόδος με την easyJet στα 172 €. Συνήθως η διαδρομή κοστίζει γύρω στα 288 €, άρα είναι 40% φθηνότερα.",
+        "Αναχώρηση το Σάββατο 8 Μαΐου 2027 και επιστροφή την Πέμπτη 13 Μαΐου 2027 – 5 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Amsterdam – Rhodos retour für nur 172 €",
+      "summary": "5 Nächte unterwegs mit easyJet, 8. – 13. Mai 2027: 172 € statt der üblichen 288 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Amsterdam nach Rhodos mit easyJet für 172 € gefunden. Normalerweise kostet die Strecke rund 288 € – das sind 40 % weniger.",
+        "Hinflug am Samstag, 8. Mai 2027, Rückflug am Donnerstag, 13. Mai 2027 – 5 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Amsterdam – Rhodes aller-retour pour seulement 172 €",
+      "summary": "Un voyage de 5 nuits avec easyJet, 8 – 13 mai 2027 : 172 € au lieu des 288 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Amsterdam – Rhodes avec easyJet à 172 €. D’habitude, cette ligne coûte environ 288 € : c’est 40 % de moins.",
+        "Départ le samedi 8 mai 2027, retour le jeudi 13 mai 2027 – 5 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Amsterdam – Rodi andata e ritorno a soli 172 €",
+      "summary": "Un viaggio di 5 notti con easyJet, 8 – 13 mag 2027: 172 € invece dei soliti 288 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Amsterdam – Rodi con easyJet a 172 €. Di solito la tratta costa circa 288 €: il 40% in meno.",
+        "Partenza sabato 8 maggio 2027, ritorno giovedì 13 maggio 2027 – 5 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Amsterdam to Rhodes and back for just €172",
+      "summary": "5 nights away with easyJet, 8 – 13 May 2027: €172 instead of the usual €288.",
+      "paragraphs": [
+        "We found a round trip from Amsterdam to Rhodes with easyJet for €172. This route usually costs around €288, so that's 40% less.",
+        "You'd fly out on Saturday 8 May 2027 and come back on Thursday 13 May 2027 – 5 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "AMS",
+      "names": [
+        "Άμστερνταμ",
+        "Amsterdam",
+        "Amsterdam",
+        "Amsterdam",
+        "Amsterdam"
+      ],
+      "group": "europe",
+      "lat": 52.31,
+      "lon": 4.76,
+      "country": "NL"
+    },
+    {
+      "code": "RHO",
+      "names": [
+        "Ρόδος",
+        "Rhodos",
+        "Rhodes",
+        "Rodi",
+        "Rhodes"
+      ],
+      "group": "gr",
+      "lat": 36.41,
+      "lon": 28.09,
+      "country": "GR"
+    }
+  ]
+}

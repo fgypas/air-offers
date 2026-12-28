@@ -1,0 +1,94 @@
+{
+  "id": "20261228-mxp-skg-20270125",
+  "written_on": "2026-12-28",
+  "written_by": "template",
+  "fare": {
+    "id": "MXP-SKG-20270125",
+    "origin": "MXP",
+    "destination": "SKG",
+    "airline": "MW",
+    "depart": "2027-01-25",
+    "return_date": "2027-01-30",
+    "price_eur": 68,
+    "typical_eur": 161,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/MIL2501SKG30011?t=FR18008697001800880800000125BGYSKG18013086001801312800000130SKGBGY_1a2e7c14b1453d139598d84cce572ca1_5983&search_date=26122026&expected_price_uuid=01a2b3be-0efd-8030-aa23-5a19326b7af9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DFuYYwJkvqJfOxsOLm7E2g&expected_price_source=share&expected_price_currency=eur&expected_price=68&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Μιλάνο – Θεσσαλονίκη: 68 € με επιστροφή, 58% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 5 νύχτες με την MW, 25 – 30 Ιαν 2027: 68 € αντί για τα συνηθισμένα 161 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για χειμώνα, αυτή η τιμή αξίζει μια ματιά: Μιλάνο – Θεσσαλονίκη και πίσω με 68 €, ενώ συνήθως κοστίζει περίπου 161 €.",
+        "Αναχώρηση την Δευτέρα 25 Ιανουαρίου 2027 και επιστροφή το Σάββατο 30 Ιανουαρίου 2027 – 5 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Mailand – Thessaloniki: 68 € retour, 58 % unter dem üblichen Preis",
+      "summary": "5 Nächte unterwegs mit MW, 25. – 30. Jan. 2027: 68 € statt der üblichen 161 €.",
+      "paragraphs": [
+        "Falls Sie für den Winter eine Reise planen, lohnt sich ein Blick: Mailand – Thessaloniki und zurück für 68 €, sonst kostet die Strecke etwa 161 €.",
+        "Hinflug am Montag, 25. Januar 2027, Rückflug am Samstag, 30. Januar 2027 – 5 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Milan – Thessalonique : 68 € aller-retour, 58 % sous le prix habituel",
+      "summary": "Un voyage de 5 nuits avec MW, 25 – 30 janv. 2027 : 68 € au lieu des 161 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir cet hiver, ce prix mérite un coup d’œil : Milan – Thessalonique aller-retour pour 68 €, alors que la ligne coûte d’habitude environ 161 €.",
+        "Départ le lundi 25 janvier 2027, retour le samedi 30 janvier 2027 – 5 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Milano – Salonicco: 68 € andata e ritorno, il 58% sotto il solito prezzo",
+      "summary": "Un viaggio di 5 notti con MW, 25 – 30 gen 2027: 68 € invece dei soliti 161 €.",
+      "paragraphs": [
+        "Se pensavi di partire quest’inverno, questo prezzo merita un’occhiata: Milano – Salonicco andata e ritorno a 68 €, mentre di solito la tratta costa circa 161 €.",
+        "Partenza lunedì 25 gennaio 2027, ritorno sabato 30 gennaio 2027 – 5 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Milan – Thessaloniki: €68 return, 58% under the usual price",
+      "summary": "5 nights away with MW, 25 – 30 Jan 2027: €68 instead of the usual €161.",
+      "paragraphs": [
+        "If you've been thinking about a trip this winter, this one is worth a look: Milan to Thessaloniki and back for €68, when the route usually costs about €161.",
+        "You'd fly out on Monday 25 January 2027 and come back on Saturday 30 January 2027 – 5 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "MXP",
+      "names": [
+        "Μιλάνο",
+        "Mailand",
+        "Milan",
+        "Milano",
+        "Milan"
+      ],
+      "group": "europe",
+      "lat": 45.63,
+      "lon": 8.72,
+      "country": "IT"
+    },
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    }
+  ]
+}

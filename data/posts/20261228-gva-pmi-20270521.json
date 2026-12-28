@@ -1,0 +1,94 @@
+{
+  "id": "20261228-gva-pmi-20270521",
+  "written_on": "2026-12-28",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-PMI-20270521",
+    "origin": "GVA",
+    "destination": "PMI",
+    "airline": "easyJet",
+    "depart": "2027-05-21",
+    "return_date": "2027-05-23",
+    "price_eur": 88,
+    "typical_eur": 244,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/GVA2105PMI23051?t=U218109143001810920000000095GVAPMI18110568001811063100000105PMIGVA_fb1d150166f6c12f32f2418c7cf36238_7681&search_date=27122026&expected_price_uuid=01a2b768-e938-8030-a256-1574a3be918b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RPcQ195b9gkV07BKiLZxOA&expected_price_source=share&expected_price_currency=eur&expected_price=88&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Γενεύη – Πάλμα ντε Μαγιόρκα: 88 € με επιστροφή, 64% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ένα μεγάλο Σαββατοκύριακο με την easyJet, 21 – 23 Μαΐ 2027: 88 € αντί για τα συνηθισμένα 244 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για άνοιξη, αυτή η τιμή αξίζει μια ματιά: Γενεύη – Πάλμα ντε Μαγιόρκα και πίσω με 88 €, ενώ συνήθως κοστίζει περίπου 244 €.",
+        "Αναχώρηση την Παρασκευή 21 Μαΐου 2027 και επιστροφή την Κυριακή 23 Μαΐου 2027 – 2 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Genf – Palma de Mallorca: 88 € retour, 64 % unter dem üblichen Preis",
+      "summary": "Ein verlängertes Wochenende mit easyJet, 21. – 23. Mai 2027: 88 € statt der üblichen 244 €.",
+      "paragraphs": [
+        "Falls Sie für den Frühling eine Reise planen, lohnt sich ein Blick: Genf – Palma de Mallorca und zurück für 88 €, sonst kostet die Strecke etwa 244 €.",
+        "Hinflug am Freitag, 21. Mai 2027, Rückflug am Sonntag, 23. Mai 2027 – 2 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Genève – Palma de Mallorca : 88 € aller-retour, 64 % sous le prix habituel",
+      "summary": "Un week-end prolongé avec easyJet, 21 – 23 mai 2027 : 88 € au lieu des 244 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir ce printemps, ce prix mérite un coup d’œil : Genève – Palma de Mallorca aller-retour pour 88 €, alors que la ligne coûte d’habitude environ 244 €.",
+        "Départ le vendredi 21 mai 2027, retour le dimanche 23 mai 2027 – 2 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Ginevra – Palma de Mallorca: 88 € andata e ritorno, il 64% sotto il solito prezzo",
+      "summary": "Un weekend lungo con easyJet, 21 – 23 mag 2027: 88 € invece dei soliti 244 €.",
+      "paragraphs": [
+        "Se pensavi di partire questa primavera, questo prezzo merita un’occhiata: Ginevra – Palma de Mallorca andata e ritorno a 88 €, mentre di solito la tratta costa circa 244 €.",
+        "Partenza venerdì 21 maggio 2027, ritorno domenica 23 maggio 2027 – 2 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Geneva – Palma: €88 return, 64% under the usual price",
+      "summary": "A long weekend with easyJet, 21 – 23 May 2027: €88 instead of the usual €244.",
+      "paragraphs": [
+        "If you've been thinking about a trip this spring, this one is worth a look: Geneva to Palma and back for €88, when the route usually costs about €244.",
+        "You'd fly out on Friday 21 May 2027 and come back on Sunday 23 May 2027 – 2 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "PMI",
+      "names": [
+        "Πάλμα ντε Μαγιόρκα",
+        "Palma de Mallorca",
+        "Palma de Mallorca",
+        "Palma de Mallorca",
+        "Palma"
+      ],
+      "group": "europe",
+      "lat": 39.5697,
+      "lon": 2.650101,
+      "country": "ES"
+    }
+  ]
+}

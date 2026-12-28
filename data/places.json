@@ -168,6 +168,20 @@
     "country": "DZ"
   },
   {
+    "code": "AOK",
+    "names": [
+      "Πηγάδια Καρπάθου",
+      "Karpathos",
+      "Karpathos (ville)",
+      "Pigadia",
+      "Karpathos"
+    ],
+    "group": "gr",
+    "lat": 35.507506,
+    "lon": 27.213489,
+    "country": "GR"
+  },
+  {
     "code": "ASR",
     "names": [
       "Καισάρεια",
@@ -238,6 +252,20 @@
     "country": "UZ"
   },
   {
+    "code": "BAH",
+    "names": [
+      "Μανάμα",
+      "Manama",
+      "Bahrein",
+      "Manama",
+      "Manama"
+    ],
+    "group": "mideast",
+    "lat": 26.22363,
+    "lon": 50.587624,
+    "country": "BH"
+  },
+  {
     "code": "BAK",
     "names": [
       "Μπακού",
@@ -250,6 +278,20 @@
     "lat": 40.409162,
     "lon": 49.867035,
     "country": "AZ"
+  },
+  {
+    "code": "BDS",
+    "names": [
+      "Μπρίντιζι",
+      "Flughafen Brindisi – Salento",
+      "aéroport de Brindisi-Casale",
+      "Aeroporto di Brindisi-Papola Casale",
+      "Brindisi"
+    ],
+    "group": "europe",
+    "lat": 40.636275,
+    "lon": 17.938941,
+    "country": "IT"
   },
   {
     "code": "BEG",
@@ -418,6 +460,20 @@
     "lat": 4.711089,
     "lon": -74.072117,
     "country": "CO"
+  },
+  {
+    "code": "BOJ",
+    "names": [
+      "Μπουργκάς",
+      "Burgas",
+      "Bourgas",
+      "Burgas",
+      "Bourgas"
+    ],
+    "group": "europe",
+    "lat": 42.504693,
+    "lon": 27.462669,
+    "country": "BG"
   },
   {
     "code": "BOM",
@@ -726,6 +782,20 @@
     "lat": 11.016744,
     "lon": 76.955812,
     "country": "IN"
+  },
+  {
+    "code": "CKG",
+    "names": [
+      "Τσονγκίνγκ",
+      "Chongqing",
+      "Chongqing",
+      "Chongqing",
+      "Chongqing"
+    ],
+    "group": "asia",
+    "lat": 29.56027,
+    "lon": 106.557823,
+    "country": "CN"
   },
   {
     "code": "CKY",
@@ -1484,6 +1554,20 @@
     "country": "SE"
   },
   {
+    "code": "GRZ",
+    "names": [
+      "Γκρατς",
+      "Graz",
+      "Graz",
+      "Graz",
+      "Graz"
+    ],
+    "group": "europe",
+    "lat": 47.070614,
+    "lon": 15.439466,
+    "country": "AT"
+  },
+  {
     "code": "GZP",
     "names": [
       "Αλάνγια",
@@ -2170,6 +2254,20 @@
     "country": "TJ"
   },
   {
+    "code": "LCG",
+    "names": [
+      "La Coruna",
+      "A Coruña",
+      "La Corogne",
+      "A Coruña",
+      "La Coruna"
+    ],
+    "group": "europe",
+    "lat": 43.362244,
+    "lon": -8.411473,
+    "country": "ES"
+  },
+  {
     "code": "LED",
     "names": [
       "Αγία Πετρούπολη",
@@ -2240,6 +2338,20 @@
     "country": "PK"
   },
   {
+    "code": "LIM",
+    "names": [
+      "Λίμα",
+      "Lima",
+      "Lima",
+      "Lima",
+      "Lima"
+    ],
+    "group": "americas",
+    "lat": -12.046473,
+    "lon": -77.042789,
+    "country": "PE"
+  },
+  {
     "code": "LJU",
     "names": [
       "Λιουμπλιάνα",
@@ -2294,6 +2406,20 @@
     "lat": 53.408471,
     "lon": -2.991604,
     "country": "GB"
+  },
+  {
+    "code": "LUN",
+    "names": [
+      "Λουσάκα",
+      "Lusaka",
+      "Lusaka",
+      "Lusaka",
+      "Lusaka"
+    ],
+    "group": "africa",
+    "lat": -15.387426,
+    "lon": 28.322853,
+    "country": "ZM"
   },
   {
     "code": "LUX",
@@ -2380,6 +2506,20 @@
     "country": "BR"
   },
   {
+    "code": "MBA",
+    "names": [
+      "Μομπάσα",
+      "Mombasa",
+      "Mombasa",
+      "Mombasa",
+      "Mombasa"
+    ],
+    "group": "africa",
+    "lat": -4.043377,
+    "lon": 39.668179,
+    "country": "KE"
+  },
+  {
     "code": "MCT",
     "names": [
       "Μουσκάτ",
@@ -2417,9 +2557,37 @@
       "Medina"
     ],
     "group": "mideast",
-    "lat": 24.5246542,
-    "lon": 39.5691841,
+    "lat": 24.524754,
+    "lon": 39.569164,
     "country": "SA"
+  },
+  {
+    "code": "MEX",
+    "names": [
+      "Πόλη του Μεξικού",
+      "Mexiko-Stadt",
+      "Mexico",
+      "Città del Messico",
+      "Mexico City"
+    ],
+    "group": "americas",
+    "lat": 19.42695,
+    "lon": -99.127597,
+    "country": "MX"
+  },
+  {
+    "code": "MGQ",
+    "names": [
+      "Μογκαντίσου",
+      "Muqdisho",
+      "Mogadiscio",
+      "Muqdisho",
+      "Mogadishu"
+    ],
+    "group": "africa",
+    "lat": 2.046834,
+    "lon": 45.31816,
+    "country": "SO"
   },
   {
     "code": "MIA",
@@ -2772,6 +2940,20 @@
     "country": "PT"
   },
   {
+    "code": "ORL",
+    "names": [
+      "Ορλάντο",
+      "Orlando",
+      "Orlando",
+      "Orlando",
+      "Orlando"
+    ],
+    "group": "americas",
+    "lat": 28.533511,
+    "lon": -81.386703,
+    "country": "US"
+  },
+  {
     "code": "ORN",
     "names": [
       "Οράν",
@@ -2884,6 +3066,20 @@
     "country": "GW"
   },
   {
+    "code": "PAS",
+    "names": [
+      "Paros",
+      "Paroș",
+      "Paroș",
+      "Paroș",
+      "Paros"
+    ],
+    "group": "gr",
+    "lat": 37.083388,
+    "lon": 25.1499,
+    "country": "GR"
+  },
+  {
     "code": "PDL",
     "names": [
       "Πόντα Ντελγκάντα",
@@ -2924,6 +3120,20 @@
     "lat": 61.778062,
     "lon": 34.363963,
     "country": "RU"
+  },
+  {
+    "code": "PEW",
+    "names": [
+      "Πεσαβάρ",
+      "Peschawar",
+      "Peshawar",
+      "Peshawar",
+      "Peshawar"
+    ],
+    "group": "asia",
+    "lat": 34.015037,
+    "lon": 71.524905,
+    "country": "PK"
   },
   {
     "code": "PEZ",
@@ -3024,6 +3234,34 @@
     "country": "PL"
   },
   {
+    "code": "PPS",
+    "names": [
+      "Πουέρτο Πρινσέσα",
+      "Puerto Princesa",
+      "Puerto Princesa",
+      "Puerto Princesa",
+      "Puerto Princesa"
+    ],
+    "group": "asia",
+    "lat": 9.763943,
+    "lon": 118.747338,
+    "country": "PH"
+  },
+  {
+    "code": "PQC",
+    "names": [
+      "Phu Quoc",
+      "Phu Quoc",
+      "Phu Quoc",
+      "Phu Quoc",
+      "Phu Quoc"
+    ],
+    "group": "asia",
+    "lat": 10.223622,
+    "lon": 103.963208,
+    "country": "VN"
+  },
+  {
     "code": "PRN",
     "names": [
       "Πρίστινα",
@@ -3094,6 +3332,20 @@
     "country": "MA"
   },
   {
+    "code": "REC",
+    "names": [
+      "Ρεσίφε",
+      "Recife",
+      "Recife",
+      "Recife",
+      "Recife"
+    ],
+    "group": "americas",
+    "lat": -8.05214,
+    "lon": -34.92863,
+    "country": "BR"
+  },
+  {
     "code": "REK",
     "names": [
       "Ρέικιαβικ",
@@ -3119,6 +3371,20 @@
     "group": "europe",
     "lat": 51.766548,
     "lon": 55.100487,
+    "country": "RU"
+  },
+  {
+    "code": "RGK",
+    "names": [
+      "Γκόρνο-Αλτάισκ",
+      "Gorno-Altaisk",
+      "Gorno-Altaïsk",
+      "Gorno-Altajsk",
+      "Gorno-Altaysk"
+    ],
+    "group": "europe",
+    "lat": 51.95882,
+    "lon": 85.960199,
     "country": "RU"
   },
   {
@@ -3218,6 +3484,20 @@
     "lat": 66.499918,
     "lon": 25.733468,
     "country": "FI"
+  },
+  {
+    "code": "RZE",
+    "names": [
+      "Ζέσουφ",
+      "Rzeszów",
+      "Rzeszów",
+      "Rzeszów",
+      "Rzeszow"
+    ],
+    "group": "europe",
+    "lat": 50.041087,
+    "lon": 21.999081,
+    "country": "PL"
   },
   {
     "code": "RZV",
@@ -3638,6 +3918,20 @@
     "lat": 19.451622,
     "lon": -70.697094,
     "country": "DO"
+  },
+  {
+    "code": "STL",
+    "names": [
+      "Σαιντ Λούις",
+      "St Louis",
+      "St Louis",
+      "St Louis",
+      "St Louis"
+    ],
+    "group": "americas",
+    "lat": 38.627103,
+    "lon": -90.199378,
+    "country": "US"
   },
   {
     "code": "STO",
@@ -4282,6 +4576,20 @@
     "lat": 52.229776,
     "lon": 21.012172,
     "country": "PL"
+  },
+  {
+    "code": "WDH",
+    "names": [
+      "Βίντχουκ",
+      "Windhuk",
+      "Windhoek",
+      "Windhoek",
+      "Windhoek"
+    ],
+    "group": "africa",
+    "lat": -22.560781,
+    "lon": 17.065775,
+    "country": "NA"
   },
   {
     "code": "WRO",

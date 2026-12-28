@@ -1,0 +1,94 @@
+{
+  "id": "20261228-bsl-ssh-20270227",
+  "written_on": "2026-12-28",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-SSH-20270227",
+    "origin": "BSL",
+    "destination": "SSH",
+    "airline": "Pegasus Airlines",
+    "depart": "2027-02-27",
+    "return_date": "2027-03-04",
+    "price_eur": 136,
+    "typical_eur": 300,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/BSL2702SSH04031?t=PC18037461001803783300000560BSLSAWSSH18041532001804183500000565SSHSAWBSL_d7d261b44c6a366a288614bb3c4d9872_11898&search_date=26122026&expected_price_uuid=01a2b423-0c75-8030-2ec5-95a04e94cb81&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=luhogaddULruqJ3sSuxEBA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=136&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Σαρμ ελ-Σείχ με επιστροφή μόνο 136 €",
+      "summary": "Ταξίδι 5 νύχτες με την Pegasus Airlines, 27 Φεβ – 4 Μαρ 2027: 136 € αντί για τα συνηθισμένα 300 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Βασιλεία – Σαρμ ελ-Σείχ με την Pegasus Airlines στα 136 €. Συνήθως η διαδρομή κοστίζει γύρω στα 300 €, άρα είναι 55% φθηνότερα.",
+        "Αναχώρηση το Σάββατο 27 Φεβρουαρίου 2027 και επιστροφή την Πέμπτη 4 Μαρτίου 2027 – 5 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Basel – Scharm El-Scheich retour für nur 136 €",
+      "summary": "5 Nächte unterwegs mit Pegasus Airlines, 27. Feb. – 4. März 2027: 136 € statt der üblichen 300 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Basel nach Scharm El-Scheich mit Pegasus Airlines für 136 € gefunden. Normalerweise kostet die Strecke rund 300 € – das sind 55 % weniger.",
+        "Hinflug am Samstag, 27. Februar 2027, Rückflug am Donnerstag, 4. März 2027 – 5 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Charm el-Cheikh aller-retour pour seulement 136 €",
+      "summary": "Un voyage de 5 nuits avec Pegasus Airlines, 27 févr. – 4 mars 2027 : 136 € au lieu des 300 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Bâle – Charm el-Cheikh avec Pegasus Airlines à 136 €. D’habitude, cette ligne coûte environ 300 € : c’est 55 % de moins.",
+        "Départ le samedi 27 février 2027, retour le jeudi 4 mars 2027 – 5 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Sharm el-Sheikh andata e ritorno a soli 136 €",
+      "summary": "Un viaggio di 5 notti con Pegasus Airlines, 27 feb – 4 mar 2027: 136 € invece dei soliti 300 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Basilea – Sharm el-Sheikh con Pegasus Airlines a 136 €. Di solito la tratta costa circa 300 €: il 55% in meno.",
+        "Partenza sabato 27 febbraio 2027, ritorno giovedì 4 marzo 2027 – 5 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Basel to Sharm el Sheikh and back for just €136",
+      "summary": "5 nights away with Pegasus Airlines, 27 Feb – 4 Mar 2027: €136 instead of the usual €300.",
+      "paragraphs": [
+        "We found a round trip from Basel to Sharm el Sheikh with Pegasus Airlines for €136. This route usually costs around €300, so that's 55% less.",
+        "You'd fly out on Saturday 27 February 2027 and come back on Thursday 4 March 2027 – 5 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "SSH",
+      "names": [
+        "Σαρμ ελ-Σείχ",
+        "Scharm El-Scheich",
+        "Charm el-Cheikh",
+        "Sharm el-Sheikh",
+        "Sharm el Sheikh"
+      ],
+      "group": "africa",
+      "lat": 27.915908,
+      "lon": 34.330001,
+      "country": "EG"
+    }
+  ]
+}

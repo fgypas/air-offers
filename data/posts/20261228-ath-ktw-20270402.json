@@ -1,0 +1,94 @@
+{
+  "id": "20261228-ath-ktw-20270402",
+  "written_on": "2026-12-28",
+  "written_by": "template",
+  "fare": {
+    "id": "ATH-KTW-20270402",
+    "origin": "ATH",
+    "destination": "KTW",
+    "airline": "Wizz Air",
+    "depart": "2027-04-02",
+    "return_date": "2027-04-05",
+    "price_eur": 50,
+    "typical_eur": 129,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/ATH0204KTW05041?t=W618066585001806663900000150ATHKTW18069027001806915300000150KTWATH_a50e3cc6dc3dfa9af5366846766fca7a_4417&search_date=23122026&expected_price_uuid=01a2a20c-ff47-8031-2139-67bfaf54e23e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tGqY3a8DPOiFXg98aMfA2A&expected_price_source=share&expected_price_currency=eur&expected_price=50&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Αθήνα – Κατοβίτσε με επιστροφή μόνο 50 €",
+      "summary": "Ένα μεγάλο Σαββατοκύριακο με την Wizz Air, 2 – 5 Απρ 2027: 50 € αντί για τα συνηθισμένα 129 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Αθήνα – Κατοβίτσε με την Wizz Air στα 50 €. Συνήθως η διαδρομή κοστίζει γύρω στα 129 €, άρα είναι 61% φθηνότερα.",
+        "Αναχώρηση την Παρασκευή 2 Απριλίου 2027 και επιστροφή την Δευτέρα 5 Απριλίου 2027 – 3 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Athen – Kattowitz retour für nur 50 €",
+      "summary": "Ein verlängertes Wochenende mit Wizz Air, 2. – 5. Apr. 2027: 50 € statt der üblichen 129 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Athen nach Kattowitz mit Wizz Air für 50 € gefunden. Normalerweise kostet die Strecke rund 129 € – das sind 61 % weniger.",
+        "Hinflug am Freitag, 2. April 2027, Rückflug am Montag, 5. April 2027 – 3 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Athènes – Katowice aller-retour pour seulement 50 €",
+      "summary": "Un week-end prolongé avec Wizz Air, 2 – 5 avr. 2027 : 50 € au lieu des 129 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Athènes – Katowice avec Wizz Air à 50 €. D’habitude, cette ligne coûte environ 129 € : c’est 61 % de moins.",
+        "Départ le vendredi 2 avril 2027, retour le lundi 5 avril 2027 – 3 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Atene – Katowice andata e ritorno a soli 50 €",
+      "summary": "Un weekend lungo con Wizz Air, 2 – 5 apr 2027: 50 € invece dei soliti 129 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Atene – Katowice con Wizz Air a 50 €. Di solito la tratta costa circa 129 €: il 61% in meno.",
+        "Partenza venerdì 2 aprile 2027, ritorno lunedì 5 aprile 2027 – 3 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Athens to Katowice and back for just €50",
+      "summary": "A long weekend with Wizz Air, 2 – 5 Apr 2027: €50 instead of the usual €129.",
+      "paragraphs": [
+        "We found a round trip from Athens to Katowice with Wizz Air for €50. This route usually costs around €129, so that's 61% less.",
+        "You'd fly out on Friday 2 April 2027 and come back on Monday 5 April 2027 – 3 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ATH",
+      "names": [
+        "Αθήνα",
+        "Athen",
+        "Athènes",
+        "Atene",
+        "Athens"
+      ],
+      "group": "gr",
+      "lat": 37.94,
+      "lon": 23.94,
+      "country": "GR"
+    },
+    {
+      "code": "KTW",
+      "names": [
+        "Κατοβίτσε",
+        "Kattowitz",
+        "Katowice",
+        "Katowice",
+        "Katowice"
+      ],
+      "group": "europe",
+      "lat": 50.264792,
+      "lon": 19.023801,
+      "country": "PL"
+    }
+  ]
+}
