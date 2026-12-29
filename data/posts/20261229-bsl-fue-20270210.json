@@ -1,0 +1,94 @@
+{
+  "id": "20261229-bsl-fue-20270210",
+  "written_on": "2026-12-29",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-FUE-20270210",
+    "origin": "BSL",
+    "destination": "FUE",
+    "airline": "easyJet",
+    "depart": "2027-02-10",
+    "return_date": "2027-02-17",
+    "price_eur": 102,
+    "typical_eur": 338,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/BSL1002FUE17021?t=U218022428001802255100000265BSLFUE18028626001802881200000250FUEBSL_cbccb679feb998179759fd2197f6dd46_8913&search_date=28122026&expected_price_uuid=01a2bd9f-885e-8031-2c00-163e43f28671&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YpWmWZIwuWCMl96Y77pw7w&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=102&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Φθηνές πτήσεις Βασιλεία – Puerto del Rosario από 102 €",
+      "summary": "Ταξίδι 7 νύχτες με την easyJet, 10 – 17 Φεβ 2027: 102 € αντί για τα συνηθισμένα 338 €.",
+      "paragraphs": [
+        "Η διαδρομή Βασιλεία – Puerto del Rosario κοστίζει συνήθως γύρω στα 338 €. Αυτή τη στιγμή η easyJet έχει εισιτήριο με επιστροφή στα 102 € – 70% λιγότερο.",
+        "Αναχώρηση την Τετάρτη 10 Φεβρουαρίου 2027 και επιστροφή την Τετάρτη 17 Φεβρουαρίου 2027 – 7 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Günstig von Basel nach Fuerteventura: ab 102 €",
+      "summary": "7 Nächte unterwegs mit easyJet, 10. – 17. Feb. 2027: 102 € statt der üblichen 338 €.",
+      "paragraphs": [
+        "Die Strecke Basel – Fuerteventura kostet meist um die 338 €. Gerade bietet easyJet einen Hin- und Rückflug für 102 € an – 70 % günstiger.",
+        "Hinflug am Mittwoch, 10. Februar 2027, Rückflug am Mittwoch, 17. Februar 2027 – 7 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Vols pas chers Bâle – Fuerteventura dès 102 €",
+      "summary": "Un voyage de 7 nuits avec easyJet, 10 – 17 févr. 2027 : 102 € au lieu des 338 € habituels.",
+      "paragraphs": [
+        "La ligne Bâle – Fuerteventura coûte généralement autour de 338 €. En ce moment, easyJet propose un aller-retour à 102 €, soit 70 % de moins.",
+        "Départ le mercredi 10 février 2027, retour le mercredi 17 février 2027 – 7 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Voli economici Basilea – Fuerteventura da 102 €",
+      "summary": "Un viaggio di 7 notti con easyJet, 10 – 17 feb 2027: 102 € invece dei soliti 338 €.",
+      "paragraphs": [
+        "La tratta Basilea – Fuerteventura costa in genere intorno ai 338 €. In questo momento easyJet offre un volo di andata e ritorno a 102 €, il 70% in meno.",
+        "Partenza mercoledì 10 febbraio 2027, ritorno mercoledì 17 febbraio 2027 – 7 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Cheap flights from Basel to Puerto del Rosario from €102",
+      "summary": "7 nights away with easyJet, 10 – 17 Feb 2027: €102 instead of the usual €338.",
+      "paragraphs": [
+        "Flights between Basel and Puerto del Rosario usually cost around €338. Right now easyJet has a round trip for €102 – 70% less.",
+        "You'd fly out on Wednesday 10 February 2027 and come back on Wednesday 17 February 2027 – 7 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "FUE",
+      "names": [
+        "Puerto del Rosario",
+        "Fuerteventura",
+        "Fuerteventura",
+        "Fuerteventura",
+        "Puerto del Rosario"
+      ],
+      "group": "europe",
+      "lat": 28.500476,
+      "lon": -13.862747,
+      "country": "ES"
+    }
+  ]
+}

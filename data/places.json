@@ -280,6 +280,20 @@
     "country": "AZ"
   },
   {
+    "code": "BAY",
+    "names": [
+      "Μπάια Μάρε",
+      "Baia Mare",
+      "Baia Mare",
+      "Baia Mare",
+      "Baia Mare"
+    ],
+    "group": "europe",
+    "lat": 47.656639,
+    "lon": 23.584957,
+    "country": "RO"
+  },
+  {
     "code": "BDS",
     "names": [
       "Μπρίντιζι",
@@ -1722,6 +1736,20 @@
     "country": "RU"
   },
   {
+    "code": "HTY",
+    "names": [
+      "Αντάκια",
+      "Antakya",
+      "Antakya",
+      "Antiochia",
+      "Antakya"
+    ],
+    "group": "europe",
+    "lat": 36.206499,
+    "lon": 36.157325,
+    "country": "TR"
+  },
+  {
     "code": "IAS",
     "names": [
       "Ιάσιο",
@@ -2828,6 +2856,20 @@
     "country": "FR"
   },
   {
+    "code": "NCL",
+    "names": [
+      "Newcastle",
+      "Newcastle Upon Tyne",
+      "Newcastle-upon-Tyne",
+      "Newcastle Upon Tyne",
+      "Newcastle"
+    ],
+    "group": "europe",
+    "lat": 54.978152,
+    "lon": -1.61778,
+    "country": "GB"
+  },
+  {
     "code": "NHA",
     "names": [
       "Να Τρανγκ",
@@ -3584,6 +3626,20 @@
     "country": "ES"
   },
   {
+    "code": "SCW",
+    "names": [
+      "Σικτιβκάρ",
+      "Syktywkar",
+      "Syktyvkar",
+      "Syktyvkar",
+      "Syktyvkar"
+    ],
+    "group": "europe",
+    "lat": 61.664214,
+    "lon": 50.81693,
+    "country": "RU"
+  },
+  {
     "code": "SDQ",
     "names": [
       "Σάντο Ντομίγκο",
@@ -4041,8 +4097,8 @@
       "Sydney"
     ],
     "group": "oceania",
-    "lat": -33.8689009,
-    "lon": 151.2070914,
+    "lat": -33.868801,
+    "lon": 151.207141,
     "country": "AU"
   },
   {
@@ -4382,6 +4438,20 @@
     "country": "RU"
   },
   {
+    "code": "UME",
+    "names": [
+      "Ούμεο",
+      "Umeå",
+      "Umeå",
+      "Umeå",
+      "Umea"
+    ],
+    "group": "europe",
+    "lat": 63.825947,
+    "lon": 20.262995,
+    "country": "SE"
+  },
+  {
     "code": "USH",
     "names": [
       "Ουσουάια",
@@ -4562,6 +4632,20 @@
     "lat": 16.828107,
     "lon": -24.975406,
     "country": "CV"
+  },
+  {
+    "code": "WAS",
+    "names": [
+      "Washington",
+      "Washington, D.C.",
+      "Washington",
+      "Washington",
+      "Washington"
+    ],
+    "group": "americas",
+    "lat": 38.895012,
+    "lon": -77.03636,
+    "country": "US"
   },
   {
     "code": "WAW",

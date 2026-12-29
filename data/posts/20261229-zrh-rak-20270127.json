@@ -1,0 +1,94 @@
+{
+  "id": "20261229-zrh-rak-20270127",
+  "written_on": "2026-12-29",
+  "written_by": "template",
+  "fare": {
+    "id": "ZRH-RAK-20270127",
+    "origin": "ZRH",
+    "destination": "RAK",
+    "airline": "easyJet",
+    "depart": "2027-01-27",
+    "return_date": "2027-01-30",
+    "price_eur": 71,
+    "typical_eur": 245,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/ZRH2701RAK30011?t=U218010632001801072800000220ZRHRAK18013005001801316400000205RAKZRH_7599206d65e7c658c348419e77c4b355_6193&search_date=29122026&expected_price_uuid=01a2c192-8e2b-8031-6924-2aec5b8bfeef&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=m5M3jJUEQ2_WPu3UsqvT6Q&expected_price_source=share&expected_price_currency=eur&expected_price=71&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Φθηνές πτήσεις Ζυρίχη – Μαρακές από 71 €",
+      "summary": "Ταξίδι 3 νύχτες με την easyJet, 27 – 30 Ιαν 2027: 71 € αντί για τα συνηθισμένα 245 €.",
+      "paragraphs": [
+        "Η διαδρομή Ζυρίχη – Μαρακές κοστίζει συνήθως γύρω στα 245 €. Αυτή τη στιγμή η easyJet έχει εισιτήριο με επιστροφή στα 71 € – 71% λιγότερο.",
+        "Αναχώρηση την Τετάρτη 27 Ιανουαρίου 2027 και επιστροφή το Σάββατο 30 Ιανουαρίου 2027 – 3 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Günstig von Zürich nach Marrakesch: ab 71 €",
+      "summary": "3 Nächte unterwegs mit easyJet, 27. – 30. Jan. 2027: 71 € statt der üblichen 245 €.",
+      "paragraphs": [
+        "Die Strecke Zürich – Marrakesch kostet meist um die 245 €. Gerade bietet easyJet einen Hin- und Rückflug für 71 € an – 71 % günstiger.",
+        "Hinflug am Mittwoch, 27. Januar 2027, Rückflug am Samstag, 30. Januar 2027 – 3 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Vols pas chers Zurich – Marrakech dès 71 €",
+      "summary": "Un voyage de 3 nuits avec easyJet, 27 – 30 janv. 2027 : 71 € au lieu des 245 € habituels.",
+      "paragraphs": [
+        "La ligne Zurich – Marrakech coûte généralement autour de 245 €. En ce moment, easyJet propose un aller-retour à 71 €, soit 71 % de moins.",
+        "Départ le mercredi 27 janvier 2027, retour le samedi 30 janvier 2027 – 3 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Voli economici Zurigo – Marrakech da 71 €",
+      "summary": "Un viaggio di 3 notti con easyJet, 27 – 30 gen 2027: 71 € invece dei soliti 245 €.",
+      "paragraphs": [
+        "La tratta Zurigo – Marrakech costa in genere intorno ai 245 €. In questo momento easyJet offre un volo di andata e ritorno a 71 €, il 71% in meno.",
+        "Partenza mercoledì 27 gennaio 2027, ritorno sabato 30 gennaio 2027 – 3 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Cheap flights from Zurich to Marrakesh from €71",
+      "summary": "3 nights away with easyJet, 27 – 30 Jan 2027: €71 instead of the usual €245.",
+      "paragraphs": [
+        "Flights between Zurich and Marrakesh usually cost around €245. Right now easyJet has a round trip for €71 – 71% less.",
+        "You'd fly out on Wednesday 27 January 2027 and come back on Saturday 30 January 2027 – 3 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ZRH",
+      "names": [
+        "Ζυρίχη",
+        "Zürich",
+        "Zurich",
+        "Zurigo",
+        "Zurich"
+      ],
+      "group": "ch",
+      "lat": 47.46,
+      "lon": 8.55,
+      "country": "CH"
+    },
+    {
+      "code": "RAK",
+      "names": [
+        "Μαρακές",
+        "Marrakesch",
+        "Marrakech",
+        "Marrakech",
+        "Marrakesh"
+      ],
+      "group": "africa",
+      "lat": 31.61,
+      "lon": -8.04,
+      "country": "MA"
+    }
+  ]
+}

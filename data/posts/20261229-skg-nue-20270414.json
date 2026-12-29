@@ -1,0 +1,94 @@
+{
+  "id": "20261229-skg-nue-20270414",
+  "written_on": "2026-12-29",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-NUE-20270414",
+    "origin": "SKG",
+    "destination": "NUE",
+    "airline": "Ryanair",
+    "depart": "2027-04-14",
+    "return_date": "2027-04-17",
+    "price_eur": 106,
+    "typical_eur": 410,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/SKG1404NUE17041?t=FR18077376001807742400000140SKGNUE18079425001807953900000130NUESKG_517d9519f2251feece42fddfb6873b9e_9301&search_date=29122026&expected_price_uuid=01a2c187-c291-8040-2736-3a6113401794&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aMxi2YL8VJoRlwT6CUp_HQ&expected_price_source=share&expected_price_currency=eur&expected_price=106&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Νυρεμβέργη με επιστροφή μόνο 106 €",
+      "summary": "Ταξίδι 3 νύχτες με την Ryanair, 14 – 17 Απρ 2027: 106 € αντί για τα συνηθισμένα 410 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Θεσσαλονίκη – Νυρεμβέργη με την Ryanair στα 106 €. Συνήθως η διαδρομή κοστίζει γύρω στα 410 €, άρα είναι 74% φθηνότερα.",
+        "Αναχώρηση την Τετάρτη 14 Απριλίου 2027 και επιστροφή το Σάββατο 17 Απριλίου 2027 – 3 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Nürnberg retour für nur 106 €",
+      "summary": "3 Nächte unterwegs mit Ryanair, 14. – 17. Apr. 2027: 106 € statt der üblichen 410 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Thessaloniki nach Nürnberg mit Ryanair für 106 € gefunden. Normalerweise kostet die Strecke rund 410 € – das sind 74 % weniger.",
+        "Hinflug am Mittwoch, 14. April 2027, Rückflug am Samstag, 17. April 2027 – 3 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Nuremberg aller-retour pour seulement 106 €",
+      "summary": "Un voyage de 3 nuits avec Ryanair, 14 – 17 avr. 2027 : 106 € au lieu des 410 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Thessalonique – Nuremberg avec Ryanair à 106 €. D’habitude, cette ligne coûte environ 410 € : c’est 74 % de moins.",
+        "Départ le mercredi 14 avril 2027, retour le samedi 17 avril 2027 – 3 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Norimberga andata e ritorno a soli 106 €",
+      "summary": "Un viaggio di 3 notti con Ryanair, 14 – 17 apr 2027: 106 € invece dei soliti 410 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Salonicco – Norimberga con Ryanair a 106 €. Di solito la tratta costa circa 410 €: il 74% in meno.",
+        "Partenza mercoledì 14 aprile 2027, ritorno sabato 17 aprile 2027 – 3 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki to Nuremberg and back for just €106",
+      "summary": "3 nights away with Ryanair, 14 – 17 Apr 2027: €106 instead of the usual €410.",
+      "paragraphs": [
+        "We found a round trip from Thessaloniki to Nuremberg with Ryanair for €106. This route usually costs around €410, so that's 74% less.",
+        "You'd fly out on Wednesday 14 April 2027 and come back on Saturday 17 April 2027 – 3 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    },
+    {
+      "code": "NUE",
+      "names": [
+        "Νυρεμβέργη",
+        "Nürnberg",
+        "Nuremberg",
+        "Norimberga",
+        "Nuremberg"
+      ],
+      "group": "europe",
+      "lat": 49.45042,
+      "lon": 11.080421,
+      "country": "DE"
+    }
+  ]
+}

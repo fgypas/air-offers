@@ -1,0 +1,94 @@
+{
+  "id": "20261229-ath-vie-20270228",
+  "written_on": "2026-12-29",
+  "written_by": "template",
+  "fare": {
+    "id": "ATH-VIE-20270228",
+    "origin": "ATH",
+    "destination": "VIE",
+    "airline": "Ryanair",
+    "depart": "2027-02-28",
+    "return_date": "2027-03-07",
+    "price_eur": 57,
+    "typical_eur": 92,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/ATH2802VIE07031?t=FR18037944001803799500000145ATHVIE18044058001804417500000135VIEATH_1d60cabcad5c9fe7f203e5185288dc8c_5045&search_date=28122026&expected_price_uuid=01a2bc70-4f8f-8031-2f5f-d29db40eecda&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9bIaIY0OaK8XJID1EdPGhw&expected_price_source=share&expected_price_currency=eur&expected_price=57&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Αθήνα – Βιέννη με επιστροφή μόνο 57 €",
+      "summary": "Ταξίδι 7 νύχτες με την Ryanair, 28 Φεβ – 7 Μαρ 2027: 57 € αντί για τα συνηθισμένα 92 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Αθήνα – Βιέννη με την Ryanair στα 57 €. Συνήθως η διαδρομή κοστίζει γύρω στα 92 €, άρα είναι 38% φθηνότερα.",
+        "Αναχώρηση την Κυριακή 28 Φεβρουαρίου 2027 και επιστροφή την Κυριακή 7 Μαρτίου 2027 – 7 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Athen – Wien retour für nur 57 €",
+      "summary": "7 Nächte unterwegs mit Ryanair, 28. Feb. – 7. März 2027: 57 € statt der üblichen 92 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Athen nach Wien mit Ryanair für 57 € gefunden. Normalerweise kostet die Strecke rund 92 € – das sind 38 % weniger.",
+        "Hinflug am Sonntag, 28. Februar 2027, Rückflug am Sonntag, 7. März 2027 – 7 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Athènes – Vienne aller-retour pour seulement 57 €",
+      "summary": "Un voyage de 7 nuits avec Ryanair, 28 févr. – 7 mars 2027 : 57 € au lieu des 92 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Athènes – Vienne avec Ryanair à 57 €. D’habitude, cette ligne coûte environ 92 € : c’est 38 % de moins.",
+        "Départ le dimanche 28 février 2027, retour le dimanche 7 mars 2027 – 7 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Atene – Vienna andata e ritorno a soli 57 €",
+      "summary": "Un viaggio di 7 notti con Ryanair, 28 feb – 7 mar 2027: 57 € invece dei soliti 92 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Atene – Vienna con Ryanair a 57 €. Di solito la tratta costa circa 92 €: il 38% in meno.",
+        "Partenza domenica 28 febbraio 2027, ritorno domenica 7 marzo 2027 – 7 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Athens to Vienna and back for just €57",
+      "summary": "7 nights away with Ryanair, 28 Feb – 7 Mar 2027: €57 instead of the usual €92.",
+      "paragraphs": [
+        "We found a round trip from Athens to Vienna with Ryanair for €57. This route usually costs around €92, so that's 38% less.",
+        "You'd fly out on Sunday 28 February 2027 and come back on Sunday 7 March 2027 – 7 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ATH",
+      "names": [
+        "Αθήνα",
+        "Athen",
+        "Athènes",
+        "Atene",
+        "Athens"
+      ],
+      "group": "gr",
+      "lat": 37.94,
+      "lon": 23.94,
+      "country": "GR"
+    },
+    {
+      "code": "VIE",
+      "names": [
+        "Βιέννη",
+        "Wien",
+        "Vienne",
+        "Vienna",
+        "Vienna"
+      ],
+      "group": "europe",
+      "lat": 48.11,
+      "lon": 16.57,
+      "country": "AT"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "20261229-ams-skg-20270521",
+  "written_on": "2026-12-29",
+  "written_by": "template",
+  "fare": {
+    "id": "AMS-SKG-20270521",
+    "origin": "AMS",
+    "destination": "SKG",
+    "airline": "TAROM",
+    "depart": "2027-05-21",
+    "return_date": "2027-05-27",
+    "price_eur": 147,
+    "typical_eur": 276,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/AMS2105SKG27051?t=RO18109296001810992000000980AMSOTPSKG18114276001811444100000335SKGOTPAMS_c38af4df50d43eb6f8015ff876e305a0_12868&search_date=28122026&expected_price_uuid=01a2bd85-1360-8030-aca8-c26725a59b44&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_MDvnRxl9hYYFDMWCXcEZg&expected_price_source=share&expected_price_currency=eur&expected_price=147&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Άμστερνταμ – Θεσσαλονίκη με επιστροφή μόνο 147 €",
+      "summary": "Ταξίδι 6 νύχτες με την TAROM, 21 – 27 Μαΐ 2027: 147 € αντί για τα συνηθισμένα 276 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Άμστερνταμ – Θεσσαλονίκη με την TAROM στα 147 €. Συνήθως η διαδρομή κοστίζει γύρω στα 276 €, άρα είναι 47% φθηνότερα.",
+        "Αναχώρηση την Παρασκευή 21 Μαΐου 2027 και επιστροφή την Πέμπτη 27 Μαΐου 2027 – 6 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Amsterdam – Thessaloniki retour für nur 147 €",
+      "summary": "6 Nächte unterwegs mit TAROM, 21. – 27. Mai 2027: 147 € statt der üblichen 276 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Amsterdam nach Thessaloniki mit TAROM für 147 € gefunden. Normalerweise kostet die Strecke rund 276 € – das sind 47 % weniger.",
+        "Hinflug am Freitag, 21. Mai 2027, Rückflug am Donnerstag, 27. Mai 2027 – 6 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Amsterdam – Thessalonique aller-retour pour seulement 147 €",
+      "summary": "Un voyage de 6 nuits avec TAROM, 21 – 27 mai 2027 : 147 € au lieu des 276 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Amsterdam – Thessalonique avec TAROM à 147 €. D’habitude, cette ligne coûte environ 276 € : c’est 47 % de moins.",
+        "Départ le vendredi 21 mai 2027, retour le jeudi 27 mai 2027 – 6 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Amsterdam – Salonicco andata e ritorno a soli 147 €",
+      "summary": "Un viaggio di 6 notti con TAROM, 21 – 27 mag 2027: 147 € invece dei soliti 276 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Amsterdam – Salonicco con TAROM a 147 €. Di solito la tratta costa circa 276 €: il 47% in meno.",
+        "Partenza venerdì 21 maggio 2027, ritorno giovedì 27 maggio 2027 – 6 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Amsterdam to Thessaloniki and back for just €147",
+      "summary": "6 nights away with TAROM, 21 – 27 May 2027: €147 instead of the usual €276.",
+      "paragraphs": [
+        "We found a round trip from Amsterdam to Thessaloniki with TAROM for €147. This route usually costs around €276, so that's 47% less.",
+        "You'd fly out on Friday 21 May 2027 and come back on Thursday 27 May 2027 – 6 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "AMS",
+      "names": [
+        "Άμστερνταμ",
+        "Amsterdam",
+        "Amsterdam",
+        "Amsterdam",
+        "Amsterdam"
+      ],
+      "group": "europe",
+      "lat": 52.31,
+      "lon": 4.76,
+      "country": "NL"
+    },
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    }
+  ]
+}
