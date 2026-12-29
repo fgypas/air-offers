@@ -1,0 +1,94 @@
+{
+  "id": "20261229-bsl-ber-20270226",
+  "written_on": "2026-12-29",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-BER-20270226",
+    "origin": "BSL",
+    "destination": "BER",
+    "airline": "Wizz Air",
+    "depart": "2027-02-26",
+    "return_date": "2027-03-07",
+    "price_eur": 99,
+    "typical_eur": 213,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/BSL2602BER07031?t=W618036534001803673500000335BSLBUDBER18043998001804405200000090BERBSL_b825c7e0d9b42c240752467b01758645_8674&search_date=27122026&expected_price_uuid=01a2b78a-f388-8040-6985-034feed1bc62&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Po_OzWFIPJJ-hLZpBJnu0Q&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=99&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Φθηνές πτήσεις Βασιλεία – Βερολίνο από 99 €",
+      "summary": "Ταξίδι 9 νύχτες με την Wizz Air, 26 Φεβ – 7 Μαρ 2027: 99 € αντί για τα συνηθισμένα 213 €.",
+      "paragraphs": [
+        "Η διαδρομή Βασιλεία – Βερολίνο κοστίζει συνήθως γύρω στα 213 €. Αυτή τη στιγμή η Wizz Air έχει εισιτήριο με επιστροφή στα 99 € – 54% λιγότερο.",
+        "Αναχώρηση την Παρασκευή 26 Φεβρουαρίου 2027 και επιστροφή την Κυριακή 7 Μαρτίου 2027 – 9 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Günstig von Basel nach Berlin: ab 99 €",
+      "summary": "9 Nächte unterwegs mit Wizz Air, 26. Feb. – 7. März 2027: 99 € statt der üblichen 213 €.",
+      "paragraphs": [
+        "Die Strecke Basel – Berlin kostet meist um die 213 €. Gerade bietet Wizz Air einen Hin- und Rückflug für 99 € an – 54 % günstiger.",
+        "Hinflug am Freitag, 26. Februar 2027, Rückflug am Sonntag, 7. März 2027 – 9 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Vols pas chers Bâle – Berlin dès 99 €",
+      "summary": "Un voyage de 9 nuits avec Wizz Air, 26 févr. – 7 mars 2027 : 99 € au lieu des 213 € habituels.",
+      "paragraphs": [
+        "La ligne Bâle – Berlin coûte généralement autour de 213 €. En ce moment, Wizz Air propose un aller-retour à 99 €, soit 54 % de moins.",
+        "Départ le vendredi 26 février 2027, retour le dimanche 7 mars 2027 – 9 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Voli economici Basilea – Berlino da 99 €",
+      "summary": "Un viaggio di 9 notti con Wizz Air, 26 feb – 7 mar 2027: 99 € invece dei soliti 213 €.",
+      "paragraphs": [
+        "La tratta Basilea – Berlino costa in genere intorno ai 213 €. In questo momento Wizz Air offre un volo di andata e ritorno a 99 €, il 54% in meno.",
+        "Partenza venerdì 26 febbraio 2027, ritorno domenica 7 marzo 2027 – 9 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Cheap flights from Basel to Berlin from €99",
+      "summary": "9 nights away with Wizz Air, 26 Feb – 7 Mar 2027: €99 instead of the usual €213.",
+      "paragraphs": [
+        "Flights between Basel and Berlin usually cost around €213. Right now Wizz Air has a round trip for €99 – 54% less.",
+        "You'd fly out on Friday 26 February 2027 and come back on Sunday 7 March 2027 – 9 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "BER",
+      "names": [
+        "Βερολίνο",
+        "Berlin",
+        "Berlin",
+        "Berlino",
+        "Berlin"
+      ],
+      "group": "europe",
+      "lat": 52.37,
+      "lon": 13.5,
+      "country": "DE"
+    }
+  ]
+}

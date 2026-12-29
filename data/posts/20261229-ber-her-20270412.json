@@ -1,0 +1,94 @@
+{
+  "id": "20261229-ber-her-20270412",
+  "written_on": "2026-12-29",
+  "written_by": "template",
+  "fare": {
+    "id": "BER-HER-20270412",
+    "origin": "BER",
+    "destination": "HER",
+    "airline": "easyJet",
+    "depart": "2027-04-12",
+    "return_date": "2027-04-18",
+    "price_eur": 135,
+    "typical_eur": 231,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/BER1204HER18041?t=U218075141001807529100000190BERHER18080913001808128500000680HERLGWBER_f8eed51f99ac4eae202c7e2c6a612150_11727&search_date=29122026&expected_price_uuid=01a2c376-d963-8031-2431-5200aade4b0c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=U30uFHO_CM8G6r6mLhYSlQ&expected_price_source=share&expected_price_currency=eur&expected_price=135&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βερολίνο – Ηράκλειο με επιστροφή μόνο 135 €",
+      "summary": "Ταξίδι 6 νύχτες με την easyJet, 12 – 18 Απρ 2027: 135 € αντί για τα συνηθισμένα 231 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Βερολίνο – Ηράκλειο με την easyJet στα 135 €. Συνήθως η διαδρομή κοστίζει γύρω στα 231 €, άρα είναι 42% φθηνότερα.",
+        "Αναχώρηση την Δευτέρα 12 Απριλίου 2027 και επιστροφή την Κυριακή 18 Απριλίου 2027 – 6 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Berlin – Heraklion retour für nur 135 €",
+      "summary": "6 Nächte unterwegs mit easyJet, 12. – 18. Apr. 2027: 135 € statt der üblichen 231 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Berlin nach Heraklion mit easyJet für 135 € gefunden. Normalerweise kostet die Strecke rund 231 € – das sind 42 % weniger.",
+        "Hinflug am Montag, 12. April 2027, Rückflug am Sonntag, 18. April 2027 – 6 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Berlin – Héraklion aller-retour pour seulement 135 €",
+      "summary": "Un voyage de 6 nuits avec easyJet, 12 – 18 avr. 2027 : 135 € au lieu des 231 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Berlin – Héraklion avec easyJet à 135 €. D’habitude, cette ligne coûte environ 231 € : c’est 42 % de moins.",
+        "Départ le lundi 12 avril 2027, retour le dimanche 18 avril 2027 – 6 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Berlino – Heraklion andata e ritorno a soli 135 €",
+      "summary": "Un viaggio di 6 notti con easyJet, 12 – 18 apr 2027: 135 € invece dei soliti 231 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Berlino – Heraklion con easyJet a 135 €. Di solito la tratta costa circa 231 €: il 42% in meno.",
+        "Partenza lunedì 12 aprile 2027, ritorno domenica 18 aprile 2027 – 6 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Berlin to Heraklion and back for just €135",
+      "summary": "6 nights away with easyJet, 12 – 18 Apr 2027: €135 instead of the usual €231.",
+      "paragraphs": [
+        "We found a round trip from Berlin to Heraklion with easyJet for €135. This route usually costs around €231, so that's 42% less.",
+        "You'd fly out on Monday 12 April 2027 and come back on Sunday 18 April 2027 – 6 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BER",
+      "names": [
+        "Βερολίνο",
+        "Berlin",
+        "Berlin",
+        "Berlino",
+        "Berlin"
+      ],
+      "group": "europe",
+      "lat": 52.37,
+      "lon": 13.5,
+      "country": "DE"
+    },
+    {
+      "code": "HER",
+      "names": [
+        "Ηράκλειο",
+        "Heraklion",
+        "Héraklion",
+        "Heraklion",
+        "Heraklion"
+      ],
+      "group": "gr",
+      "lat": 35.34,
+      "lon": 25.18,
+      "country": "GR"
+    }
+  ]
+}

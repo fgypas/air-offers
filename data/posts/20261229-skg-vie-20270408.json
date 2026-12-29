@@ -1,0 +1,94 @@
+{
+  "id": "20261229-skg-vie-20270408",
+  "written_on": "2026-12-29",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-VIE-20270408",
+    "origin": "SKG",
+    "destination": "VIE",
+    "airline": "Ryanair",
+    "depart": "2027-04-08",
+    "return_date": "2027-04-15",
+    "price_eur": 92,
+    "typical_eur": 173,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/SKG0804VIE15041?t=FR18071640001807167300000115SKGVIE18077736001807783500000105VIESKG_1808f1bfcfad861fc80e69a7d9a56fb1_8023&search_date=29122026&expected_price_uuid=01a2c373-2d84-8030-a5d8-ef5811cde888&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=izQPRZYSPq0YY4d4BDXGng&expected_price_source=share&expected_price_currency=eur&expected_price=92&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Φθηνές πτήσεις Θεσσαλονίκη – Βιέννη από 92 €",
+      "summary": "Ταξίδι 7 νύχτες με την Ryanair, 8 – 15 Απρ 2027: 92 € αντί για τα συνηθισμένα 173 €.",
+      "paragraphs": [
+        "Η διαδρομή Θεσσαλονίκη – Βιέννη κοστίζει συνήθως γύρω στα 173 €. Αυτή τη στιγμή η Ryanair έχει εισιτήριο με επιστροφή στα 92 € – 47% λιγότερο.",
+        "Αναχώρηση την Πέμπτη 8 Απριλίου 2027 και επιστροφή την Πέμπτη 15 Απριλίου 2027 – 7 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Günstig von Thessaloniki nach Wien: ab 92 €",
+      "summary": "7 Nächte unterwegs mit Ryanair, 8. – 15. Apr. 2027: 92 € statt der üblichen 173 €.",
+      "paragraphs": [
+        "Die Strecke Thessaloniki – Wien kostet meist um die 173 €. Gerade bietet Ryanair einen Hin- und Rückflug für 92 € an – 47 % günstiger.",
+        "Hinflug am Donnerstag, 8. April 2027, Rückflug am Donnerstag, 15. April 2027 – 7 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Vols pas chers Thessalonique – Vienne dès 92 €",
+      "summary": "Un voyage de 7 nuits avec Ryanair, 8 – 15 avr. 2027 : 92 € au lieu des 173 € habituels.",
+      "paragraphs": [
+        "La ligne Thessalonique – Vienne coûte généralement autour de 173 €. En ce moment, Ryanair propose un aller-retour à 92 €, soit 47 % de moins.",
+        "Départ le jeudi 8 avril 2027, retour le jeudi 15 avril 2027 – 7 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Voli economici Salonicco – Vienna da 92 €",
+      "summary": "Un viaggio di 7 notti con Ryanair, 8 – 15 apr 2027: 92 € invece dei soliti 173 €.",
+      "paragraphs": [
+        "La tratta Salonicco – Vienna costa in genere intorno ai 173 €. In questo momento Ryanair offre un volo di andata e ritorno a 92 €, il 47% in meno.",
+        "Partenza giovedì 8 aprile 2027, ritorno giovedì 15 aprile 2027 – 7 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Cheap flights from Thessaloniki to Vienna from €92",
+      "summary": "7 nights away with Ryanair, 8 – 15 Apr 2027: €92 instead of the usual €173.",
+      "paragraphs": [
+        "Flights between Thessaloniki and Vienna usually cost around €173. Right now Ryanair has a round trip for €92 – 47% less.",
+        "You'd fly out on Thursday 8 April 2027 and come back on Thursday 15 April 2027 – 7 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    },
+    {
+      "code": "VIE",
+      "names": [
+        "Βιέννη",
+        "Wien",
+        "Vienne",
+        "Vienna",
+        "Vienna"
+      ],
+      "group": "europe",
+      "lat": 48.11,
+      "lon": 16.57,
+      "country": "AT"
+    }
+  ]
+}

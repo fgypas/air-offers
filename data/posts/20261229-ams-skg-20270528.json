@@ -1,0 +1,94 @@
+{
+  "id": "20261229-ams-skg-20270528",
+  "written_on": "2026-12-29",
+  "written_by": "template",
+  "fare": {
+    "id": "AMS-SKG-20270528",
+    "origin": "AMS",
+    "destination": "SKG",
+    "airline": "TAROM",
+    "depart": "2027-05-28",
+    "return_date": "2027-06-03",
+    "price_eur": 149,
+    "typical_eur": 276,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/AMS2805SKG03061?t=RO18115344001811596800000980AMSOTPSKG18120324001812048900000335SKGOTPAMS_b554a5a18a445f81a3173ed87246ecdb_13104&search_date=28122026&expected_price_uuid=01a2bd4e-ae92-8031-604d-54ae91d6a7c0&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_MDvnRxl9hYYFDMWCXcEZg&expected_price_source=share&expected_price_currency=eur&expected_price=149&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Άμστερνταμ – Θεσσαλονίκη: 149 € με επιστροφή, 46% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 6 νύχτες με την TAROM, 28 Μαΐ – 3 Ιουν 2027: 149 € αντί για τα συνηθισμένα 276 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για άνοιξη, αυτή η τιμή αξίζει μια ματιά: Άμστερνταμ – Θεσσαλονίκη και πίσω με 149 €, ενώ συνήθως κοστίζει περίπου 276 €.",
+        "Αναχώρηση την Παρασκευή 28 Μαΐου 2027 και επιστροφή την Πέμπτη 3 Ιουνίου 2027 – 6 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Amsterdam – Thessaloniki: 149 € retour, 46 % unter dem üblichen Preis",
+      "summary": "6 Nächte unterwegs mit TAROM, 28. Mai – 3. Juni 2027: 149 € statt der üblichen 276 €.",
+      "paragraphs": [
+        "Falls Sie für den Frühling eine Reise planen, lohnt sich ein Blick: Amsterdam – Thessaloniki und zurück für 149 €, sonst kostet die Strecke etwa 276 €.",
+        "Hinflug am Freitag, 28. Mai 2027, Rückflug am Donnerstag, 3. Juni 2027 – 6 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Amsterdam – Thessalonique : 149 € aller-retour, 46 % sous le prix habituel",
+      "summary": "Un voyage de 6 nuits avec TAROM, 28 mai – 3 juin 2027 : 149 € au lieu des 276 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir ce printemps, ce prix mérite un coup d’œil : Amsterdam – Thessalonique aller-retour pour 149 €, alors que la ligne coûte d’habitude environ 276 €.",
+        "Départ le vendredi 28 mai 2027, retour le jeudi 3 juin 2027 – 6 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Amsterdam – Salonicco: 149 € andata e ritorno, il 46% sotto il solito prezzo",
+      "summary": "Un viaggio di 6 notti con TAROM, 28 mag – 3 giu 2027: 149 € invece dei soliti 276 €.",
+      "paragraphs": [
+        "Se pensavi di partire questa primavera, questo prezzo merita un’occhiata: Amsterdam – Salonicco andata e ritorno a 149 €, mentre di solito la tratta costa circa 276 €.",
+        "Partenza venerdì 28 maggio 2027, ritorno giovedì 3 giugno 2027 – 6 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Amsterdam – Thessaloniki: €149 return, 46% under the usual price",
+      "summary": "6 nights away with TAROM, 28 May – 3 Jun 2027: €149 instead of the usual €276.",
+      "paragraphs": [
+        "If you've been thinking about a trip this spring, this one is worth a look: Amsterdam to Thessaloniki and back for €149, when the route usually costs about €276.",
+        "You'd fly out on Friday 28 May 2027 and come back on Thursday 3 June 2027 – 6 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "AMS",
+      "names": [
+        "Άμστερνταμ",
+        "Amsterdam",
+        "Amsterdam",
+        "Amsterdam",
+        "Amsterdam"
+      ],
+      "group": "europe",
+      "lat": 52.31,
+      "lon": 4.76,
+      "country": "NL"
+    },
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    }
+  ]
+}

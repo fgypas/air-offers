@@ -1,0 +1,94 @@
+{
+  "id": "20261229-zrh-suf-20270103",
+  "written_on": "2026-12-29",
+  "written_by": "template",
+  "fare": {
+    "id": "ZRH-SUF-20270103",
+    "origin": "ZRH",
+    "destination": "SUF",
+    "airline": "ITA Airways",
+    "depart": "2027-01-03",
+    "return_date": "2027-01-20",
+    "price_eur": 165,
+    "typical_eur": 313,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/ZRH0301SUF20011?t=AZ17990034001799017500000235ZRHFCOSUF18004257001800439500000230SUFFCOZRH_863b85e277d4179f577c041c0f6a8113_14373&search_date=29122026&expected_price_uuid=01a2c387-106f-8040-a90a-4b169eaacfb8&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0gNquB2lzn4x1fKbOdXzhw&expected_price_source=share&expected_price_currency=eur&expected_price=165&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Ζυρίχη – Λαμετσία Τέρμε με επιστροφή μόνο 165 €",
+      "summary": "Ταξίδι 17 νύχτες με την ITA Airways, 3 – 20 Ιαν 2027: 165 € αντί για τα συνηθισμένα 313 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Ζυρίχη – Λαμετσία Τέρμε με την ITA Airways στα 165 €. Συνήθως η διαδρομή κοστίζει γύρω στα 313 €, άρα είναι 47% φθηνότερα.",
+        "Αναχώρηση την Κυριακή 3 Ιανουαρίου 2027 και επιστροφή την Τετάρτη 20 Ιανουαρίου 2027 – 17 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Zürich – Lamezia Terme retour für nur 165 €",
+      "summary": "17 Nächte unterwegs mit ITA Airways, 3. – 20. Jan. 2027: 165 € statt der üblichen 313 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Zürich nach Lamezia Terme mit ITA Airways für 165 € gefunden. Normalerweise kostet die Strecke rund 313 € – das sind 47 % weniger.",
+        "Hinflug am Sonntag, 3. Januar 2027, Rückflug am Mittwoch, 20. Januar 2027 – 17 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Zurich – Lamezia Terme aller-retour pour seulement 165 €",
+      "summary": "Un voyage de 17 nuits avec ITA Airways, 3 – 20 janv. 2027 : 165 € au lieu des 313 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Zurich – Lamezia Terme avec ITA Airways à 165 €. D’habitude, cette ligne coûte environ 313 € : c’est 47 % de moins.",
+        "Départ le dimanche 3 janvier 2027, retour le mercredi 20 janvier 2027 – 17 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Zurigo – Lamezia Terme andata e ritorno a soli 165 €",
+      "summary": "Un viaggio di 17 notti con ITA Airways, 3 – 20 gen 2027: 165 € invece dei soliti 313 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Zurigo – Lamezia Terme con ITA Airways a 165 €. Di solito la tratta costa circa 313 €: il 47% in meno.",
+        "Partenza domenica 3 gennaio 2027, ritorno mercoledì 20 gennaio 2027 – 17 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Zurich to Lamezia Terme and back for just €165",
+      "summary": "17 nights away with ITA Airways, 3 – 20 Jan 2027: €165 instead of the usual €313.",
+      "paragraphs": [
+        "We found a round trip from Zurich to Lamezia Terme with ITA Airways for €165. This route usually costs around €313, so that's 47% less.",
+        "You'd fly out on Sunday 3 January 2027 and come back on Wednesday 20 January 2027 – 17 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ZRH",
+      "names": [
+        "Ζυρίχη",
+        "Zürich",
+        "Zurich",
+        "Zurigo",
+        "Zurich"
+      ],
+      "group": "ch",
+      "lat": 47.46,
+      "lon": 8.55,
+      "country": "CH"
+    },
+    {
+      "code": "SUF",
+      "names": [
+        "Λαμετσία Τέρμε",
+        "Lamezia Terme",
+        "Lamezia Terme",
+        "Lamezia Terme",
+        "Lamezia Terme"
+      ],
+      "group": "europe",
+      "lat": 38.962812,
+      "lon": 16.309211,
+      "country": "IT"
+    }
+  ]
+}

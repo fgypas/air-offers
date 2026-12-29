@@ -1,0 +1,94 @@
+{
+  "id": "20261229-gva-sto-20270320",
+  "written_on": "2026-12-29",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-STO-20270320",
+    "origin": "GVA",
+    "destination": "STO",
+    "airline": "easyJet",
+    "depart": "2027-03-20",
+    "return_date": "2027-03-23",
+    "price_eur": 126,
+    "typical_eur": 331,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/GVA2003STO23031?t=FR18055314001805581200000830GVASTNARN18057816001805820000000640ARNSTNLTNGVA_a3e5d3e821f453a4eca8fe08860c1c24_10958&search_date=29122026&expected_price_uuid=01a2c119-2b94-8040-a4ed-3fcec5dd27e3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wmPTgA4xpCcFv3hxe1h6vw&expected_price_source=share&expected_price_currency=eur&expected_price=126&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Φθηνές πτήσεις Γενεύη – Στοκχόλμη από 126 €",
+      "summary": "Ένα μεγάλο Σαββατοκύριακο με την easyJet, 20 – 23 Μαρ 2027: 126 € αντί για τα συνηθισμένα 331 €.",
+      "paragraphs": [
+        "Η διαδρομή Γενεύη – Στοκχόλμη κοστίζει συνήθως γύρω στα 331 €. Αυτή τη στιγμή η easyJet έχει εισιτήριο με επιστροφή στα 126 € – 62% λιγότερο.",
+        "Αναχώρηση το Σάββατο 20 Μαρτίου 2027 και επιστροφή την Τρίτη 23 Μαρτίου 2027 – 3 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Günstig von Genf nach Stockholm: ab 126 €",
+      "summary": "Ein verlängertes Wochenende mit easyJet, 20. – 23. März 2027: 126 € statt der üblichen 331 €.",
+      "paragraphs": [
+        "Die Strecke Genf – Stockholm kostet meist um die 331 €. Gerade bietet easyJet einen Hin- und Rückflug für 126 € an – 62 % günstiger.",
+        "Hinflug am Samstag, 20. März 2027, Rückflug am Dienstag, 23. März 2027 – 3 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Vols pas chers Genève – Stockholm dès 126 €",
+      "summary": "Un week-end prolongé avec easyJet, 20 – 23 mars 2027 : 126 € au lieu des 331 € habituels.",
+      "paragraphs": [
+        "La ligne Genève – Stockholm coûte généralement autour de 331 €. En ce moment, easyJet propose un aller-retour à 126 €, soit 62 % de moins.",
+        "Départ le samedi 20 mars 2027, retour le mardi 23 mars 2027 – 3 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Voli economici Ginevra – Stoccolma da 126 €",
+      "summary": "Un weekend lungo con easyJet, 20 – 23 mar 2027: 126 € invece dei soliti 331 €.",
+      "paragraphs": [
+        "La tratta Ginevra – Stoccolma costa in genere intorno ai 331 €. In questo momento easyJet offre un volo di andata e ritorno a 126 €, il 62% in meno.",
+        "Partenza sabato 20 marzo 2027, ritorno martedì 23 marzo 2027 – 3 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Cheap flights from Geneva to Stockholm from €126",
+      "summary": "A long weekend with easyJet, 20 – 23 Mar 2027: €126 instead of the usual €331.",
+      "paragraphs": [
+        "Flights between Geneva and Stockholm usually cost around €331. Right now easyJet has a round trip for €126 – 62% less.",
+        "You'd fly out on Saturday 20 March 2027 and come back on Tuesday 23 March 2027 – 3 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "STO",
+      "names": [
+        "Στοκχόλμη",
+        "Stockholm",
+        "Stockholm",
+        "Stoccolma",
+        "Stockholm"
+      ],
+      "group": "europe",
+      "lat": 59.332688,
+      "lon": 18.064573,
+      "country": "SE"
+    }
+  ]
+}

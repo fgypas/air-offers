@@ -112,6 +112,20 @@
     "country": "US"
   },
   {
+    "code": "AJA",
+    "names": [
+      "Αιάκειο",
+      "Ajaccio",
+      "Ajaccio",
+      "Ajaccio",
+      "Ajaccio"
+    ],
+    "group": "europe",
+    "lat": 41.919329,
+    "lon": 8.738655,
+    "country": "FR"
+  },
+  {
     "code": "AKL",
     "names": [
       "Όκλαντ",
@@ -166,6 +180,20 @@
     "lat": 36.753668,
     "lon": 3.058813,
     "country": "DZ"
+  },
+  {
+    "code": "ANK",
+    "names": [
+      "Άγκυρα",
+      "Ankara",
+      "Ankara",
+      "Ankara",
+      "Ankara"
+    ],
+    "group": "europe",
+    "lat": 39.933263,
+    "lon": 32.859772,
+    "country": "TR"
   },
   {
     "code": "AOK",
@@ -1498,6 +1526,20 @@
     "country": "PL"
   },
   {
+    "code": "GGG",
+    "names": [
+      "Λόνγκβιου",
+      "Longview",
+      "Longview",
+      "Longview",
+      "Longview"
+    ],
+    "group": "americas",
+    "lat": 32.386162,
+    "lon": -94.8758,
+    "country": "US"
+  },
+  {
     "code": "GNY",
     "names": [
       "Golgen",
@@ -1608,6 +1650,20 @@
     "lat": 52.371968,
     "lon": 9.73571,
     "country": "DE"
+  },
+  {
+    "code": "HAK",
+    "names": [
+      "Χαϊκού",
+      "Haikou",
+      "Haikou",
+      "Haikou",
+      "Haikou"
+    ],
+    "group": "asia",
+    "lat": 20.034268,
+    "lon": 110.346595,
+    "country": "CN"
   },
   {
     "code": "HAM",
@@ -2123,8 +2179,8 @@
       "Kittila"
     ],
     "group": "europe",
-    "lat": 67.695946,
-    "lon": 24.859028,
+    "lat": 67.666639,
+    "lon": 24.883583,
     "country": "FI"
   },
   {
@@ -2842,6 +2898,20 @@
     "country": "IT"
   },
   {
+    "code": "NBO",
+    "names": [
+      "Ναϊρόμπι",
+      "Nairobi",
+      "Nairobi",
+      "Nairobi",
+      "Nairobi"
+    ],
+    "group": "africa",
+    "lat": -1.283233,
+    "lon": 36.816656,
+    "country": "KE"
+  },
+  {
     "code": "NCE",
     "names": [
       "Νίκαια",
@@ -3288,6 +3358,20 @@
     "lat": 9.763943,
     "lon": 118.747338,
     "country": "PH"
+  },
+  {
+    "code": "PPT",
+    "names": [
+      "Παπεέτε",
+      "Papeete",
+      "Papeete",
+      "Papeete",
+      "Papeete"
+    ],
+    "group": "oceania",
+    "lat": -17.539624,
+    "lon": -149.568877,
+    "country": "PF"
   },
   {
     "code": "PQC",
