@@ -58,13 +58,21 @@ const FAVICON: &str = r##"<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6
 const STYLE: &str = include_str!("../assets/style.css");
 const SITE_JS: &str = include_str!("../assets/site.js");
 const FINDER_JS: &str = include_str!("../assets/finder.js");
+const SERVICE_WORKER: &str = include_str!("../assets/sw.js");
+/// App icons, served from the root like the favicon.
+const ICONS: [(&str, &[u8]); 4] = [
+    ("icon-192.png", include_bytes!("../assets/icons/icon-192.png")),
+    ("icon-512.png", include_bytes!("../assets/icons/icon-512.png")),
+    ("maskable-512.png", include_bytes!("../assets/icons/maskable-512.png")),
+    ("apple-touch-icon.png", include_bytes!("../assets/icons/apple-touch-icon.png")),
+];
 
 /// A short fingerprint of the stylesheet and scripts, added to their links, so a page always
 /// loads the versions it was built with rather than an older copy from the browser's cache.
 fn asset_version() -> String {
     // FNV-1a: stable across builds and Rust versions.
     let mut h: u32 = 0x811c_9dc5;
-    for b in [STYLE, SITE_JS, FINDER_JS].concat().bytes() {
+    for b in [STYLE, SITE_JS, FINDER_JS, SERVICE_WORKER].concat().bytes() {
         h = (h ^ u32::from(b)).wrapping_mul(0x0100_0193);
     }
     format!("{h:08x}")
@@ -82,6 +90,11 @@ pub fn build(fares: &FareSet, all_posts: &[Post], history: &History, out: &Path)
     fs::write(out.join("assets/finder.js"), FINDER_JS)?;
     fs::write(out.join("index.html"), language_chooser())?;
     fs::write(out.join("favicon.svg"), FAVICON)?;
+    for (name, bytes) in ICONS {
+        fs::write(out.join(name), bytes)?;
+    }
+    // At the root, so it covers every page.
+    fs::write(out.join("sw.js"), SERVICE_WORKER.replace("__VERSION__", &asset_version()))?;
     fs::write(out.join("404.html"), not_found_page())?;
     fs::write(
         out.join("robots.txt"),
@@ -119,6 +132,8 @@ pub fn build(fares: &FareSet, all_posts: &[Post], history: &History, out: &Path)
         let home = &listed[..listed.len().min(HOME_LIMIT)];
         fs::write(dir.join("index.html"), home_page(lang, fares, home, &routes))?;
         fs::write(dir.join("finder.html"), finder_page(lang, fares))?;
+        fs::write(dir.join("manifest.webmanifest"), manifest(lang))?;
+        fs::write(dir.join("offline.html"), offline_page(lang, fares))?;
         fs::write(dir.join("about.html"), about::about_page(lang, fares))?;
         sitemap.push(format!("{}/about.html", lang.code()));
         pages += 1;
@@ -226,6 +241,10 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
 <link rel="alternate" hreflang="x-default" href="{site}/">
 <link rel="alternate" type="application/rss+xml" title="Air Offers ({code})" href="{root}{code}/feed.xml">
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="{root}{code}/manifest.webmanifest">
+<link rel="apple-touch-icon" href="{root}apple-touch-icon.png">
+<meta name="theme-color" content="rgb(251,248,243)" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="rgb(11,18,32)" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Air Offers">
 <meta property="og:title" content="{title}">
@@ -249,6 +268,7 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
   <div class="langs">{switcher}</div>
 </header>
 {banner}
+<div class="offline-bar" role="status">{offline_bar}</div>
 <main>
 {body}
 </main>
@@ -258,6 +278,7 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
     <nav><a href="{root}{code}/index.html">{offers}</a><a href="{root}{code}/finder.html">{finder}</a><a href="{root}{code}/{hol_page}">{hol}</a><a href="{root}{code}/about.html">{about}</a></nav>
   </div>
   <p class="foot-trust">{trust_only} {trust_pay}</p>
+  <p><button id="install" class="button light" type="button" hidden>{install}</button></p>
   <p>{footer} · {updated}</p>
   <p class="small">{advisory}</p>
 </footer>
@@ -276,6 +297,8 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
         trust_pay = esc(t(lang, "trust_pay")),
         footer = esc(t(lang, "footer")),
         updated = esc(&updated),
+        install = esc(t(lang, "install_app")),
+        offline_bar = esc(&t(lang, "offline_bar").replace("{d}", &fmt_date(lang, fares.generated_on))),
         locale = lang.locale(),
         advisory = advisory_note(lang),
     )
@@ -560,6 +583,43 @@ fn finder_page(lang: Lang, fares: &FareSet) -> String {
         data = script_json(&data),
     );
     page(lang, fares, "finder.html", t(lang, "nav_finder"), t(lang, "finder_intro"), &body)
+}
+
+/// The web app manifest: what makes the site installable. All languages share one app id.
+fn manifest(lang: Lang) -> String {
+    let icon = |src: &str, size: u32, purpose: &str| {
+        serde_json::json!({ "src": format!("/{src}"), "sizes": format!("{size}x{size}"), "type": "image/png", "purpose": purpose })
+    };
+    serde_json::json!({
+        "id": "/",
+        "name": "Air Offers",
+        "short_name": "Air Offers",
+        "description": t(lang, "tagline"),
+        "lang": lang.code(),
+        "start_url": format!("/{}/index.html", lang.code()),
+        "scope": "/",
+        "display": "standalone",
+        "background_color": "#fbf8f3",
+        "theme_color": "#fbf8f3",
+        "icons": [icon("icon-192.png", 192, "any"), icon("icon-512.png", 512, "any"), icon("maskable-512.png", 512, "maskable")],
+    })
+    .to_string()
+}
+
+/// Shown by the service worker for a page that is not saved on the device. Not for search.
+fn offline_page(lang: Lang, fares: &FareSet) -> String {
+    let title = t(lang, "offline_title");
+    let text = t(lang, "offline_text");
+    let body = format!(
+        r#"<h1>{}</h1>
+<p class="lead">{}</p>
+<p><a class="button" href="index.html">{}</a></p>"#,
+        esc(title),
+        esc(text),
+        esc(t(lang, "nav_offers")),
+    );
+    page(lang, fares, "offline.html", title, text, &body)
+        .replacen("<head>", "<head>\n<meta name=\"robots\" content=\"noindex\">", 1)
 }
 
 fn language_chooser() -> String {

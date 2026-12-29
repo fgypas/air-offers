@@ -38,6 +38,10 @@ sample fares are used and the site shows a "sample" banner. A full fetch takes a
   repeats the note logic in the browser; keep the two in step.
 - `src/i18n.rs`: `STRINGS` table, date and price formatting.
 - `assets/`: `style.css`, `site.js`, `finder.js`, embedded into the binary with `include_str!`.
+- `assets/sw.js`: service worker, written to the root with the asset version filled in. Pages and
+  `data/` come from the network first; opened pages are kept for offline use and shown with the
+  "saved copy" line. It must never touch other sites' requests (ads, booking). `assets/icons/`
+  and `manifest()` in `site.rs` make the site installable.
 - `data/`: committed by the daily bot (posts, history, advisories, places). `data/fares.json`
   is git-ignored and rebuilt each run.
 

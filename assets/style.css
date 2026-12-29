@@ -327,3 +327,9 @@ footer .logo { color: #39a0ff; }
 .table tbody tr:last-child > * { border-bottom: 0; }
 .table tbody th span { color: var(--muted); font-weight: 500; }
 @media (max-width: 640px) { .top nav { gap: 0; overflow-x: auto; scrollbar-width: none; } .top nav a { padding: .35rem .5rem; font-size: .85rem; white-space: nowrap; } }
+
+/* Installed app and offline copies */
+.offline-bar { display: none; padding: .6rem 1rem; text-align: center; font-size: .92rem; font-weight: 600; background: var(--sun); color: #0e1a2b; }
+[data-offline] .offline-bar { display: block; }
+footer #install:not([hidden]) { display: inline-flex; border: 0; font: inherit; font-weight: 600; cursor: pointer; }
+footer #install[hidden] { display: none; }
