@@ -12,6 +12,7 @@ use crate::places::{self, Group, OriginKind, PLACES};
 use crate::about;
 use crate::history::History;
 use crate::holidays;
+use crate::matches::{self, Match};
 use crate::routes::{self, Route};
 use crate::writer::Post;
 use std::collections::BTreeMap;
@@ -78,7 +79,7 @@ fn asset_version() -> String {
     format!("{h:08x}")
 }
 
-pub fn build(fares: &FareSet, all_posts: &[Post], history: &History, out: &Path) -> std::io::Result<usize> {
+pub fn build(fares: &FareSet, all_posts: &[Post], history: &History, games: &[Match], out: &Path) -> std::io::Result<usize> {
     let posts = all_posts;
     let routes = routes::collect(fares, history);
     if out.exists() {
@@ -141,6 +142,14 @@ pub fn build(fares: &FareSet, all_posts: &[Post], history: &History, out: &Path)
             let (rel, html) = holidays::holiday_page(lang, fares, greece);
             fs::write(dir.join(rel), html)?;
             sitemap.push(format!("{}/{rel}", lang.code()));
+            pages += 1;
+        }
+        fs::create_dir_all(dir.join("teams"))?;
+        for p in matches::pages(lang, fares, games) {
+            fs::write(dir.join(&p.rel), p.html)?;
+            if p.listed {
+                sitemap.push(format!("{}/{}", lang.code(), p.rel));
+            }
             pages += 1;
         }
         fs::write(dir.join("feed.xml"), feed(lang, &listed[..listed.len().min(FEED_LIMIT)]))?;
@@ -263,6 +272,7 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
     <a href="{root}{code}/index.html">{offers}</a>
     <a href="{root}{code}/finder.html">{finder}</a>
     <a href="{root}{code}/{hol_page}">{hol}</a>
+    <a href="{root}{code}/match-trips.html">{matches}</a>
     <a href="{root}{code}/about.html">{about}</a>
   </nav>
   <div class="langs">{switcher}</div>
@@ -275,7 +285,7 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
 <footer>
   <div class="foot">
     <a class="brand" href="{root}{code}/index.html"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="currentColor"/><path fill="white" d="M51 28.5 36 26 26 10h-5l5 16-11 1.5-4-5H7l3 9.5-3 9.5h4l4-5L26 38l-5 16h5l10-16 15-2.5c2.5-.4 2.5-6.6 0-7Z"/></svg>air-offers<span>.com</span></a>
-    <nav><a href="{root}{code}/index.html">{offers}</a><a href="{root}{code}/finder.html">{finder}</a><a href="{root}{code}/{hol_page}">{hol}</a><a href="{root}{code}/about.html">{about}</a></nav>
+    <nav><a href="{root}{code}/index.html">{offers}</a><a href="{root}{code}/finder.html">{finder}</a><a href="{root}{code}/{hol_page}">{hol}</a><a href="{root}{code}/match-trips.html">{matches}</a><a href="{root}{code}/about.html">{about}</a></nav>
   </div>
   <p class="foot-trust">{trust_only} {trust_pay}</p>
   <p><button id="install" class="button light" type="button" hidden>{install}</button></p>
@@ -292,6 +302,7 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
         finder = esc(t(lang, "nav_finder")),
         hol = esc(t(lang, "nav_holidays")),
         hol_page = holidays::default_page(lang),
+        matches = esc(t(lang, "nav_matches")),
         about = esc(t(lang, "nav_about")),
         trust_only = esc(t(lang, "trust_only")),
         trust_pay = esc(t(lang, "trust_pay")),

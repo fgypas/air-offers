@@ -358,6 +358,12 @@ fn leave_text(lang: Lang, days: i64, leave: i64) -> String {
     format!("{}, {off}", t(lang, "days_away").replace("{n}", &days.to_string()))
 }
 
+/// The same for a trip from a home airport.
+pub fn trip_text(lang: Lang, origin: &str, a: NaiveDate, b: NaiveDate) -> Option<String> {
+    let s = span(region_of(origin)?, a, b, false);
+    Some(leave_text(lang, s.days, s.leave))
+}
+
 /// The holiday lines on a fare card; empty when no holiday applies.
 pub fn fare_note(lang: Lang, fare: &Fare) -> String {
     let Some(region) = region_of(&fare.origin) else {

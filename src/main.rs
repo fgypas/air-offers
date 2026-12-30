@@ -12,6 +12,7 @@ mod fares;
 mod history;
 mod holidays;
 mod i18n;
+mod matches;
 mod places;
 mod routes;
 mod site;
@@ -36,6 +37,9 @@ const ADVISORIES_FILE: &str = "data/advisories.json";
 const EXCLUSIONS_FILE: &str = "data/exclusions.json";
 /// Every place seen so far, so route pages from the history can still be named.
 const PLACES_FILE: &str = "data/places.json";
+/// Games of the clubs the site follows: from OpenLigaDB, and kept by hand.
+const MATCHES_FILE: &str = "data/matches.json";
+const MANUAL_MATCHES_FILE: &str = "data/matches-manual.json";
 const POSTS_DIR: &str = "data/posts";
 const OUT_DIR: &str = "dist";
 
@@ -125,18 +129,26 @@ async fn load_official_advisories(today: NaiveDate) -> Res<advisories::Advisorie
 async fn fetch() -> Res {
     let today = today();
     let advisories = load_advisories(today).await?;
+    let games = fetch_matches(today).await?;
     let mut set = match setting("TRAVELPAYOUTS_TOKEN", ".travelpayouts-token") {
         Some(token) => {
             let marker = setting("TRAVELPAYOUTS_MARKER", ".travelpayouts-marker");
-            let mut tp = Travelpayouts::new(token, marker);
+            let mut tp = Travelpayouts::new(token, marker.clone());
             tp.load_cities().await?;
-            let (mut fares, places) = tp.fetch(today).await?;
+            let (mut fares, mut places) = tp.fetch(today).await?;
+            let (mut match_fares, match_places) = tp.fetch_matches(today, &games).await;
+            for p in match_places {
+                if !places.iter().any(|q| q.code == p.code) {
+                    places.push(p);
+                }
+            }
             let mut history: History = match fs::read_to_string(HISTORY_FILE) {
                 Ok(json) => serde_json::from_str(&json).map_err(|e| format!("{HISTORY_FILE}: {e}"))?,
                 Err(_) => History::default(),
             };
             history.record(today, &fares);
             history.apply(&mut fares);
+            history.apply(&mut match_fares);
             fs::create_dir_all("data").map_err(|e| e.to_string())?;
             let json = serde_json::to_string_pretty(&history).map_err(|e| e.to_string())?;
             fs::write(HISTORY_FILE, json).map_err(|e| format!("{HISTORY_FILE}: {e}"))?;
@@ -146,6 +158,8 @@ async fn fetch() -> Res {
                 sample: false,
                 fares,
                 places,
+                match_fares,
+                marker,
                 excluded_countries: Default::default(),
             }
         }
@@ -158,6 +172,8 @@ async fn fetch() -> Res {
                 sample: provider.is_sample(),
                 fares,
                 places: Vec::new(),
+                match_fares: Vec::new(),
+                marker: None,
                 excluded_countries: Default::default(),
             }
         }
@@ -165,6 +181,7 @@ async fn fetch() -> Res {
     // Leave out destinations under a "Do Not Travel" advisory.
     let before = set.fares.len();
     set.fares.retain(|f| !advisories.excludes(places::get(&f.destination).country()));
+    set.match_fares.retain(|f| !advisories.excludes(places::get(&f.destination).country()));
     // The places of excluded fares stay listed, so posts saved before a country was
     // excluded can still be recognised and hidden.
     save_places(&set.places)?;
@@ -177,6 +194,30 @@ async fn fetch() -> Res {
     fs::write(FARES_FILE, json).map_err(|e| format!("{FARES_FILE}: {e}"))?;
     println!("fetch: {} fares from {} into {FARES_FILE}", set.fares.len(), set.source);
     Ok(())
+}
+
+fn load_match_file(path: &str) -> Res<matches::MatchFile> {
+    match fs::read_to_string(path) {
+        Ok(json) => serde_json::from_str(&json).map_err(|e| format!("{path}: {e}")),
+        Err(_) => Ok(matches::MatchFile::default()),
+    }
+}
+
+/// Every saved game: the fetched ones, then those kept by hand.
+fn load_matches() -> Res<Vec<matches::Match>> {
+    let mut all = load_match_file(MATCHES_FILE)?.matches;
+    all.extend(load_match_file(MANUAL_MATCHES_FILE)?.matches);
+    Ok(all)
+}
+
+/// Updates the saved games and returns them all. The hand-kept list needs new games once the
+/// last one has been played.
+async fn fetch_matches(today: NaiveDate) -> Res<Vec<matches::Match>> {
+    let file = matches::fetch(today, &load_match_file(MATCHES_FILE)?).await;
+    let json = serde_json::to_string_pretty(&file).map_err(|e| e.to_string())?;
+    fs::create_dir_all("data").map_err(|e| e.to_string())?;
+    fs::write(MATCHES_FILE, json).map_err(|e| format!("{MATCHES_FILE}: {e}"))?;
+    load_matches()
 }
 
 fn load_fares() -> Res<FareSet> {
@@ -315,7 +356,7 @@ fn build() -> Res {
         Ok(json) => serde_json::from_str(&json).map_err(|e| format!("{HISTORY_FILE}: {e}"))?,
         Err(_) => History::default(),
     };
-    let pages = site::build(&set, &posts, &history, Path::new(OUT_DIR)).map_err(|e| e.to_string())?;
+    let pages = site::build(&set, &posts, &history, &load_matches()?, Path::new(OUT_DIR)).map_err(|e| e.to_string())?;
     println!("build: {pages} pages from {} posts into {OUT_DIR}/", posts.len());
     Ok(())
 }

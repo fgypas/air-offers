@@ -47,6 +47,12 @@ pub struct FareSet {
     /// Places the fares use that are not built in.
     #[serde(default)]
     pub places: Vec<crate::places::PlaceInfo>,
+    /// Fares around upcoming matches, kept apart so they do not sway the finder or usual prices.
+    #[serde(default)]
+    pub match_fares: Vec<Fare>,
+    /// The Travelpayouts partner id, for search links.
+    #[serde(default)]
+    pub marker: Option<String>,
     /// Countries left out because of a "Do Not Travel" advisory (ISO codes).
     #[serde(default)]
     pub excluded_countries: std::collections::BTreeSet<String>,

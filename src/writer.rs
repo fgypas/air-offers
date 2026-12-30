@@ -195,6 +195,10 @@ const WEEKDAYS: [[&str; 7]; 5] = [
     ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
 ];
 
+pub fn weekday(lang: Lang, d: NaiveDate) -> &'static str {
+    WEEKDAYS[lang.index()][d.weekday().num_days_from_monday() as usize]
+}
+
 /// The season a date falls in (northern hemisphere): 0 winter, 1 spring, 2 summer, 3 autumn.
 fn season(d: NaiveDate) -> usize {
     match d.month() {

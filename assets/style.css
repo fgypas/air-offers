@@ -333,3 +333,8 @@ footer .logo { color: #39a0ff; }
 [data-offline] .offline-bar { display: block; }
 footer #install:not([hidden]) { display: inline-flex; border: 0; font: inherit; font-weight: 600; cursor: pointer; }
 footer #install[hidden] { display: none; }
+
+/* Match trips */
+.search { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .9rem; margin: .9rem 0 0; }
+.foot nav { flex-wrap: wrap; }
+@media (max-width: 640px) { .foot nav { gap: 0; margin-left: -.75rem; } }

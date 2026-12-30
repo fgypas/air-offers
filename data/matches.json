@@ -1,0 +1,414 @@
+{
+  "source": "OpenLigaDB (https://www.openligadb.de), games of Greek and Swiss clubs",
+  "license": "Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/",
+  "matches": [
+    {
+      "date": "2026-09-03",
+      "competition": "chl",
+      "home": "Graz99ers",
+      "away": "Fribourg-Gottéron"
+    },
+    {
+      "date": "2026-09-04",
+      "competition": "chl",
+      "home": "Genève-Servette",
+      "away": "Eisbären Berlin"
+    },
+    {
+      "date": "2026-09-04",
+      "competition": "chl",
+      "home": "HC Davos",
+      "away": "Storhamar Hamar"
+    },
+    {
+      "date": "2026-09-05",
+      "competition": "chl",
+      "home": "KAC Klagenfurt",
+      "away": "Fribourg-Gottéron"
+    },
+    {
+      "date": "2026-09-06",
+      "competition": "chl",
+      "home": "Genève-Servette",
+      "away": "Storhamar Hamar"
+    },
+    {
+      "date": "2026-09-06",
+      "competition": "chl",
+      "home": "HC Davos",
+      "away": "Eisbären Berlin"
+    },
+    {
+      "date": "2026-09-08",
+      "competition": "ucl",
+      "home": "AEK Athen",
+      "away": "LASK"
+    },
+    {
+      "date": "2026-09-10",
+      "competition": "chl",
+      "home": "GKS Tychy",
+      "away": "HC Davos"
+    },
+    {
+      "date": "2026-09-10",
+      "competition": "chl",
+      "home": "Skellefteå AIK",
+      "away": "Genève-Servette"
+    },
+    {
+      "date": "2026-09-11",
+      "competition": "chl",
+      "home": "Fribourg-Gottéron",
+      "away": "HC Pilsen"
+    },
+    {
+      "date": "2026-09-12",
+      "competition": "chl",
+      "home": "GKS Tychy",
+      "away": "Genève-Servette"
+    },
+    {
+      "date": "2026-09-12",
+      "competition": "chl",
+      "home": "Skellefteå AIK",
+      "away": "HC Davos"
+    },
+    {
+      "date": "2026-09-13",
+      "competition": "chl",
+      "home": "Fribourg-Gottéron",
+      "away": "Adler Mannheim"
+    },
+    {
+      "date": "2026-09-16",
+      "competition": "uel",
+      "home": "Olympiakos Piräus",
+      "away": "Jagiellonia Bialystok"
+    },
+    {
+      "date": "2026-09-17",
+      "competition": "uel",
+      "home": "OFI Kreta",
+      "away": "TSG Hoffenheim"
+    },
+    {
+      "date": "2026-10-06",
+      "competition": "chl",
+      "home": "Fribourg-Gottéron",
+      "away": "HK Nitra"
+    },
+    {
+      "date": "2026-10-06",
+      "competition": "chl",
+      "home": "Rögle Ängelholm",
+      "away": "HC Davos"
+    },
+    {
+      "date": "2026-10-06",
+      "competition": "chl",
+      "home": "Växjö Lakers",
+      "away": "Genève-Servette"
+    },
+    {
+      "date": "2026-10-14",
+      "competition": "chl",
+      "home": "Genève-Servette",
+      "away": "Kölner Haie"
+    },
+    {
+      "date": "2026-10-14",
+      "competition": "chl",
+      "home": "HC Davos",
+      "away": "Bílí Tygri Liberec"
+    },
+    {
+      "date": "2026-10-14",
+      "competition": "chl",
+      "home": "Herning Blue Fox",
+      "away": "Fribourg-Gottéron"
+    },
+    {
+      "date": "2026-10-14",
+      "competition": "ucl",
+      "home": "Shakhtar Donetsk",
+      "away": "AEK Athen"
+    },
+    {
+      "date": "2026-10-15",
+      "competition": "uecl",
+      "home": "FC Lugano",
+      "away": "Roter Stern Belgrad"
+    },
+    {
+      "date": "2026-10-15",
+      "competition": "uecl",
+      "home": "FC Twente Enschede",
+      "away": "FC Thun"
+    },
+    {
+      "date": "2026-10-15",
+      "competition": "uel",
+      "home": "Olympique Marseille",
+      "away": "Olympiakos Piräus"
+    },
+    {
+      "date": "2026-10-15",
+      "competition": "uecl",
+      "home": "Panathinaikos FC",
+      "away": "Borac Banja Luka"
+    },
+    {
+      "date": "2026-10-15",
+      "competition": "uel",
+      "home": "Stade Rennes",
+      "away": "OFI Kreta"
+    },
+    {
+      "date": "2026-10-20",
+      "competition": "ucl",
+      "home": "Manchester City",
+      "away": "AEK Athen"
+    },
+    {
+      "date": "2026-10-22",
+      "competition": "uecl",
+      "home": "FC Getafe",
+      "away": "FC Lugano"
+    },
+    {
+      "date": "2026-10-22",
+      "competition": "uecl",
+      "home": "FC Thun",
+      "away": "Hajduk Split"
+    },
+    {
+      "date": "2026-10-22",
+      "competition": "uecl",
+      "home": "FK Kairat",
+      "away": "Panathinaikos FC"
+    },
+    {
+      "date": "2026-10-22",
+      "competition": "uel",
+      "home": "OFI Kreta",
+      "away": "Bayer 04 Leverkusen"
+    },
+    {
+      "date": "2026-10-22",
+      "competition": "uel",
+      "home": "Olympiakos Piräus",
+      "away": "Sparta Prag"
+    },
+    {
+      "date": "2026-11-04",
+      "competition": "ucl",
+      "home": "AEK Athen",
+      "away": "Real Madrid"
+    },
+    {
+      "date": "2026-11-04",
+      "competition": "uel",
+      "home": "Stade Rennes",
+      "away": "Olympiakos Piräus"
+    },
+    {
+      "date": "2026-11-05",
+      "competition": "uecl",
+      "home": "FC Lugano",
+      "away": "FK Kauno Žalgiris"
+    },
+    {
+      "date": "2026-11-05",
+      "competition": "uecl",
+      "home": "FC Thun",
+      "away": "Heart of Midlothian FC"
+    },
+    {
+      "date": "2026-11-05",
+      "competition": "uel",
+      "home": "Hapoel Beer Scheva",
+      "away": "OFI Kreta"
+    },
+    {
+      "date": "2026-11-05",
+      "competition": "uecl",
+      "home": "Panathinaikos FC",
+      "away": "ZSKA Sofia"
+    },
+    {
+      "date": "2026-11-10",
+      "competition": "chl",
+      "home": "HC Davos",
+      "away": "HC Pilsen"
+    },
+    {
+      "date": "2026-11-11",
+      "competition": "chl",
+      "home": "Genève-Servette",
+      "away": "Fribourg-Gottéron"
+    },
+    {
+      "date": "2026-11-17",
+      "competition": "chl",
+      "home": "HC Pilsen",
+      "away": "HC Davos"
+    },
+    {
+      "date": "2026-11-18",
+      "competition": "chl",
+      "home": "Fribourg-Gottéron",
+      "away": "Genève-Servette"
+    },
+    {
+      "date": "2026-11-24",
+      "competition": "ucl",
+      "home": "Como 1907",
+      "away": "AEK Athen"
+    },
+    {
+      "date": "2026-11-26",
+      "competition": "uecl",
+      "home": "Ajax Amsterdam",
+      "away": "FC Thun"
+    },
+    {
+      "date": "2026-11-26",
+      "competition": "uecl",
+      "home": "FC Nordsjaelland",
+      "away": "Panathinaikos FC"
+    },
+    {
+      "date": "2026-11-26",
+      "competition": "uecl",
+      "home": "FK Jablonec",
+      "away": "FC Lugano"
+    },
+    {
+      "date": "2026-11-26",
+      "competition": "uel",
+      "home": "OFI Kreta",
+      "away": "RSC Anderlecht"
+    },
+    {
+      "date": "2026-11-26",
+      "competition": "uel",
+      "home": "Olympiakos Piräus",
+      "away": "AC Mailand"
+    },
+    {
+      "date": "2026-12-01",
+      "competition": "chl",
+      "home": "Adler Mannheim",
+      "away": "HC Davos"
+    },
+    {
+      "date": "2026-12-01",
+      "competition": "chl",
+      "home": "Fribourg-Gottéron",
+      "away": "Skellefteå AIK"
+    },
+    {
+      "date": "2026-12-08",
+      "competition": "ucl",
+      "home": "AEK Athen",
+      "away": "Galatasaray Istanbul"
+    },
+    {
+      "date": "2026-12-10",
+      "competition": "uel",
+      "home": "Benfica Lissabon",
+      "away": "OFI Kreta"
+    },
+    {
+      "date": "2026-12-10",
+      "competition": "uecl",
+      "home": "FC Kopenhagen",
+      "away": "FC Lugano"
+    },
+    {
+      "date": "2026-12-10",
+      "competition": "uecl",
+      "home": "FC Thun",
+      "away": "KAA Gent"
+    },
+    {
+      "date": "2026-12-10",
+      "competition": "uel",
+      "home": "NK Celje",
+      "away": "Olympiakos Piräus"
+    },
+    {
+      "date": "2026-12-10",
+      "competition": "uecl",
+      "home": "SC Freiburg",
+      "away": "Panathinaikos FC"
+    },
+    {
+      "date": "2026-12-15",
+      "competition": "chl",
+      "home": "HC Davos",
+      "away": "Adler Mannheim"
+    },
+    {
+      "date": "2026-12-15",
+      "competition": "chl",
+      "home": "Skellefteå AIK",
+      "away": "Fribourg-Gottéron"
+    },
+    {
+      "date": "2026-12-17",
+      "competition": "uecl",
+      "home": "FC Lugano",
+      "away": "VV Sint-Truiden"
+    },
+    {
+      "date": "2026-12-17",
+      "competition": "uecl",
+      "home": "Panathinaikos FC",
+      "away": "Brighton & Hove Albion F.C."
+    },
+    {
+      "date": "2026-12-17",
+      "competition": "uecl",
+      "home": "ZSKA Sofia",
+      "away": "FC Thun"
+    },
+    {
+      "date": "2027-01-19",
+      "competition": "ucl",
+      "home": "AEK Athen",
+      "away": "AS Rom"
+    },
+    {
+      "date": "2027-01-21",
+      "competition": "uel",
+      "home": "Olympiakos Piräus",
+      "away": "TSG Hoffenheim"
+    },
+    {
+      "date": "2027-01-21",
+      "competition": "uel",
+      "home": "SK Puntigamer Sturm Graz",
+      "away": "OFI Kreta"
+    },
+    {
+      "date": "2027-01-27",
+      "competition": "ucl",
+      "home": "Borussia Dortmund",
+      "away": "AEK Athen"
+    },
+    {
+      "date": "2027-01-28",
+      "competition": "uel",
+      "home": "OFI Kreta",
+      "away": "Lech Poznan"
+    },
+    {
+      "date": "2027-01-28",
+      "competition": "uel",
+      "home": "SC União Torreense",
+      "away": "Olympiakos Piräus"
+    }
+  ]
+}

@@ -7,7 +7,7 @@ deployment; this file covers what to know before changing things.
 ## Commands
 
 ```sh
-cargo test                                # 12 tests; run before every push
+cargo test                                # 15 tests; run before every push
 cargo run --release -- fetch              # fares, travel warnings, price history -> data/
 cargo run --release -- write [--max N] [--no-ai]   # new deal posts -> data/posts/
 cargo run --release -- build              # static site -> dist/
@@ -16,8 +16,8 @@ cd dist && python3 -m http.server 8766    # preview locally
 ```
 
 `fetch` needs `TRAVELPAYOUTS_TOKEN` (env or the git-ignored `.travelpayouts-token`); without it,
-sample fares are used and the site shows a "sample" banner. A full fetch takes about a minute
-(12 origins x 6 months of requests). `write` uses Claude (`claude-opus-5-5`) when
+sample fares are used and the site shows a "sample" banner. A full fetch takes a few minutes
+(12 origins x 6 months of requests, plus the routes to upcoming matches). `write` uses Claude (`claude-opus-5-5`) when
 `ANTHROPIC_API_KEY` is set, otherwise template posts.
 
 ## Layout
@@ -36,6 +36,9 @@ sample fares are used and the site shows a "sample" banner. A full fetch takes a
 - `src/holidays.rs`: public and school holidays for Greece and the 26 cantons, the notes on
   fare cards, the finder's holiday data and the `holidays-*.html` pages. `assets/finder.js`
   repeats the note logic in the browser; keep the two in step.
+- `src/matches.rs`: match trips (`match-trips.html`, `teams/*.html`): European games of Greek and
+  Swiss clubs with fares around them. Football and hockey come from OpenLigaDB into
+  `data/matches.json`; basketball is `data/matches-manual.json`, kept by hand.
 - `src/i18n.rs`: `STRINGS` table, date and price formatting.
 - `assets/`: `style.css`, `site.js`, `finder.js`, embedded into the binary with `include_str!`.
 - `assets/sw.js`: service worker, written to the root with the asset version filled in. Pages and
@@ -61,6 +64,11 @@ sample fares are used and the site shows a "sample" banner. A full fetch takes a
   holidays are calculated. Swiss school holidays are a table copied from the yearly EDK sheet
   and cover 2027 only: **add the 2028 sheet by mid-2027**. Holidays kept in only part of a
   canton get an asterisk and never count as a day off on a fare card.
+- **Match data must stay free and allowed on a commercial site.** OpenLigaDB is ODbL 1.0: keep the
+  credit on the match pages and the licence line in `data/matches.json`. Club names only, never
+  logos, and never suggest we sell match tickets. The EuroLeague list ends in April 2027: **add new
+  games by hand each season** (and the play-offs). When `fetch` warns about an unknown club, add it
+  to `CLUBS` with the airport to fly to.
 - **HTML is built with `format!` and raw strings `r#"..."#`.** A `"#` inside one ends it:
   write SVG colours as names or `rgb()` (`fill="white"`), not `fill="#fff"`. Escape all data
   with `esc()`.

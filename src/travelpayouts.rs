@@ -3,7 +3,7 @@
 //! The API returns fares cached from recent searches by Aviasales users, not live seat
 //! availability, so the site shows them as "spotted" fares with a link to check.
 
-use std::collections::HashMap;
+use std::collections::{BTreeSet, HashMap};
 use std::time::Duration;
 
 use chrono::{Datelike, Months, NaiveDate};
@@ -11,6 +11,7 @@ use serde::Deserialize;
 
 use crate::fares::Fare;
 use crate::i18n::Lang;
+use crate::matches::Match;
 use crate::places::{self, Group, OriginKind, Place, PlaceInfo, PLACES};
 
 const ENDPOINT: &str = "https://api.travelpayouts.com/aviasales/v3/prices_for_dates";
@@ -156,7 +157,7 @@ impl Travelpayouts {
             eprintln!("fetch: searching from {} ({} so far)", origin.code, fares.len());
             for month in &months {
                 calls += 1;
-                match self.query(api_code(origin), month).await {
+                match self.query(api_code(origin), None, month).await {
                     Ok(items) => {
                         for item in items {
                             if let Some(fare) = self.to_fare(&item, origin, today) {
@@ -207,10 +208,74 @@ impl Travelpayouts {
         Ok((fares, extra))
     }
 
-    async fn query(&self, origin: &str, month: &str) -> Result<Vec<Item>, String> {
-        let response = self
-            .http
-            .get(ENDPOINT)
+    /// Fares that fit upcoming matches, and the places they go to. A route that cannot be
+    /// searched is skipped: its matches get a search link instead.
+    pub async fn fetch_matches(&self, today: NaiveDate, matches: &[Match]) -> (Vec<Fare>, Vec<PlaceInfo>) {
+        let upcoming: Vec<&Match> = matches.iter().filter(|m| m.upcoming(today)).collect();
+        let mut extra: HashMap<String, PlaceInfo> = HashMap::new();
+        let mut searches = BTreeSet::new();
+        for m in &upcoming {
+            let Some(dest) = m.destination() else { continue };
+            let Some(place) = places::find(dest).or_else(|| self.city_place(dest)) else {
+                println!("::warning::matches: no city with the code {dest}");
+                continue;
+            };
+            extra.insert(dest.to_string(), place.info());
+            for origin in m.origins() {
+                for before in [1, 3] {
+                    let month = (m.date - chrono::Duration::days(before)).format("%Y-%m").to_string();
+                    searches.insert((origin, place.code, month));
+                }
+            }
+        }
+        eprintln!("fetch: {} matches, {} searches", upcoming.len(), searches.len());
+        let mut fares: HashMap<(String, NaiveDate), Fare> = HashMap::new();
+        // Three at a time: quicker, and still gentle with the API.
+        let searches: Vec<_> = searches.into_iter().collect();
+        let run = async |s: Option<&(&'static str, &'static str, String)>| {
+            let (origin, dest, month) = s?;
+            let answer = self.query(api_code(places::get(origin)), Some(api_code(places::get(dest))), month).await;
+            Some((places::get(origin), *dest, month.clone(), answer))
+        };
+        let (mut answers, mut failed_groups) = (Vec::new(), 0);
+        for group in searches.chunks(3) {
+            let (a, b, c) = tokio::join!(run(group.first()), run(group.get(1)), run(group.get(2)));
+            let group: Vec<_> = [a, b, c].into_iter().flatten().collect();
+            failed_groups += u32::from(group.iter().all(|x| x.3.is_err()));
+            answers.extend(group);
+            if failed_groups >= 3 {
+                eprintln!("fetch: the match searches keep failing; leaving out the rest");
+                break;
+            }
+            tokio::time::sleep(Duration::from_millis(200)).await;
+        }
+        for (origin, dest, month, answer) in answers {
+            match answer {
+                Ok(items) => {
+                    for fare in items.iter().filter_map(|i| self.to_fare(i, origin, today)) {
+                        if !upcoming.iter().any(|m| m.fits(&fare)) {
+                            continue;
+                        }
+                        let key = (fare.id.clone(), fare.return_date);
+                        if fares.get(&key).is_none_or(|f| fare.price_eur < f.price_eur) {
+                            fares.insert(key, fare);
+                        }
+                    }
+                }
+                Err(e) => eprintln!("fetch: {}-{dest} {month}: {e}", origin.code),
+            }
+        }
+        let mut fares: Vec<Fare> = fares.into_values().collect();
+        fares.sort_by(|a, b| (&a.id, a.return_date).cmp(&(&b.id, b.return_date)));
+        (fares, extra.into_values().filter(|p| !places::is_builtin(&p.code)).collect())
+    }
+
+    async fn query(&self, origin: &str, destination: Option<&str>, month: &str) -> Result<Vec<Item>, String> {
+        let mut request = self.http.get(ENDPOINT);
+        if let Some(d) = destination {
+            request = request.query(&[("destination", d)]);
+        }
+        let response = request
             .query(&[
                 ("origin", origin),
                 ("departure_at", month),
@@ -358,7 +423,7 @@ fn resolve(code: Option<&str>) -> Option<&'static Place> {
 }
 
 /// The code to search from: the city code where the API groups several airports.
-fn api_code(place: &Place) -> &'static str {
+pub fn api_code(place: &Place) -> &'static str {
     match place.code {
         "LHR" => "LON",
         "CDG" => "PAR",
