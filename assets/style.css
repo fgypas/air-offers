@@ -338,3 +338,7 @@ footer #install[hidden] { display: none; }
 .search { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .9rem; margin: .9rem 0 0; }
 .foot nav { flex-wrap: wrap; }
 @media (max-width: 640px) { .foot nav { gap: 0; margin-left: -.75rem; } }
+.links.games { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); margin-bottom: .75rem; }
+.links small { display: block; font-weight: 500; color: var(--muted); }
+.search + .cards { margin-top: .9rem; }
+.bridge { scroll-margin-top: 90px; }

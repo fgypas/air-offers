@@ -10,6 +10,7 @@ use std::fmt::Write as _;
 use crate::fares::{Fare, FareSet};
 use crate::history::History;
 use crate::i18n::{fmt_eur, fmt_range, stops_text, t, Lang};
+use crate::matches::Match;
 use crate::places::{self, OriginKind, Place, PLACES};
 use crate::site::{esc, page};
 
@@ -225,7 +226,7 @@ pub fn hubs() -> impl Iterator<Item = &'static Place> {
     PLACES.iter().filter(|p| p.origin != OriginKind::None)
 }
 
-pub fn hub_page(lang: Lang, set: &FareSet, routes: &BTreeMap<String, Route>, origin: &Place) -> Option<(String, String)> {
+pub fn hub_page(lang: Lang, set: &FareSet, routes: &BTreeMap<String, Route>, origin: &Place, games: &[Match]) -> Option<(String, String)> {
     let list = by_price(routes.values().filter(|r| r.origin.code == origin.code && r.cheapest().is_some()));
     if list.is_empty() {
         return None;
@@ -252,6 +253,9 @@ pub fn hub_page(lang: Lang, set: &FareSet, routes: &BTreeMap<String, Route>, ori
         }
     }
     body.push_str("</div>");
+    if origin.origin == OriginKind::Home {
+        body.push_str(&crate::matches::away_links(lang, set, games, &[origin.country()], Some(origin.code), "../"));
+    }
     let _ = write!(
         body,
         "<h2>{}</h2>{}",

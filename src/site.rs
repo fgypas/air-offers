@@ -131,7 +131,7 @@ pub fn build(fares: &FareSet, all_posts: &[Post], history: &History, games: &[Ma
         fs::create_dir_all(dir.join("flights"))?;
         fs::create_dir_all(dir.join("from"))?;
         let home = &listed[..listed.len().min(HOME_LIMIT)];
-        fs::write(dir.join("index.html"), home_page(lang, fares, home, &routes))?;
+        fs::write(dir.join("index.html"), home_page(lang, fares, home, &routes, games))?;
         fs::write(dir.join("finder.html"), finder_page(lang, fares))?;
         fs::write(dir.join("manifest.webmanifest"), manifest(lang))?;
         fs::write(dir.join("offline.html"), offline_page(lang, fares))?;
@@ -172,7 +172,7 @@ pub fn build(fares: &FareSet, all_posts: &[Post], history: &History, games: &[Ma
             pages += 1;
         }
         for hub in routes::hubs() {
-            if let Some((rel, html)) = routes::hub_page(lang, fares, &routes, hub) {
+            if let Some((rel, html)) = routes::hub_page(lang, fares, &routes, hub, games) {
                 fs::write(dir.join(&rel), html)?;
                 sitemap.push(format!("{}/{rel}", lang.code()));
                 pages += 1;
@@ -315,6 +315,15 @@ pub fn page(lang: Lang, fares: &FareSet, rel: &str, title: &str, description: &s
     )
 }
 
+/// Whose clubs the home page follows abroad: those of the country a language is mostly read in.
+fn home_clubs(lang: Lang) -> &'static [&'static str] {
+    match lang {
+        Lang::El => &["GR"],
+        Lang::En => &["GR", "CH"],
+        _ => &["CH"],
+    }
+}
+
 /// The footer line about destinations left out, with a link to the source.
 fn advisory_note(lang: Lang) -> String {
     format!(
@@ -331,7 +340,7 @@ fn route(lang: Lang, fare: &Fare) -> String {
     )
 }
 
-fn home_page(lang: Lang, fares: &FareSet, posts: &[&Post], routes: &BTreeMap<String, Route>) -> String {
+fn home_page(lang: Lang, fares: &FareSet, posts: &[&Post], routes: &BTreeMap<String, Route>, games: &[Match]) -> String {
     let mut body = format!(
         r#"<section class="hero">
   <svg class="hero-art" viewBox="0 0 400 220" aria-hidden="true">
@@ -350,8 +359,10 @@ fn home_page(lang: Lang, fares: &FareSet, posts: &[&Post], routes: &BTreeMap<Str
   </div>
 </section>
 {trust}
+{away}
 <h2 class="section">{latest}</h2>
 "#,
+        away = matches::away_links(lang, fares, games, home_clubs(lang), None, ""),
         trust = trust_strip(lang),
         n_fares = esc(&t(lang, "results").replace("{n}", &fares.fares.len().to_string())),
         updated = esc(&t(lang, "updated").replace("{d}", &fmt_date(lang, fares.generated_on))),

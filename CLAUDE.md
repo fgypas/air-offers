@@ -38,7 +38,8 @@ sample fares are used and the site shows a "sample" banner. A full fetch takes a
   repeats the note logic in the browser; keep the two in step.
 - `src/matches.rs`: match trips (`match-trips.html`, `teams/*.html`): European games of Greek and
   Swiss clubs with fares around them. Football and hockey come from OpenLigaDB into
-  `data/matches.json`; basketball is `data/matches-manual.json`, kept by hand.
+  `data/matches.json`; basketball is `data/matches-manual.json`, kept by hand. Away games come
+  first, with fares from the club's own airport: most fans live there and fly abroad.
 - `src/i18n.rs`: `STRINGS` table, date and price formatting.
 - `assets/`: `style.css`, `site.js`, `finder.js`, embedded into the binary with `include_str!`.
 - `assets/sw.js`: service worker, written to the root with the asset version filled in. Pages and

@@ -13,7 +13,7 @@ use serde::{Deserialize, Serialize};
 
 use crate::fares::{Fare, FareSet};
 use crate::holidays;
-use crate::i18n::{fmt_date, fmt_range, t, Lang};
+use crate::i18n::{fmt_date, fmt_eur, fmt_range, t, Lang};
 use crate::places::{self, OriginKind, PLACES};
 use crate::routes::fare_card;
 use crate::site::{esc, page, trust_note};
@@ -194,6 +194,13 @@ impl Match {
         }
     }
 
+    /// The followed club its fans fly abroad with; none for a home game or a derby.
+    fn travelling(&self) -> Option<&'static Team> {
+        let club = team(self.sport(), &self.away)?;
+        let dest = places::find(self.destination()?)?;
+        (dest.country() != places::get(club.airport).country()).then_some(club)
+    }
+
     /// The airports fans may fly from: every home airport in the other country, and for away
     /// games those of their own country too.
     pub fn origins(&self) -> Vec<&'static str> {
@@ -299,7 +306,8 @@ pub async fn fetch(today: NaiveDate, saved: &MatchFile) -> MatchFile {
     }
 }
 
-/// The fares to show for a match: the cheapest from each airport, three at most.
+/// The fares to show for a match: the cheapest from each airport, three at most. Away games
+/// start with the club's own airport, then its country: that is where most of its fans are.
 fn fares_for<'a>(set: &'a FareSet, m: &Match) -> Vec<&'a Fare> {
     let mut fits: Vec<&Fare> = set.match_fares.iter().chain(&set.fares).filter(|f| f.depart > set.generated_on && m.fits(f)).collect();
     fits.sort_by_key(|f| (f.price_eur, f.depart));
@@ -309,6 +317,10 @@ fn fares_for<'a>(set: &'a FareSet, m: &Match) -> Vec<&'a Fare> {
         seen.push(f.origin.clone());
         new
     });
+    if let Some(club) = m.travelling() {
+        let country = places::get(club.airport).country();
+        fits.sort_by_key(|f| (f.origin != club.airport, places::get(&f.origin).country() != country, f.price_eur));
+    }
     fits.truncate(3);
     fits
 }
@@ -340,12 +352,12 @@ fn search_button(lang: Lang, set: &FareSet, m: &Match, origin: &str, dest: &str)
 fn match_section(lang: Lang, set: &FareSet, m: &Match) -> String {
     let dest = m.destination().expect("checked in shown()");
     // The travelling club's own airport for away games; Zurich or Athens for home games.
-    let away = team(m.sport(), &m.away).map(|x| x.airport);
     let origins = m.origins();
-    let from = away.filter(|a| origins.contains(a)).or_else(|| origins.iter().copied().find(|o| matches!(*o, "ZRH" | "ATH")));
+    let from = m.travelling().map(|x| x.airport).or_else(|| origins.iter().copied().find(|o| matches!(*o, "ZRH" | "ATH")));
     let mut out = format!(
-        r#"<section class="bridge"><div class="bridge-head"><h3>{} – {}</h3><b>{} {}</b><span>{} · {}</span></div>
+        r#"<section class="bridge" id="m{}"><div class="bridge-head"><h3>{} – {}</h3><b>{} {}</b><span>{} · {}</span></div>
 <p class="where">✈ {}"#,
+        m.date,
         esc(&m.club(lang, &m.home)),
         esc(&m.club(lang, &m.away)),
         weekday(lang, m.date),
@@ -360,15 +372,16 @@ fn match_section(lang: Lang, set: &FareSet, m: &Match) -> String {
     out.push_str("</p>");
     let fares = fares_for(set, m);
     let own_found = fares.iter().any(|f| Some(f.origin.as_str()) == from);
+    // The search from the fans' own airport comes before fares from elsewhere.
+    if let (Some(o), false) = (from, own_found) {
+        out.push_str(&search_button(lang, set, m, o, dest));
+    }
     if !fares.is_empty() {
         out.push_str(r#"<div class="cards">"#);
         for f in fares {
             out.push_str(&fare_card(lang, f));
         }
         out.push_str("</div>");
-    }
-    if let (Some(o), false) = (from, own_found) {
-        out.push_str(&search_button(lang, set, m, o, dest));
     }
     out.push_str("</section>\n");
     out
@@ -385,6 +398,60 @@ fn shown<'a>(set: &FareSet, matches: &'a [Match]) -> Vec<&'a Match> {
         .collect();
     list.sort_by_key(|m| m.date);
     list
+}
+
+/// Away games first, for fans flying abroad; then home games, for fans who live abroad.
+fn sections(lang: Lang, set: &FareSet, games: &[&Match]) -> String {
+    let (away, home): (Vec<&Match>, Vec<&Match>) = games.iter().partition(|m| m.travelling().is_some());
+    let mut out = String::new();
+    if games.is_empty() {
+        let _ = write!(out, r#"<p class="empty">{}</p>"#, esc(t(lang, "match_none")));
+    }
+    for (list, title, text) in [(away, "match_away", "match_away_text"), (home, "match_home", "match_home_text")] {
+        if list.is_empty() {
+            continue;
+        }
+        let _ = write!(out, "<h2>{}</h2>\n<p class=\"muted\">{}</p>\n", esc(t(lang, title)), esc(t(lang, text)));
+        for m in list {
+            out.push_str(&match_section(lang, set, m));
+        }
+    }
+    out
+}
+
+/// The next away games of clubs from these countries, as links to the team pages, with the
+/// lowest fare from `origin` (or from the club's own airport). `prefix` leads to the language
+/// folder. Empty when there are none.
+pub fn away_links(lang: Lang, set: &FareSet, matches: &[Match], countries: &[&str], origin: Option<&str>, prefix: &str) -> String {
+    let mut items = String::new();
+    let games = shown(set, matches).into_iter().filter_map(|m| Some((m, m.travelling()?)));
+    for (m, club) in games.filter(|(_, c)| countries.contains(&places::get(c.airport).country())).take(6) {
+        let from = origin.unwrap_or(club.airport);
+        let price = fares_for(set, m)
+            .iter()
+            .find(|f| f.origin == from)
+            .map(|f| t(lang, "from_price").replace("{p}", &fmt_eur(lang, f.price_eur)))
+            .unwrap_or_default();
+        let _ = write!(
+            items,
+            r##"<li><a href="{prefix}teams/{}.html#m{}"><span>{} – {}<small>{} · {}</small></span><span class="from">{}</span></a></li>"##,
+            club.slug,
+            m.date,
+            esc(&m.club(lang, &m.home)),
+            esc(&m.club(lang, &m.away)),
+            esc(&fmt_date(lang, m.date)),
+            esc(t(lang, m.sport())),
+            esc(&price),
+        );
+    }
+    if items.is_empty() {
+        return items;
+    }
+    format!(
+        r#"<h2 class="section">{}</h2><ul class="links games">{items}</ul><p><a href="{prefix}match-trips.html">{} →</a></p>"#,
+        esc(t(lang, "match_follow")),
+        esc(t(lang, "match_all")),
+    )
 }
 
 fn notes(lang: Lang) -> String {
@@ -426,13 +493,7 @@ pub fn pages(lang: Lang, set: &FareSet, matches: &[Match]) -> Vec<MatchPage> {
 
     let (title, intro) = (t(lang, "match_title"), t(lang, "match_intro"));
     let mut body = format!("<h1>{}</h1>\n<p class=\"lead\">{}</p>\n{}\n{chips}", esc(title), esc(intro), trust_note(lang, "about.html"));
-    let _ = write!(body, "<h2>{}</h2>", esc(t(lang, "match_next")));
-    if list.is_empty() {
-        let _ = write!(body, r#"<p class="empty">{}</p>"#, esc(t(lang, "match_none")));
-    }
-    for m in &list {
-        body.push_str(&match_section(lang, set, m));
-    }
+    body.push_str(&sections(lang, set, &list));
     body.push_str(&notes(lang));
     let rel = "match-trips.html";
     let mut out = vec![MatchPage { rel: rel.into(), html: page(lang, set, rel, title, intro, &body), listed: true }];
@@ -449,12 +510,7 @@ pub fn pages(lang: Lang, set: &FareSet, matches: &[Match]) -> Vec<MatchPage> {
             esc(intro),
             trust_note(lang, "../about.html")
         );
-        if games.is_empty() {
-            let _ = write!(body, r#"<p class="empty">{}</p>"#, esc(t(lang, "match_none")));
-        }
-        for m in games {
-            body.push_str(&match_section(lang, set, m));
-        }
+        body.push_str(&sections(lang, set, games));
         body.push_str(&notes(lang));
         let mut html = page(lang, set, &rel, &title, intro, &body);
         if games.is_empty() {
@@ -497,8 +553,12 @@ mod tests {
         assert!(!m.fits(&fare(day(2, 3), day(2, 5)))); // leaves on match day
         assert!(m.origins().contains(&"ZRH"));
         // A home game in Athens is for fans abroad.
-        let home = Match { home: "Panathinaikos".into(), away: "Real Madrid".into(), ..m };
+        let home = Match { home: "Panathinaikos".into(), away: "Real Madrid".into(), ..m.clone() };
         assert_eq!(home.origins(), ["ZRH", "GVA", "BSL"]);
+        assert!(home.travelling().is_none());
+        assert_eq!(m.travelling().map(|x| x.airport), Some("ATH"));
+        // A derby is a home game, although the away club is followed too.
+        assert!(Match { home: "Olympiacos".into(), ..m.clone() }.travelling().is_none());
     }
 
     #[test]
