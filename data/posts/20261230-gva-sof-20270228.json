@@ -1,0 +1,94 @@
+{
+  "id": "20261230-gva-sof-20270228",
+  "written_on": "2026-12-30",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-SOF-20270228",
+    "origin": "GVA",
+    "destination": "SOF",
+    "airline": "easyJet",
+    "depart": "2027-02-28",
+    "return_date": "2027-03-05",
+    "price_eur": 127,
+    "typical_eur": 244,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/GVA2802SOF05031?t=W618038067001803900000001495GVALINBGYSOF18042264001804362600002330SOFLTNGVA_bea37ae525cc05a5d041275020bbe19d_11104&search_date=29122026&expected_price_uuid=01a2c2b4-267c-8030-a2a7-5caeda6062e3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mCszsTU5wE_6-EtJpmhVUg&expected_price_source=share&expected_price_currency=eur&expected_price=127&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Γενεύη – Σόφια: 127 € με επιστροφή, 48% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 5 νύχτες με την easyJet, 28 Φεβ – 5 Μαρ 2027: 127 € αντί για τα συνηθισμένα 244 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για χειμώνα, αυτή η τιμή αξίζει μια ματιά: Γενεύη – Σόφια και πίσω με 127 €, ενώ συνήθως κοστίζει περίπου 244 €.",
+        "Αναχώρηση την Κυριακή 28 Φεβρουαρίου 2027 και επιστροφή την Παρασκευή 5 Μαρτίου 2027 – 5 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Genf – Sofia: 127 € retour, 48 % unter dem üblichen Preis",
+      "summary": "5 Nächte unterwegs mit easyJet, 28. Feb. – 5. März 2027: 127 € statt der üblichen 244 €.",
+      "paragraphs": [
+        "Falls Sie für den Winter eine Reise planen, lohnt sich ein Blick: Genf – Sofia und zurück für 127 €, sonst kostet die Strecke etwa 244 €.",
+        "Hinflug am Sonntag, 28. Februar 2027, Rückflug am Freitag, 5. März 2027 – 5 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Genève – Sofia : 127 € aller-retour, 48 % sous le prix habituel",
+      "summary": "Un voyage de 5 nuits avec easyJet, 28 févr. – 5 mars 2027 : 127 € au lieu des 244 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir cet hiver, ce prix mérite un coup d’œil : Genève – Sofia aller-retour pour 127 €, alors que la ligne coûte d’habitude environ 244 €.",
+        "Départ le dimanche 28 février 2027, retour le vendredi 5 mars 2027 – 5 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Ginevra – Sofia: 127 € andata e ritorno, il 48% sotto il solito prezzo",
+      "summary": "Un viaggio di 5 notti con easyJet, 28 feb – 5 mar 2027: 127 € invece dei soliti 244 €.",
+      "paragraphs": [
+        "Se pensavi di partire quest’inverno, questo prezzo merita un’occhiata: Ginevra – Sofia andata e ritorno a 127 €, mentre di solito la tratta costa circa 244 €.",
+        "Partenza domenica 28 febbraio 2027, ritorno venerdì 5 marzo 2027 – 5 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Geneva – Sofia: €127 return, 48% under the usual price",
+      "summary": "5 nights away with easyJet, 28 Feb – 5 Mar 2027: €127 instead of the usual €244.",
+      "paragraphs": [
+        "If you've been thinking about a trip this winter, this one is worth a look: Geneva to Sofia and back for €127, when the route usually costs about €244.",
+        "You'd fly out on Sunday 28 February 2027 and come back on Friday 5 March 2027 – 5 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "SOF",
+      "names": [
+        "Σόφια",
+        "Sofia",
+        "Sofia",
+        "Sofia",
+        "Sofia"
+      ],
+      "group": "europe",
+      "lat": 42.697608,
+      "lon": 23.32184,
+      "country": "BG"
+    }
+  ]
+}

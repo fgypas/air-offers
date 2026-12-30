@@ -1638,6 +1638,20 @@
     "country": "AT"
   },
   {
+    "code": "GYE",
+    "names": [
+      "Γουαγιακίλ",
+      "Guayaquil",
+      "Guayaquil",
+      "Guayaquil",
+      "Guayaquil"
+    ],
+    "group": "americas",
+    "lat": -2.189513,
+    "lon": -79.889074,
+    "country": "EC"
+  },
+  {
     "code": "GZP",
     "names": [
       "Αλάνγια",

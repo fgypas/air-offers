@@ -1,0 +1,94 @@
+{
+  "id": "20261230-bsl-ber-20270528",
+  "written_on": "2026-12-30",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-BER-20270528",
+    "origin": "BSL",
+    "destination": "BER",
+    "airline": "easyJet",
+    "depart": "2027-05-28",
+    "return_date": "2027-05-31",
+    "price_eur": 115,
+    "typical_eur": 213,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/BSL2805BER31051?t=U218114918001811497200000090BSLBER18117468001811751900000085BERBSL_f85225cec96833c435e04dd233b473ed_9994&search_date=29122026&expected_price_uuid=01a2bfd8-271b-8030-2991-e8f8347eb363&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7Gw836Cj0jDLW_I8nOvZPQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=115&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Βερολίνο: 115 € με επιστροφή, 46% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ένα μεγάλο Σαββατοκύριακο με την easyJet, 28 – 31 Μαΐ 2027: 115 € αντί για τα συνηθισμένα 213 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για άνοιξη, αυτή η τιμή αξίζει μια ματιά: Βασιλεία – Βερολίνο και πίσω με 115 €, ενώ συνήθως κοστίζει περίπου 213 €.",
+        "Αναχώρηση την Παρασκευή 28 Μαΐου 2027 και επιστροφή την Δευτέρα 31 Μαΐου 2027 – 3 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Basel – Berlin: 115 € retour, 46 % unter dem üblichen Preis",
+      "summary": "Ein verlängertes Wochenende mit easyJet, 28. – 31. Mai 2027: 115 € statt der üblichen 213 €.",
+      "paragraphs": [
+        "Falls Sie für den Frühling eine Reise planen, lohnt sich ein Blick: Basel – Berlin und zurück für 115 €, sonst kostet die Strecke etwa 213 €.",
+        "Hinflug am Freitag, 28. Mai 2027, Rückflug am Montag, 31. Mai 2027 – 3 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Berlin : 115 € aller-retour, 46 % sous le prix habituel",
+      "summary": "Un week-end prolongé avec easyJet, 28 – 31 mai 2027 : 115 € au lieu des 213 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir ce printemps, ce prix mérite un coup d’œil : Bâle – Berlin aller-retour pour 115 €, alors que la ligne coûte d’habitude environ 213 €.",
+        "Départ le vendredi 28 mai 2027, retour le lundi 31 mai 2027 – 3 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Berlino: 115 € andata e ritorno, il 46% sotto il solito prezzo",
+      "summary": "Un weekend lungo con easyJet, 28 – 31 mag 2027: 115 € invece dei soliti 213 €.",
+      "paragraphs": [
+        "Se pensavi di partire questa primavera, questo prezzo merita un’occhiata: Basilea – Berlino andata e ritorno a 115 €, mentre di solito la tratta costa circa 213 €.",
+        "Partenza venerdì 28 maggio 2027, ritorno lunedì 31 maggio 2027 – 3 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Basel – Berlin: €115 return, 46% under the usual price",
+      "summary": "A long weekend with easyJet, 28 – 31 May 2027: €115 instead of the usual €213.",
+      "paragraphs": [
+        "If you've been thinking about a trip this spring, this one is worth a look: Basel to Berlin and back for €115, when the route usually costs about €213.",
+        "You'd fly out on Friday 28 May 2027 and come back on Monday 31 May 2027 – 3 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "BER",
+      "names": [
+        "Βερολίνο",
+        "Berlin",
+        "Berlin",
+        "Berlino",
+        "Berlin"
+      ],
+      "group": "europe",
+      "lat": 52.37,
+      "lon": 13.5,
+      "country": "DE"
+    }
+  ]
+}
