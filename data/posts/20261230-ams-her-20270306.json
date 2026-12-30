@@ -1,0 +1,94 @@
+{
+  "id": "20261230-ams-her-20270306",
+  "written_on": "2026-12-30",
+  "written_by": "template",
+  "fare": {
+    "id": "AMS-HER-20270306",
+    "origin": "AMS",
+    "destination": "HER",
+    "airline": "Transavia",
+    "depart": "2027-03-06",
+    "return_date": "2027-03-13",
+    "price_eur": 120,
+    "typical_eur": 211,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/AMS0603HER13031?t=HV18043476001804363800000210AMSHER18049719001804982100000230HERAMS_fa6ce1e1c9dc21b7890c39bf0f5cf787_10497&search_date=28122026&expected_price_uuid=01a2bd9d-0f44-8040-a73b-a89f2171e357&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ZSJoGH7O13wUTLVVGc0AwA&expected_price_source=share&expected_price_currency=eur&expected_price=120&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Άμστερνταμ – Ηράκλειο: 120 € με επιστροφή, 43% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 7 νύχτες με την Transavia, 6 – 13 Μαρ 2027: 120 € αντί για τα συνηθισμένα 211 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για άνοιξη, αυτή η τιμή αξίζει μια ματιά: Άμστερνταμ – Ηράκλειο και πίσω με 120 €, ενώ συνήθως κοστίζει περίπου 211 €.",
+        "Αναχώρηση το Σάββατο 6 Μαρτίου 2027 και επιστροφή το Σάββατο 13 Μαρτίου 2027 – 7 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Amsterdam – Heraklion: 120 € retour, 43 % unter dem üblichen Preis",
+      "summary": "7 Nächte unterwegs mit Transavia, 6. – 13. März 2027: 120 € statt der üblichen 211 €.",
+      "paragraphs": [
+        "Falls Sie für den Frühling eine Reise planen, lohnt sich ein Blick: Amsterdam – Heraklion und zurück für 120 €, sonst kostet die Strecke etwa 211 €.",
+        "Hinflug am Samstag, 6. März 2027, Rückflug am Samstag, 13. März 2027 – 7 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Amsterdam – Héraklion : 120 € aller-retour, 43 % sous le prix habituel",
+      "summary": "Un voyage de 7 nuits avec Transavia, 6 – 13 mars 2027 : 120 € au lieu des 211 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir ce printemps, ce prix mérite un coup d’œil : Amsterdam – Héraklion aller-retour pour 120 €, alors que la ligne coûte d’habitude environ 211 €.",
+        "Départ le samedi 6 mars 2027, retour le samedi 13 mars 2027 – 7 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Amsterdam – Heraklion: 120 € andata e ritorno, il 43% sotto il solito prezzo",
+      "summary": "Un viaggio di 7 notti con Transavia, 6 – 13 mar 2027: 120 € invece dei soliti 211 €.",
+      "paragraphs": [
+        "Se pensavi di partire questa primavera, questo prezzo merita un’occhiata: Amsterdam – Heraklion andata e ritorno a 120 €, mentre di solito la tratta costa circa 211 €.",
+        "Partenza sabato 6 marzo 2027, ritorno sabato 13 marzo 2027 – 7 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Amsterdam – Heraklion: €120 return, 43% under the usual price",
+      "summary": "7 nights away with Transavia, 6 – 13 Mar 2027: €120 instead of the usual €211.",
+      "paragraphs": [
+        "If you've been thinking about a trip this spring, this one is worth a look: Amsterdam to Heraklion and back for €120, when the route usually costs about €211.",
+        "You'd fly out on Saturday 6 March 2027 and come back on Saturday 13 March 2027 – 7 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "AMS",
+      "names": [
+        "Άμστερνταμ",
+        "Amsterdam",
+        "Amsterdam",
+        "Amsterdam",
+        "Amsterdam"
+      ],
+      "group": "europe",
+      "lat": 52.31,
+      "lon": 4.76,
+      "country": "NL"
+    },
+    {
+      "code": "HER",
+      "names": [
+        "Ηράκλειο",
+        "Heraklion",
+        "Héraklion",
+        "Heraklion",
+        "Heraklion"
+      ],
+      "group": "gr",
+      "lat": 35.34,
+      "lon": 25.18,
+      "country": "GR"
+    }
+  ]
+}

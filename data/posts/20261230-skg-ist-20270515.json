@@ -1,0 +1,94 @@
+{
+  "id": "20261230-skg-ist-20270515",
+  "written_on": "2026-12-30",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-IST-20270515",
+    "origin": "SKG",
+    "destination": "IST",
+    "airline": "TAROM",
+    "depart": "2027-05-15",
+    "return_date": "2027-05-27",
+    "price_eur": 101,
+    "typical_eur": 161,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/SKG1505IST27051?t=RO18103908001810457100001105SKGOTPIST18114105001811424000000225ISTOTPSKG_c2038b286953ac7d62d16fd1b950661a_8744&search_date=30122026&expected_price_uuid=01a2c5cf-1c60-8030-ad47-fcaf2b869667&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DxXHnfU0F_stRUGfopxY2Q&expected_price_source=share&expected_price_currency=eur&expected_price=101&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Κωνσταντινούπολη: 101 € με επιστροφή, 37% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 12 νύχτες με την TAROM, 15 – 27 Μαΐ 2027: 101 € αντί για τα συνηθισμένα 161 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για άνοιξη, αυτή η τιμή αξίζει μια ματιά: Θεσσαλονίκη – Κωνσταντινούπολη και πίσω με 101 €, ενώ συνήθως κοστίζει περίπου 161 €.",
+        "Αναχώρηση το Σάββατο 15 Μαΐου 2027 και επιστροφή την Πέμπτη 27 Μαΐου 2027 – 12 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Istanbul: 101 € retour, 37 % unter dem üblichen Preis",
+      "summary": "12 Nächte unterwegs mit TAROM, 15. – 27. Mai 2027: 101 € statt der üblichen 161 €.",
+      "paragraphs": [
+        "Falls Sie für den Frühling eine Reise planen, lohnt sich ein Blick: Thessaloniki – Istanbul und zurück für 101 €, sonst kostet die Strecke etwa 161 €.",
+        "Hinflug am Samstag, 15. Mai 2027, Rückflug am Donnerstag, 27. Mai 2027 – 12 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Istanbul : 101 € aller-retour, 37 % sous le prix habituel",
+      "summary": "Un voyage de 12 nuits avec TAROM, 15 – 27 mai 2027 : 101 € au lieu des 161 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir ce printemps, ce prix mérite un coup d’œil : Thessalonique – Istanbul aller-retour pour 101 €, alors que la ligne coûte d’habitude environ 161 €.",
+        "Départ le samedi 15 mai 2027, retour le jeudi 27 mai 2027 – 12 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Istanbul: 101 € andata e ritorno, il 37% sotto il solito prezzo",
+      "summary": "Un viaggio di 12 notti con TAROM, 15 – 27 mag 2027: 101 € invece dei soliti 161 €.",
+      "paragraphs": [
+        "Se pensavi di partire questa primavera, questo prezzo merita un’occhiata: Salonicco – Istanbul andata e ritorno a 101 €, mentre di solito la tratta costa circa 161 €.",
+        "Partenza sabato 15 maggio 2027, ritorno giovedì 27 maggio 2027 – 12 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki – Istanbul: €101 return, 37% under the usual price",
+      "summary": "12 nights away with TAROM, 15 – 27 May 2027: €101 instead of the usual €161.",
+      "paragraphs": [
+        "If you've been thinking about a trip this spring, this one is worth a look: Thessaloniki to Istanbul and back for €101, when the route usually costs about €161.",
+        "You'd fly out on Saturday 15 May 2027 and come back on Thursday 27 May 2027 – 12 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    },
+    {
+      "code": "IST",
+      "names": [
+        "Κωνσταντινούπολη",
+        "Istanbul",
+        "Istanbul",
+        "Istanbul",
+        "Istanbul"
+      ],
+      "group": "europe",
+      "lat": 41.26,
+      "lon": 28.74,
+      "country": "TR"
+    }
+  ]
+}

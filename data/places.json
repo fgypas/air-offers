@@ -1960,6 +1960,20 @@
     "country": "ID"
   },
   {
+    "code": "JNB",
+    "names": [
+      "Γιοχάνεσμπουργκ",
+      "Johannesburg",
+      "Johannesbourg",
+      "Johannesburg",
+      "Johannesburg"
+    ],
+    "group": "africa",
+    "lat": -26.204003,
+    "lon": 28.047303,
+    "country": "ZA"
+  },
+  {
     "code": "JRO",
     "names": [
       "Kilimanjaro",
@@ -3439,8 +3453,8 @@
       "Panama City"
     ],
     "group": "americas",
-    "lat": 8.994269,
-    "lon": -79.518792,
+    "lat": 8.994169,
+    "lon": -79.518742,
     "country": "PA"
   },
   {
@@ -4253,6 +4267,20 @@
     "group": "asia",
     "lat": 22.543199,
     "lon": 114.057848,
+    "country": "CN"
+  },
+  {
+    "code": "TAO",
+    "names": [
+      "Τσινγκτάο",
+      "Qingdao",
+      "Qingdao",
+      "Qingdao",
+      "Qingdao"
+    ],
+    "group": "asia",
+    "lat": 36.067208,
+    "lon": 120.382625,
     "country": "CN"
   },
   {

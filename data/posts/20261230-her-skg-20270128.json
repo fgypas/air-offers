@@ -1,0 +1,94 @@
+{
+  "id": "20261230-her-skg-20270128",
+  "written_on": "2026-12-30",
+  "written_by": "template",
+  "fare": {
+    "id": "HER-SKG-20270128",
+    "origin": "HER",
+    "destination": "SKG",
+    "airline": "Sky Express",
+    "depart": "2027-01-28",
+    "return_date": "2027-02-02",
+    "price_eur": 124,
+    "typical_eur": 215,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/HER2801SKG02021?t=GQ18011262001801130700000075HERSKG18016026001801607100000075SKGHER_cf98858f1ce91adcccf81a53e4966a90_10855&search_date=30122026&expected_price_uuid=01a2c6c6-4e80-8040-2e01-6fe55a4890cd&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YBlyHRPwDUXHQDGh6_tFWg&expected_price_source=share&expected_price_currency=eur&expected_price=124&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Ηράκλειο – Θεσσαλονίκη: 124 € με επιστροφή, 42% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 5 νύχτες με την Sky Express, 28 Ιαν – 2 Φεβ 2027: 124 € αντί για τα συνηθισμένα 215 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για χειμώνα, αυτή η τιμή αξίζει μια ματιά: Ηράκλειο – Θεσσαλονίκη και πίσω με 124 €, ενώ συνήθως κοστίζει περίπου 215 €.",
+        "Αναχώρηση την Πέμπτη 28 Ιανουαρίου 2027 και επιστροφή την Τρίτη 2 Φεβρουαρίου 2027 – 5 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Heraklion – Thessaloniki: 124 € retour, 42 % unter dem üblichen Preis",
+      "summary": "5 Nächte unterwegs mit Sky Express, 28. Jan. – 2. Feb. 2027: 124 € statt der üblichen 215 €.",
+      "paragraphs": [
+        "Falls Sie für den Winter eine Reise planen, lohnt sich ein Blick: Heraklion – Thessaloniki und zurück für 124 €, sonst kostet die Strecke etwa 215 €.",
+        "Hinflug am Donnerstag, 28. Januar 2027, Rückflug am Dienstag, 2. Februar 2027 – 5 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Héraklion – Thessalonique : 124 € aller-retour, 42 % sous le prix habituel",
+      "summary": "Un voyage de 5 nuits avec Sky Express, 28 janv. – 2 févr. 2027 : 124 € au lieu des 215 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir cet hiver, ce prix mérite un coup d’œil : Héraklion – Thessalonique aller-retour pour 124 €, alors que la ligne coûte d’habitude environ 215 €.",
+        "Départ le jeudi 28 janvier 2027, retour le mardi 2 février 2027 – 5 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Heraklion – Salonicco: 124 € andata e ritorno, il 42% sotto il solito prezzo",
+      "summary": "Un viaggio di 5 notti con Sky Express, 28 gen – 2 feb 2027: 124 € invece dei soliti 215 €.",
+      "paragraphs": [
+        "Se pensavi di partire quest’inverno, questo prezzo merita un’occhiata: Heraklion – Salonicco andata e ritorno a 124 €, mentre di solito la tratta costa circa 215 €.",
+        "Partenza giovedì 28 gennaio 2027, ritorno martedì 2 febbraio 2027 – 5 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Heraklion – Thessaloniki: €124 return, 42% under the usual price",
+      "summary": "5 nights away with Sky Express, 28 Jan – 2 Feb 2027: €124 instead of the usual €215.",
+      "paragraphs": [
+        "If you've been thinking about a trip this winter, this one is worth a look: Heraklion to Thessaloniki and back for €124, when the route usually costs about €215.",
+        "You'd fly out on Thursday 28 January 2027 and come back on Tuesday 2 February 2027 – 5 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "HER",
+      "names": [
+        "Ηράκλειο",
+        "Heraklion",
+        "Héraklion",
+        "Heraklion",
+        "Heraklion"
+      ],
+      "group": "gr",
+      "lat": 35.34,
+      "lon": 25.18,
+      "country": "GR"
+    },
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    }
+  ]
+}

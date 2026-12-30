@@ -673,7 +673,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 124
+        "median_eur": 123
       }
     ],
     "ATH-BFS": [
@@ -810,6 +810,10 @@
       {
         "date": "2026-12-29",
         "median_eur": 106
+      },
+      {
+        "date": "2026-12-30",
+        "median_eur": 116
       }
     ],
     "ATH-BOG": [
@@ -839,7 +843,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 895
+        "median_eur": 870
       }
     ],
     "ATH-BOM": [
@@ -869,7 +873,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 505
+        "median_eur": 424
       }
     ],
     "ATH-BRI": [
@@ -1223,7 +1227,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 920
+        "median_eur": 884
       }
     ],
     "ATH-CEK": [
@@ -2219,7 +2223,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 803
+        "median_eur": 783
       }
     ],
     "ATH-HRG": [
@@ -2359,7 +2363,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 90
+        "median_eur": 89
       }
     ],
     "ATH-IZM": [
@@ -2494,6 +2498,12 @@
       {
         "date": "2026-12-30",
         "median_eur": 105
+      }
+    ],
+    "ATH-JNB": [
+      {
+        "date": "2026-12-30",
+        "median_eur": 515
       }
     ],
     "ATH-JTR": [
@@ -2827,7 +2837,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 620
+        "median_eur": 674
       }
     ],
     "ATH-LCA": [
@@ -2887,7 +2897,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 366
+        "median_eur": 369
       }
     ],
     "ATH-LEJ": [
@@ -4351,7 +4361,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 130
+        "median_eur": 127
       }
     ],
     "ATH-SSH": [
@@ -5167,7 +5177,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 97
+        "median_eur": 101
       }
     ],
     "BER-CFU": [
@@ -5353,7 +5363,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 131
+        "median_eur": 137
       }
     ],
     "BSL-ACC": [
@@ -5481,7 +5491,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 483
+        "median_eur": 386
       }
     ],
     "BSL-ALC": [
@@ -5601,7 +5611,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 144
+        "median_eur": 159
       }
     ],
     "BSL-AUH": [
@@ -5705,7 +5715,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 151
+        "median_eur": 148
       }
     ],
     "BSL-BAY": [
@@ -6035,7 +6045,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 131
+        "median_eur": 132
       }
     ],
     "BSL-CGN": [
@@ -6661,7 +6671,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 166
+        "median_eur": 143
       }
     ],
     "BSL-HAN": [
@@ -6947,7 +6957,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 89
+        "median_eur": 38
       }
     ],
     "BSL-KRR": [
@@ -7987,7 +7997,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 131
+        "median_eur": 130
       }
     ],
     "BSL-RBA": [
@@ -8519,7 +8529,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 88
+        "median_eur": 74
       }
     ],
     "BSL-TRV": [
@@ -8661,7 +8671,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 105
+        "median_eur": 103
       }
     ],
     "BSL-VNO": [
@@ -8835,7 +8845,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 170
+        "median_eur": 101
       }
     ],
     "BSL-ZNZ": [
@@ -8971,7 +8981,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 132
+        "median_eur": 133
       }
     ],
     "CDG-HER": [
@@ -9181,7 +9191,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 218
+        "median_eur": 179
       }
     ],
     "GVA-AGP": [
@@ -9509,7 +9519,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 292
+        "median_eur": 419
       }
     ],
     "GVA-BCN": [
@@ -9676,6 +9686,10 @@
       {
         "date": "2026-12-26",
         "median_eur": 108
+      },
+      {
+        "date": "2026-12-30",
+        "median_eur": 90
       }
     ],
     "GVA-BOG": [
@@ -9703,7 +9717,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 693
+        "median_eur": 623
       }
     ],
     "GVA-BOS": [
@@ -10119,7 +10133,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 735
+        "median_eur": 765
       }
     ],
     "GVA-CMN": [
@@ -10185,7 +10199,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 769
+        "median_eur": 791
       }
     ],
     "GVA-CUN": [
@@ -10350,6 +10364,10 @@
       {
         "date": "2026-12-29",
         "median_eur": 317
+      },
+      {
+        "date": "2026-12-30",
+        "median_eur": 449
       }
     ],
     "GVA-DPS": [
@@ -10737,7 +10755,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 177
+        "median_eur": 227
       }
     ],
     "GVA-HAN": [
@@ -11027,7 +11045,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 549
+        "median_eur": 541
       }
     ],
     "GVA-JKT": [
@@ -11383,7 +11401,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 446
+        "median_eur": 409
       }
     ],
     "GVA-LEI": [
@@ -11419,7 +11437,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 57
+        "median_eur": 55
       }
     ],
     "GVA-LIS": [
@@ -11747,7 +11765,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 688
+        "median_eur": 705
       }
     ],
     "GVA-MOW": [
@@ -11777,7 +11795,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 323
+        "median_eur": 322
       }
     ],
     "GVA-MQM": [
@@ -11817,7 +11835,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 959
+        "median_eur": 886
       }
     ],
     "GVA-MRV": [
@@ -11937,7 +11955,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 54
+        "median_eur": 52
       }
     ],
     "GVA-NAP": [
@@ -12131,7 +12149,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 718
+        "median_eur": 628
       }
     ],
     "GVA-OVD": [
@@ -12195,7 +12213,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 149
+        "median_eur": 209
       }
     ],
     "GVA-PMO": [
@@ -12339,7 +12357,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 151
+        "median_eur": 79
       }
     ],
     "GVA-REK": [
@@ -12571,7 +12589,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 725
+        "median_eur": 767
       }
     ],
     "GVA-SGN": [
@@ -12631,7 +12649,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 695
+        "median_eur": 616
       }
     ],
     "GVA-SHJ": [
@@ -12867,7 +12885,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 122
+        "median_eur": 102
       }
     ],
     "GVA-STI": [
@@ -12990,6 +13008,12 @@
         "median_eur": 713
       }
     ],
+    "GVA-TAO": [
+      {
+        "date": "2026-12-30",
+        "median_eur": 1000
+      }
+    ],
     "GVA-TAS": [
       {
         "date": "2026-12-24",
@@ -13014,6 +13038,10 @@
       {
         "date": "2026-12-29",
         "median_eur": 435
+      },
+      {
+        "date": "2026-12-30",
+        "median_eur": 501
       }
     ],
     "GVA-TBS": [
@@ -13619,7 +13647,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 186
+        "median_eur": 195
       }
     ],
     "GVA-ZNZ": [
@@ -14763,7 +14791,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 541
+        "median_eur": 519
       }
     ],
     "LHR-ATH": [
@@ -15493,7 +15521,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 201
+        "median_eur": 249
       }
     ],
     "SKG-BKK": [
@@ -15721,7 +15749,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 90
+        "median_eur": 88
       }
     ],
     "SKG-CEK": [
@@ -15893,7 +15921,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 762
+        "median_eur": 805
       }
     ],
     "SKG-DTM": [
@@ -15953,7 +15981,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 183
+        "median_eur": 182
       }
     ],
     "SKG-DXB": [
@@ -16053,7 +16081,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 130
+        "median_eur": 131
       }
     ],
     "SKG-FKB": [
@@ -16257,7 +16285,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 827
+        "median_eur": 835
       }
     ],
     "SKG-HND": [
@@ -16597,7 +16625,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 405
+        "median_eur": 438
       }
     ],
     "SKG-LHR": [
@@ -16841,7 +16869,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 605
+        "median_eur": 607
       }
     ],
     "SKG-MLA": [
@@ -16987,7 +17015,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 209
+        "median_eur": 219
       }
     ],
     "SKG-MXP": [
@@ -17542,6 +17570,12 @@
         "median_eur": 345
       }
     ],
+    "SKG-TCI": [
+      {
+        "date": "2026-12-30",
+        "median_eur": 234
+      }
+    ],
     "SKG-TIA": [
       {
         "date": "2026-12-24",
@@ -17845,7 +17879,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 375
+        "median_eur": 384
       }
     ],
     "ZRH-ALC": [
@@ -18151,7 +18185,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 128
+        "median_eur": 130
       }
     ],
     "ZRH-BGI": [
@@ -18545,7 +18579,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 174
+        "median_eur": 168
       }
     ],
     "ZRH-CEB": [
@@ -19439,7 +19473,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 188
+        "median_eur": 164
       }
     ],
     "ZRH-FUE": [
@@ -19483,7 +19517,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 166
+        "median_eur": 173
       }
     ],
     "ZRH-GNY": [
@@ -19623,7 +19657,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 184
+        "median_eur": 188
       }
     ],
     "ZRH-HAN": [
@@ -19649,7 +19683,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 700
+        "median_eur": 725
       }
     ],
     "ZRH-HAV": [
@@ -20633,7 +20667,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 374
+        "median_eur": 365
       }
     ],
     "ZRH-LGK": [
@@ -20813,7 +20847,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 276
+        "median_eur": 185
       }
     ],
     "ZRH-LPL": [
@@ -21625,7 +21659,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 481
+        "median_eur": 480
       }
     ],
     "ZRH-PMI": [
@@ -21772,6 +21806,12 @@
       {
         "date": "2026-12-30",
         "median_eur": 91
+      }
+    ],
+    "ZRH-PTY": [
+      {
+        "date": "2026-12-30",
+        "median_eur": 853
       }
     ],
     "ZRH-PUJ": [
@@ -22319,7 +22359,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 658
+        "median_eur": 650
       }
     ],
     "ZRH-SHJ": [
@@ -22412,6 +22452,10 @@
       {
         "date": "2026-12-26",
         "median_eur": 562
+      },
+      {
+        "date": "2026-12-30",
+        "median_eur": 399
       }
     ],
     "ZRH-SJJ": [
@@ -22821,7 +22865,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 186
+        "median_eur": 181
       }
     ],
     "ZRH-TGD": [
@@ -23261,7 +23305,7 @@
       },
       {
         "date": "2026-12-30",
-        "median_eur": 177
+        "median_eur": 188
       }
     ],
     "ZRH-VLC": [
