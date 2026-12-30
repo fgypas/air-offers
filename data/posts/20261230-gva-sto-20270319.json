@@ -1,0 +1,94 @@
+{
+  "id": "20261230-gva-sto-20270319",
+  "written_on": "2026-12-30",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-STO-20270319",
+    "origin": "GVA",
+    "destination": "STO",
+    "airline": "easyJet",
+    "depart": "2027-03-19",
+    "return_date": "2027-03-22",
+    "price_eur": 128,
+    "typical_eur": 331,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/GVA1903STO22031?t=FR18054714001805501400000500GVALTNSTNARN18056961001805731500000590ARNSTNLTNGVA_e06cfa990b5210a566e89cd914429116_11125&search_date=29122026&expected_price_uuid=01a2c118-59d0-8040-29a1-a0164a4887b0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=x9m85hrB8q67sT2uNNwXuQ&expected_price_source=share&expected_price_currency=eur&expected_price=128&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Γενεύη – Στοκχόλμη: 128 € με επιστροφή, 61% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ένα μεγάλο Σαββατοκύριακο με την easyJet, 19 – 22 Μαρ 2027: 128 € αντί για τα συνηθισμένα 331 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για άνοιξη, αυτή η τιμή αξίζει μια ματιά: Γενεύη – Στοκχόλμη και πίσω με 128 €, ενώ συνήθως κοστίζει περίπου 331 €.",
+        "Αναχώρηση την Παρασκευή 19 Μαρτίου 2027 και επιστροφή την Δευτέρα 22 Μαρτίου 2027 – 3 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Genf – Stockholm: 128 € retour, 61 % unter dem üblichen Preis",
+      "summary": "Ein verlängertes Wochenende mit easyJet, 19. – 22. März 2027: 128 € statt der üblichen 331 €.",
+      "paragraphs": [
+        "Falls Sie für den Frühling eine Reise planen, lohnt sich ein Blick: Genf – Stockholm und zurück für 128 €, sonst kostet die Strecke etwa 331 €.",
+        "Hinflug am Freitag, 19. März 2027, Rückflug am Montag, 22. März 2027 – 3 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Genève – Stockholm : 128 € aller-retour, 61 % sous le prix habituel",
+      "summary": "Un week-end prolongé avec easyJet, 19 – 22 mars 2027 : 128 € au lieu des 331 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir ce printemps, ce prix mérite un coup d’œil : Genève – Stockholm aller-retour pour 128 €, alors que la ligne coûte d’habitude environ 331 €.",
+        "Départ le vendredi 19 mars 2027, retour le lundi 22 mars 2027 – 3 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Ginevra – Stoccolma: 128 € andata e ritorno, il 61% sotto il solito prezzo",
+      "summary": "Un weekend lungo con easyJet, 19 – 22 mar 2027: 128 € invece dei soliti 331 €.",
+      "paragraphs": [
+        "Se pensavi di partire questa primavera, questo prezzo merita un’occhiata: Ginevra – Stoccolma andata e ritorno a 128 €, mentre di solito la tratta costa circa 331 €.",
+        "Partenza venerdì 19 marzo 2027, ritorno lunedì 22 marzo 2027 – 3 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Geneva – Stockholm: €128 return, 61% under the usual price",
+      "summary": "A long weekend with easyJet, 19 – 22 Mar 2027: €128 instead of the usual €331.",
+      "paragraphs": [
+        "If you've been thinking about a trip this spring, this one is worth a look: Geneva to Stockholm and back for €128, when the route usually costs about €331.",
+        "You'd fly out on Friday 19 March 2027 and come back on Monday 22 March 2027 – 3 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "STO",
+      "names": [
+        "Στοκχόλμη",
+        "Stockholm",
+        "Stockholm",
+        "Stoccolma",
+        "Stockholm"
+      ],
+      "group": "europe",
+      "lat": 59.332688,
+      "lon": 18.064573,
+      "country": "SE"
+    }
+  ]
+}

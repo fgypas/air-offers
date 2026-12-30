@@ -1,0 +1,94 @@
+{
+  "id": "20261230-ams-skg-20270517",
+  "written_on": "2026-12-30",
+  "written_by": "template",
+  "fare": {
+    "id": "AMS-SKG-20270517",
+    "origin": "AMS",
+    "destination": "SKG",
+    "airline": "Transavia",
+    "depart": "2027-05-17",
+    "return_date": "2027-05-24",
+    "price_eur": 154,
+    "typical_eur": 276,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/AMS1705SKG24051?t=HV18105807001810594500000170AMSSKG18112023001811209800000185SKGAMS_4fc3fdcc4a19a1bbf36505ced07be53e_13530&search_date=28122026&expected_price_uuid=01a2bd36-f9e9-8040-25bb-958b5a4685f8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=VCJ99-Hym-eAF8xGMBN5Cw&expected_price_source=share&expected_price_currency=eur&expected_price=154&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Φθηνές πτήσεις Άμστερνταμ – Θεσσαλονίκη από 154 €",
+      "summary": "Ταξίδι 7 νύχτες με την Transavia, 17 – 24 Μαΐ 2027: 154 € αντί για τα συνηθισμένα 276 €.",
+      "paragraphs": [
+        "Η διαδρομή Άμστερνταμ – Θεσσαλονίκη κοστίζει συνήθως γύρω στα 276 €. Αυτή τη στιγμή η Transavia έχει εισιτήριο με επιστροφή στα 154 € – 44% λιγότερο.",
+        "Αναχώρηση την Δευτέρα 17 Μαΐου 2027 και επιστροφή την Δευτέρα 24 Μαΐου 2027 – 7 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Günstig von Amsterdam nach Thessaloniki: ab 154 €",
+      "summary": "7 Nächte unterwegs mit Transavia, 17. – 24. Mai 2027: 154 € statt der üblichen 276 €.",
+      "paragraphs": [
+        "Die Strecke Amsterdam – Thessaloniki kostet meist um die 276 €. Gerade bietet Transavia einen Hin- und Rückflug für 154 € an – 44 % günstiger.",
+        "Hinflug am Montag, 17. Mai 2027, Rückflug am Montag, 24. Mai 2027 – 7 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Vols pas chers Amsterdam – Thessalonique dès 154 €",
+      "summary": "Un voyage de 7 nuits avec Transavia, 17 – 24 mai 2027 : 154 € au lieu des 276 € habituels.",
+      "paragraphs": [
+        "La ligne Amsterdam – Thessalonique coûte généralement autour de 276 €. En ce moment, Transavia propose un aller-retour à 154 €, soit 44 % de moins.",
+        "Départ le lundi 17 mai 2027, retour le lundi 24 mai 2027 – 7 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Voli economici Amsterdam – Salonicco da 154 €",
+      "summary": "Un viaggio di 7 notti con Transavia, 17 – 24 mag 2027: 154 € invece dei soliti 276 €.",
+      "paragraphs": [
+        "La tratta Amsterdam – Salonicco costa in genere intorno ai 276 €. In questo momento Transavia offre un volo di andata e ritorno a 154 €, il 44% in meno.",
+        "Partenza lunedì 17 maggio 2027, ritorno lunedì 24 maggio 2027 – 7 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Cheap flights from Amsterdam to Thessaloniki from €154",
+      "summary": "7 nights away with Transavia, 17 – 24 May 2027: €154 instead of the usual €276.",
+      "paragraphs": [
+        "Flights between Amsterdam and Thessaloniki usually cost around €276. Right now Transavia has a round trip for €154 – 44% less.",
+        "You'd fly out on Monday 17 May 2027 and come back on Monday 24 May 2027 – 7 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "AMS",
+      "names": [
+        "Άμστερνταμ",
+        "Amsterdam",
+        "Amsterdam",
+        "Amsterdam",
+        "Amsterdam"
+      ],
+      "group": "europe",
+      "lat": 52.31,
+      "lon": 4.76,
+      "country": "NL"
+    },
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    }
+  ]
+}

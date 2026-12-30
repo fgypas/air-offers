@@ -1,0 +1,94 @@
+{
+  "id": "20261230-skg-ayt-20270531",
+  "written_on": "2026-12-30",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-AYT-20270531",
+    "origin": "SKG",
+    "destination": "AYT",
+    "airline": "Aegean Airlines",
+    "depart": "2027-05-31",
+    "return_date": "2027-06-08",
+    "price_eur": 177,
+    "typical_eur": 335,
+    "stops": 2,
+    "booking_url": "https://www.aviasales.com/search/SKG3105AYT08061?t=A318117759001811838000001035SKGISTSAWAYT18124242001812460500000605AYTSAWISTOTPSKG_01af30a0035de73b7556f48234fcdb81_15494&search_date=28122026&expected_price_uuid=01a2bb40-7e3e-8030-a00f-fac9b11fa6c8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Qq761pqgTOCBBgH3_gVdLw&expected_price_source=share&expected_price_currency=eur&expected_price=177&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Αττάλεια με επιστροφή μόνο 177 €",
+      "summary": "Ταξίδι 8 νύχτες με την Aegean Airlines, 31 Μαΐ – 8 Ιουν 2027: 177 € αντί για τα συνηθισμένα 335 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Θεσσαλονίκη – Αττάλεια με την Aegean Airlines στα 177 €. Συνήθως η διαδρομή κοστίζει γύρω στα 335 €, άρα είναι 47% φθηνότερα.",
+        "Αναχώρηση την Δευτέρα 31 Μαΐου 2027 και επιστροφή την Τρίτη 8 Ιουνίου 2027 – 8 νύχτες. Έχει 2 ενδιάμεσες στάσεις.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Antalya retour für nur 177 €",
+      "summary": "8 Nächte unterwegs mit Aegean Airlines, 31. Mai – 8. Juni 2027: 177 € statt der üblichen 335 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Thessaloniki nach Antalya mit Aegean Airlines für 177 € gefunden. Normalerweise kostet die Strecke rund 335 € – das sind 47 % weniger.",
+        "Hinflug am Montag, 31. Mai 2027, Rückflug am Dienstag, 8. Juni 2027 – 8 Nächte. Unterwegs gibt es 2 Zwischenstopps.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Antalya aller-retour pour seulement 177 €",
+      "summary": "Un voyage de 8 nuits avec Aegean Airlines, 31 mai – 8 juin 2027 : 177 € au lieu des 335 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Thessalonique – Antalya avec Aegean Airlines à 177 €. D’habitude, cette ligne coûte environ 335 € : c’est 47 % de moins.",
+        "Départ le lundi 31 mai 2027, retour le mardi 8 juin 2027 – 8 nuits. Il y a 2 escales.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Adalia andata e ritorno a soli 177 €",
+      "summary": "Un viaggio di 8 notti con Aegean Airlines, 31 mag – 8 giu 2027: 177 € invece dei soliti 335 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Salonicco – Adalia con Aegean Airlines a 177 €. Di solito la tratta costa circa 335 €: il 47% in meno.",
+        "Partenza lunedì 31 maggio 2027, ritorno martedì 8 giugno 2027 – 8 notti. Ci sono 2 scali.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki to Antalya and back for just €177",
+      "summary": "8 nights away with Aegean Airlines, 31 May – 8 Jun 2027: €177 instead of the usual €335.",
+      "paragraphs": [
+        "We found a round trip from Thessaloniki to Antalya with Aegean Airlines for €177. This route usually costs around €335, so that's 47% less.",
+        "You'd fly out on Monday 31 May 2027 and come back on Tuesday 8 June 2027 – 8 nights. There are 2 stops on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    },
+    {
+      "code": "AYT",
+      "names": [
+        "Αττάλεια",
+        "Antalya",
+        "Antalya",
+        "Adalia",
+        "Antalya"
+      ],
+      "group": "europe",
+      "lat": 36.896991,
+      "lon": 30.713303,
+      "country": "TR"
+    }
+  ]
+}

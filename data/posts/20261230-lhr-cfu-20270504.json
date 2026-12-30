@@ -1,0 +1,94 @@
+{
+  "id": "20261230-lhr-cfu-20270504",
+  "written_on": "2026-12-30",
+  "written_by": "template",
+  "fare": {
+    "id": "LHR-CFU-20270504",
+    "origin": "LHR",
+    "destination": "CFU",
+    "airline": "easyJet",
+    "depart": "2027-05-04",
+    "return_date": "2027-06-01",
+    "price_eur": 124,
+    "typical_eur": 247,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/LON0405CFU01061?t=U218094422001809460800000190LGWCFU18118566001811861700000205CFULTN_bb1e2ab59489ba487df87cf33ad66db8_10752&search_date=30122026&expected_price_uuid=01a2c465-78ae-8040-aae6-8e07eab18f98&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=foe1cIpGJWLP3pubw-FV1g&expected_price_source=share&expected_price_currency=eur&expected_price=124&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Λονδίνο – Κέρκυρα: 124 € με επιστροφή, 50% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 28 νύχτες με την easyJet, 4 Μαΐ – 1 Ιουν 2027: 124 € αντί για τα συνηθισμένα 247 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για άνοιξη, αυτή η τιμή αξίζει μια ματιά: Λονδίνο – Κέρκυρα και πίσω με 124 €, ενώ συνήθως κοστίζει περίπου 247 €.",
+        "Αναχώρηση την Τρίτη 4 Μαΐου 2027 και επιστροφή την Τρίτη 1 Ιουνίου 2027 – 28 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "London – Korfu: 124 € retour, 50 % unter dem üblichen Preis",
+      "summary": "28 Nächte unterwegs mit easyJet, 4. Mai – 1. Juni 2027: 124 € statt der üblichen 247 €.",
+      "paragraphs": [
+        "Falls Sie für den Frühling eine Reise planen, lohnt sich ein Blick: London – Korfu und zurück für 124 €, sonst kostet die Strecke etwa 247 €.",
+        "Hinflug am Dienstag, 4. Mai 2027, Rückflug am Dienstag, 1. Juni 2027 – 28 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Londres – Corfou : 124 € aller-retour, 50 % sous le prix habituel",
+      "summary": "Un voyage de 28 nuits avec easyJet, 4 mai – 1 juin 2027 : 124 € au lieu des 247 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir ce printemps, ce prix mérite un coup d’œil : Londres – Corfou aller-retour pour 124 €, alors que la ligne coûte d’habitude environ 247 €.",
+        "Départ le mardi 4 mai 2027, retour le mardi 1 juin 2027 – 28 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Londra – Corfù: 124 € andata e ritorno, il 50% sotto il solito prezzo",
+      "summary": "Un viaggio di 28 notti con easyJet, 4 mag – 1 giu 2027: 124 € invece dei soliti 247 €.",
+      "paragraphs": [
+        "Se pensavi di partire questa primavera, questo prezzo merita un’occhiata: Londra – Corfù andata e ritorno a 124 €, mentre di solito la tratta costa circa 247 €.",
+        "Partenza martedì 4 maggio 2027, ritorno martedì 1 giugno 2027 – 28 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "London – Corfu: €124 return, 50% under the usual price",
+      "summary": "28 nights away with easyJet, 4 May – 1 Jun 2027: €124 instead of the usual €247.",
+      "paragraphs": [
+        "If you've been thinking about a trip this spring, this one is worth a look: London to Corfu and back for €124, when the route usually costs about €247.",
+        "You'd fly out on Tuesday 4 May 2027 and come back on Tuesday 1 June 2027 – 28 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "LHR",
+      "names": [
+        "Λονδίνο",
+        "London",
+        "Londres",
+        "Londra",
+        "London"
+      ],
+      "group": "europe",
+      "lat": 51.47,
+      "lon": -0.45,
+      "country": "GB"
+    },
+    {
+      "code": "CFU",
+      "names": [
+        "Κέρκυρα",
+        "Korfu",
+        "Corfou",
+        "Corfù",
+        "Corfu"
+      ],
+      "group": "gr",
+      "lat": 39.6,
+      "lon": 19.91,
+      "country": "GR"
+    }
+  ]
+}

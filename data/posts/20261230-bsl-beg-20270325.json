@@ -1,0 +1,94 @@
+{
+  "id": "20261230-bsl-beg-20270325",
+  "written_on": "2026-12-30",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-BEG-20270325",
+    "origin": "BSL",
+    "destination": "BEG",
+    "airline": "Lufthansa",
+    "depart": "2027-03-25",
+    "return_date": "2027-03-28",
+    "price_eur": 207,
+    "typical_eur": 402,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/BSL2503BEG28031?t=LH18059856001806018600000550BSLFRABEG18062139001806237900000400BEGMUCBSL_a89159efe4f30761207bfaf159fdbe13_18057&search_date=29122026&expected_price_uuid=01a2c2fe-faee-8030-eef3-4f0d8f6bdbdd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=W3tVxXPRPUztb3Z7-GYnuQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=207&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Βελιγράδι με επιστροφή μόνο 207 €",
+      "summary": "Ένα μεγάλο Σαββατοκύριακο με την Lufthansa, 25 – 28 Μαρ 2027: 207 € αντί για τα συνηθισμένα 402 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Βασιλεία – Βελιγράδι με την Lufthansa στα 207 €. Συνήθως η διαδρομή κοστίζει γύρω στα 402 €, άρα είναι 49% φθηνότερα.",
+        "Αναχώρηση την Πέμπτη 25 Μαρτίου 2027 και επιστροφή την Κυριακή 28 Μαρτίου 2027 – 3 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Basel – Belgrad retour für nur 207 €",
+      "summary": "Ein verlängertes Wochenende mit Lufthansa, 25. – 28. März 2027: 207 € statt der üblichen 402 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Basel nach Belgrad mit Lufthansa für 207 € gefunden. Normalerweise kostet die Strecke rund 402 € – das sind 49 % weniger.",
+        "Hinflug am Donnerstag, 25. März 2027, Rückflug am Sonntag, 28. März 2027 – 3 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Belgrade aller-retour pour seulement 207 €",
+      "summary": "Un week-end prolongé avec Lufthansa, 25 – 28 mars 2027 : 207 € au lieu des 402 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Bâle – Belgrade avec Lufthansa à 207 €. D’habitude, cette ligne coûte environ 402 € : c’est 49 % de moins.",
+        "Départ le jeudi 25 mars 2027, retour le dimanche 28 mars 2027 – 3 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Belgrado andata e ritorno a soli 207 €",
+      "summary": "Un weekend lungo con Lufthansa, 25 – 28 mar 2027: 207 € invece dei soliti 402 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Basilea – Belgrado con Lufthansa a 207 €. Di solito la tratta costa circa 402 €: il 49% in meno.",
+        "Partenza giovedì 25 marzo 2027, ritorno domenica 28 marzo 2027 – 3 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Basel to Belgrade and back for just €207",
+      "summary": "A long weekend with Lufthansa, 25 – 28 Mar 2027: €207 instead of the usual €402.",
+      "paragraphs": [
+        "We found a round trip from Basel to Belgrade with Lufthansa for €207. This route usually costs around €402, so that's 49% less.",
+        "You'd fly out on Thursday 25 March 2027 and come back on Sunday 28 March 2027 – 3 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "BEG",
+      "names": [
+        "Βελιγράδι",
+        "Belgrad",
+        "Belgrade",
+        "Belgrado",
+        "Belgrade"
+      ],
+      "group": "europe",
+      "lat": 44.786668,
+      "lon": 20.448958,
+      "country": "RS"
+    }
+  ]
+}

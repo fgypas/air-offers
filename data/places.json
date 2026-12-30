@@ -350,6 +350,20 @@
     "country": "RS"
   },
   {
+    "code": "BFS",
+    "names": [
+      "Μπέλφαστ",
+      "Belfast",
+      "Belfast",
+      "Belfast",
+      "Belfast"
+    ],
+    "group": "europe",
+    "lat": 54.597369,
+    "lon": -5.930097,
+    "country": "GB"
+  },
+  {
     "code": "BGI",
     "names": [
       "Μπριτζτάουν",
@@ -3218,6 +3232,20 @@
     "lat": 58.009068,
     "lon": 56.226996,
     "country": "RU"
+  },
+  {
+    "code": "PER",
+    "names": [
+      "Περθ",
+      "Perth",
+      "Perth",
+      "Perth",
+      "Perth"
+    ],
+    "group": "oceania",
+    "lat": -31.952122,
+    "lon": 115.858916,
+    "country": "AU"
   },
   {
     "code": "PES",
