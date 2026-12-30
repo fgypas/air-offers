@@ -1,0 +1,94 @@
+{
+  "id": "20261230-gva-rix-20270212",
+  "written_on": "2026-12-30",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-RIX-20270212",
+    "origin": "GVA",
+    "destination": "RIX",
+    "airline": "easyJet",
+    "depart": "2027-02-12",
+    "return_date": "2027-02-15",
+    "price_eur": 139,
+    "typical_eur": 247,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/GVA1202RIX15021?t=FR18024249001802523300001580GVALINBGYRIX18027264001802796000001220RIXSTNLTNGVA_d9502e9e4f7b7285435938970ee65d44_12145&search_date=29122026&expected_price_uuid=01a2c1d9-c8a5-8030-2797-6cdd003951a9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UBefaba6KLveWWFxNEIuzQ&expected_price_source=share&expected_price_currency=eur&expected_price=139&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Φθηνές πτήσεις Γενεύη – Ρίγα από 139 €",
+      "summary": "Ένα μεγάλο Σαββατοκύριακο με την easyJet, 12 – 15 Φεβ 2027: 139 € αντί για τα συνηθισμένα 247 €.",
+      "paragraphs": [
+        "Η διαδρομή Γενεύη – Ρίγα κοστίζει συνήθως γύρω στα 247 €. Αυτή τη στιγμή η easyJet έχει εισιτήριο με επιστροφή στα 139 € – 44% λιγότερο.",
+        "Αναχώρηση την Παρασκευή 12 Φεβρουαρίου 2027 και επιστροφή την Δευτέρα 15 Φεβρουαρίου 2027 – 3 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Günstig von Genf nach Riga: ab 139 €",
+      "summary": "Ein verlängertes Wochenende mit easyJet, 12. – 15. Feb. 2027: 139 € statt der üblichen 247 €.",
+      "paragraphs": [
+        "Die Strecke Genf – Riga kostet meist um die 247 €. Gerade bietet easyJet einen Hin- und Rückflug für 139 € an – 44 % günstiger.",
+        "Hinflug am Freitag, 12. Februar 2027, Rückflug am Montag, 15. Februar 2027 – 3 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Vols pas chers Genève – Riga dès 139 €",
+      "summary": "Un week-end prolongé avec easyJet, 12 – 15 févr. 2027 : 139 € au lieu des 247 € habituels.",
+      "paragraphs": [
+        "La ligne Genève – Riga coûte généralement autour de 247 €. En ce moment, easyJet propose un aller-retour à 139 €, soit 44 % de moins.",
+        "Départ le vendredi 12 février 2027, retour le lundi 15 février 2027 – 3 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Voli economici Ginevra – Riga da 139 €",
+      "summary": "Un weekend lungo con easyJet, 12 – 15 feb 2027: 139 € invece dei soliti 247 €.",
+      "paragraphs": [
+        "La tratta Ginevra – Riga costa in genere intorno ai 247 €. In questo momento easyJet offre un volo di andata e ritorno a 139 €, il 44% in meno.",
+        "Partenza venerdì 12 febbraio 2027, ritorno lunedì 15 febbraio 2027 – 3 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Cheap flights from Geneva to Riga from €139",
+      "summary": "A long weekend with easyJet, 12 – 15 Feb 2027: €139 instead of the usual €247.",
+      "paragraphs": [
+        "Flights between Geneva and Riga usually cost around €247. Right now easyJet has a round trip for €139 – 44% less.",
+        "You'd fly out on Friday 12 February 2027 and come back on Monday 15 February 2027 – 3 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "RIX",
+      "names": [
+        "Ρίγα",
+        "Riga",
+        "Riga",
+        "Riga",
+        "Riga"
+      ],
+      "group": "europe",
+      "lat": 56.949549,
+      "lon": 24.105116,
+      "country": "LV"
+    }
+  ]
+}

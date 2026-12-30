@@ -1,0 +1,94 @@
+{
+  "id": "20261230-bsl-vno-20270118",
+  "written_on": "2026-12-30",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-VNO-20270118",
+    "origin": "BSL",
+    "destination": "VNO",
+    "airline": "easyJet",
+    "depart": "2027-01-18",
+    "return_date": "2027-01-24",
+    "price_eur": 116,
+    "typical_eur": 200,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/BSL1801VNO24011?t=W618002559001800281700000370BSLBUDVNO18007824001800806400000460VNOKRKBSL_6a8f79c89e8727f7ac52d49f933ca8d5_10137&search_date=28122026&expected_price_uuid=01a2bbef-6373-8030-e491-516806dd2c96&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pxU31H8iUBDVLfJpTHtc4g&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=116&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Βίλνιους: 116 € με επιστροφή, 42% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 6 νύχτες με την easyJet, 18 – 24 Ιαν 2027: 116 € αντί για τα συνηθισμένα 200 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για χειμώνα, αυτή η τιμή αξίζει μια ματιά: Βασιλεία – Βίλνιους και πίσω με 116 €, ενώ συνήθως κοστίζει περίπου 200 €.",
+        "Αναχώρηση την Δευτέρα 18 Ιανουαρίου 2027 και επιστροφή την Κυριακή 24 Ιανουαρίου 2027 – 6 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Basel – Vilnius: 116 € retour, 42 % unter dem üblichen Preis",
+      "summary": "6 Nächte unterwegs mit easyJet, 18. – 24. Jan. 2027: 116 € statt der üblichen 200 €.",
+      "paragraphs": [
+        "Falls Sie für den Winter eine Reise planen, lohnt sich ein Blick: Basel – Vilnius und zurück für 116 €, sonst kostet die Strecke etwa 200 €.",
+        "Hinflug am Montag, 18. Januar 2027, Rückflug am Sonntag, 24. Januar 2027 – 6 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Vilnius : 116 € aller-retour, 42 % sous le prix habituel",
+      "summary": "Un voyage de 6 nuits avec easyJet, 18 – 24 janv. 2027 : 116 € au lieu des 200 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir cet hiver, ce prix mérite un coup d’œil : Bâle – Vilnius aller-retour pour 116 €, alors que la ligne coûte d’habitude environ 200 €.",
+        "Départ le lundi 18 janvier 2027, retour le dimanche 24 janvier 2027 – 6 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Vilnius: 116 € andata e ritorno, il 42% sotto il solito prezzo",
+      "summary": "Un viaggio di 6 notti con easyJet, 18 – 24 gen 2027: 116 € invece dei soliti 200 €.",
+      "paragraphs": [
+        "Se pensavi di partire quest’inverno, questo prezzo merita un’occhiata: Basilea – Vilnius andata e ritorno a 116 €, mentre di solito la tratta costa circa 200 €.",
+        "Partenza lunedì 18 gennaio 2027, ritorno domenica 24 gennaio 2027 – 6 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Basel – Vilnius: €116 return, 42% under the usual price",
+      "summary": "6 nights away with easyJet, 18 – 24 Jan 2027: €116 instead of the usual €200.",
+      "paragraphs": [
+        "If you've been thinking about a trip this winter, this one is worth a look: Basel to Vilnius and back for €116, when the route usually costs about €200.",
+        "You'd fly out on Monday 18 January 2027 and come back on Sunday 24 January 2027 – 6 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "VNO",
+      "names": [
+        "Βίλνιους",
+        "Vilnius",
+        "Vilnius",
+        "Vilnius",
+        "Vilnius"
+      ],
+      "group": "europe",
+      "lat": 54.687256,
+      "lon": 25.279576,
+      "country": "LT"
+    }
+  ]
+}
