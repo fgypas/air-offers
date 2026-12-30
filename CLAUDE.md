@@ -67,8 +67,9 @@ sample fares are used and the site shows a "sample" banner. A full fetch takes a
   canton get an asterisk and never count as a day off on a fare card.
 - **Match data must stay free and allowed on a commercial site.** OpenLigaDB is ODbL 1.0: keep the
   credit on the match pages and the licence line in `data/matches.json`. Club names only, never
-  logos, and never suggest we sell match tickets. The EuroLeague list ends in April 2027: **add new
-  games by hand each season** (and the play-offs). When `fetch` warns about an unknown club, add it
+  logos, and never suggest we sell match tickets. The hand-kept EuroCup games
+  end on 13 January 2027 and the EuroLeague ones in April: **add the play-offs, and new games each
+  season, by hand**. When `fetch` warns about an unknown club, add it
   to `CLUBS` with the airport to fly to.
 - **HTML is built with `format!` and raw strings `r#"..."#`.** A `"#` inside one ends it:
   write SVG colours as names or `rgb()` (`fill="white"`), not `fill="#fff"`. Escape all data

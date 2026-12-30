@@ -24,12 +24,13 @@ const API: &str = "https://api.openligadb.de/getmatchdata";
 pub const DAYS_AHEAD: i64 = 180;
 
 /// Competition key, name, sport key, and its OpenLigaDB names ("{y}" is the season's year).
-const COMPETITIONS: [(&str, &str, &str, &[&str]); 5] = [
+const COMPETITIONS: [(&str, &str, &str, &[&str]); 6] = [
     ("ucl", "Champions League", "football", &["ucl", "ucl{y}"]),
     ("uel", "Europa League", "football", &["uel{y}", "uel"]),
     ("uecl", "Conference League", "football", &["uecl{y}", "uecl"]),
     ("chl", "Champions Hockey League", "hockey", &["CHL"]),
     ("euroleague", "EuroLeague", "basketball", &[]),
+    ("eurocup", "EuroCup", "basketball", &[]),
 ];
 
 /// A club people follow.
@@ -53,6 +54,8 @@ macro_rules! team {
 const TEAMS: &[Team] = &[
     team!("olympiacos-basketball", "basketball", "Olympiacos", "Ολυμπιακός", "ATH", []),
     team!("panathinaikos-basketball", "basketball", "Panathinaikos", "Παναθηναϊκός", "ATH", []),
+    team!("paok-basketball", "basketball", "PAOK", "ΠΑΟΚ", "SKG", []),
+    team!("aris-basketball", "basketball", "Aris", "Άρης", "SKG", []),
     team!("olympiacos-football", "football", "Olympiacos", "Ολυμπιακός", "ATH", ["Olympiakos Piräus", "Olympiakos"]),
     team!("panathinaikos-football", "football", "Panathinaikos", "Παναθηναϊκός", "ATH", ["Panathinaikos FC", "Panathinaikos Athen"]),
     team!("aek-football", "football", "AEK Athens", "ΑΕΚ", "ATH", ["AEK Athen"]),
@@ -128,7 +131,8 @@ const CLUBS: &[(&str, &str, &str)] = &[
     ("KooKoo Kouvola", "KooKoo", "HEL"), ("Kölner Haie", "", "CGN"), ("Rögle Ängelholm", "Rögle", "CPH"),
     ("SaiPa Lappeenranta", "SaiPa", "HEL"), ("Skellefteå AIK", "", "SFT"), ("Storhamar Hamar", "Storhamar", "OSL"),
     ("Tappara Tampere", "Tappara", "TMP"), ("Växjö Lakers", "", "VXO"),
-    // EuroLeague (names used in the hand-kept file)
+    // EuroCup and EuroLeague (names used in the hand-kept file)
+    ("Balkan Botevgrad", "", "SOF"), ("Hapoel Jerusalem", "", "TLV"), ("Riga Zelli", "", "RIX"), ("Roma Basketball", "", "FCO"),
     ("Anadolu Efes", "", "IST"), ("ASVEL", "", "LYS"), ("Baskonia", "", "BIO"), ("Bayern", "", "MUC"), ("Beşiktaş", "", "IST"),
     ("Crvena Zvezda", "", "BEG"), ("Dubai Basketball", "", "DXB"), ("Fenerbahçe", "", "IST"), ("Hapoel Tel Aviv", "", "TLV"),
     ("Maccabi Tel Aviv", "", "TLV"), ("Olimpia Milano", "", "MXP"), ("Paris Basketball", "", "CDG"), ("Partizan", "", "BEG"),
@@ -424,8 +428,14 @@ fn sections(lang: Lang, set: &FareSet, games: &[&Match]) -> String {
 /// folder. Empty when there are none.
 pub fn away_links(lang: Lang, set: &FareSet, matches: &[Match], countries: &[&str], origin: Option<&str>, prefix: &str) -> String {
     let mut items = String::new();
-    let games = shown(set, matches).into_iter().filter_map(|m| Some((m, m.travelling()?)));
-    for (m, club) in games.filter(|(_, c)| countries.contains(&places::get(c.airport).country())).take(6) {
+    let mut games: Vec<_> = shown(set, matches)
+        .into_iter()
+        .filter_map(|m| Some((m, m.travelling()?)))
+        .filter(|(_, c)| countries.contains(&places::get(c.airport).country()))
+        .collect();
+    // On an airport's page, the clubs of that city first.
+    games.sort_by_key(|(m, c)| (origin.is_some_and(|o| o != c.airport), m.date));
+    for (m, club) in games.into_iter().take(9) {
         let from = origin.unwrap_or(club.airport);
         let price = fares_for(set, m)
             .iter()

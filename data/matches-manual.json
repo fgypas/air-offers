@@ -1,7 +1,19 @@
 {
-  "source": "Entered by hand; dates checked against the published EuroLeague schedule on 2026-12-30",
+  "source": "Entered by hand; dates checked against the published EuroLeague and EuroCup schedules on 2026-12-30",
   "license": "",
   "matches": [
+    {
+      "date": "2027-01-05",
+      "competition": "eurocup",
+      "home": "Aris",
+      "away": "Hapoel Jerusalem"
+    },
+    {
+      "date": "2027-01-06",
+      "competition": "eurocup",
+      "home": "Roma Basketball",
+      "away": "PAOK"
+    },
     {
       "date": "2027-01-07",
       "competition": "euroleague",
@@ -22,10 +34,22 @@
       "away": "Valencia Basket"
     },
     {
+      "date": "2027-01-12",
+      "competition": "eurocup",
+      "home": "Riga Zelli",
+      "away": "Aris"
+    },
+    {
       "date": "2027-01-13",
       "competition": "euroleague",
       "home": "Olympiacos",
       "away": "Baskonia"
+    },
+    {
+      "date": "2027-01-13",
+      "competition": "eurocup",
+      "home": "PAOK",
+      "away": "Balkan Botevgrad"
     },
     {
       "date": "2027-01-14",
