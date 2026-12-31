@@ -70,6 +70,20 @@
     "country": "RU"
   },
   {
+    "code": "AEY",
+    "names": [
+      "Άκουρεϊρι",
+      "Akureyri",
+      "Akureyri",
+      "Akureyri",
+      "Akureyri"
+    ],
+    "group": "europe",
+    "lat": 65.654664,
+    "lon": -18.075068,
+    "country": "IS"
+  },
+  {
     "code": "AGA",
     "names": [
       "Αγαδίρ",
@@ -180,6 +194,20 @@
     "lat": 36.753668,
     "lon": 3.058813,
     "country": "DZ"
+  },
+  {
+    "code": "ALY",
+    "names": [
+      "Αλεξάνδρεια",
+      "Alexandria",
+      "Alexandrie",
+      "Alessandria d'Egitto",
+      "Alexandria"
+    ],
+    "group": "africa",
+    "lat": 31.200192,
+    "lon": 29.918692,
+    "country": "EG"
   },
   {
     "code": "ANK",
@@ -4394,6 +4422,34 @@
     "lat": 57.155439,
     "lon": 65.561864,
     "country": "RU"
+  },
+  {
+    "code": "TLL",
+    "names": [
+      "Τάλιν",
+      "Tallinn",
+      "Tallinn",
+      "Tallinn",
+      "Tallinn"
+    ],
+    "group": "europe",
+    "lat": 59.438762,
+    "lon": 24.754413,
+    "country": "EE"
+  },
+  {
+    "code": "TMS",
+    "names": [
+      "Sao Tome Island",
+      "São Tomé",
+      "São Tomé",
+      "São Tomé",
+      "Sao Tome Island"
+    ],
+    "group": "africa",
+    "lat": 0.260157,
+    "lon": 6.621078,
+    "country": "ST"
   },
   {
     "code": "TNR",

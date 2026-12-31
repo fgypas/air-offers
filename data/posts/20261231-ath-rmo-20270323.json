@@ -1,0 +1,94 @@
+{
+  "id": "20261231-ath-rmo-20270323",
+  "written_on": "2026-12-31",
+  "written_by": "template",
+  "fare": {
+    "id": "ATH-RMO-20270323",
+    "origin": "ATH",
+    "destination": "RMO",
+    "airline": "Wizz Air",
+    "depart": "2027-03-23",
+    "return_date": "2027-03-27",
+    "price_eur": 52,
+    "typical_eur": 88,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/ATH2303RMO27031?t=W418058377001805844900000120ATHRMO18061263001806133800000125RMOATH_96eea60fcd8b33e8d014690d9f0543b9_4572&search_date=30122026&expected_price_uuid=01a2c8cc-6299-8030-ea57-60ba3728808d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HHt3SLX0dhAC-L8ayiMkvg&expected_price_source=share&expected_price_currency=eur&expected_price=52&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Αθήνα – Κισινάου με επιστροφή μόνο 52 €",
+      "summary": "Ταξίδι 4 νύχτες με την Wizz Air, 23 – 27 Μαρ 2027: 52 € αντί για τα συνηθισμένα 88 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Αθήνα – Κισινάου με την Wizz Air στα 52 €. Συνήθως η διαδρομή κοστίζει γύρω στα 88 €, άρα είναι 41% φθηνότερα.",
+        "Αναχώρηση την Τρίτη 23 Μαρτίου 2027 και επιστροφή το Σάββατο 27 Μαρτίου 2027 – 4 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Athen – Chișinău retour für nur 52 €",
+      "summary": "4 Nächte unterwegs mit Wizz Air, 23. – 27. März 2027: 52 € statt der üblichen 88 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Athen nach Chișinău mit Wizz Air für 52 € gefunden. Normalerweise kostet die Strecke rund 88 € – das sind 41 % weniger.",
+        "Hinflug am Dienstag, 23. März 2027, Rückflug am Samstag, 27. März 2027 – 4 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Athènes – Chişinău aller-retour pour seulement 52 €",
+      "summary": "Un voyage de 4 nuits avec Wizz Air, 23 – 27 mars 2027 : 52 € au lieu des 88 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Athènes – Chişinău avec Wizz Air à 52 €. D’habitude, cette ligne coûte environ 88 € : c’est 41 % de moins.",
+        "Départ le mardi 23 mars 2027, retour le samedi 27 mars 2027 – 4 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Atene – Chişinău andata e ritorno a soli 52 €",
+      "summary": "Un viaggio di 4 notti con Wizz Air, 23 – 27 mar 2027: 52 € invece dei soliti 88 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Atene – Chişinău con Wizz Air a 52 €. Di solito la tratta costa circa 88 €: il 41% in meno.",
+        "Partenza martedì 23 marzo 2027, ritorno sabato 27 marzo 2027 – 4 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Athens to Chisinau and back for just €52",
+      "summary": "4 nights away with Wizz Air, 23 – 27 Mar 2027: €52 instead of the usual €88.",
+      "paragraphs": [
+        "We found a round trip from Athens to Chisinau with Wizz Air for €52. This route usually costs around €88, so that's 41% less.",
+        "You'd fly out on Tuesday 23 March 2027 and come back on Saturday 27 March 2027 – 4 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ATH",
+      "names": [
+        "Αθήνα",
+        "Athen",
+        "Athènes",
+        "Atene",
+        "Athens"
+      ],
+      "group": "gr",
+      "lat": 37.94,
+      "lon": 23.94,
+      "country": "GR"
+    },
+    {
+      "code": "RMO",
+      "names": [
+        "Κισινάου",
+        "Chișinău",
+        "Chişinău",
+        "Chişinău",
+        "Chisinau"
+      ],
+      "group": "europe",
+      "lat": 47.010353,
+      "lon": 28.863778,
+      "country": "MD"
+    }
+  ]
+}

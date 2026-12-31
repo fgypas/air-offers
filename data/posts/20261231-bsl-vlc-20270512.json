@@ -1,0 +1,94 @@
+{
+  "id": "20261231-bsl-vlc-20270512",
+  "written_on": "2026-12-31",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-VLC-20270512",
+    "origin": "BSL",
+    "destination": "VLC",
+    "airline": "easyJet",
+    "depart": "2027-05-12",
+    "return_date": "2027-05-14",
+    "price_eur": 65,
+    "typical_eur": 157,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/BSL1205VLC14051?t=U218101037001810111500000130BSLVLC18103107001810318500000130VLCBSL_e4b68d6b6aa291875b63c3bb3ef35354_5762&search_date=31122026&expected_price_uuid=01a2ca5f-14e4-8030-ae4d-d04652c663e2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cwJqmZyivt9nsJludjgHPA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=65&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Βαλένθια με επιστροφή μόνο 65 €",
+      "summary": "Ταξίδι 2 νύχτες με την easyJet, 12 – 14 Μαΐ 2027: 65 € αντί για τα συνηθισμένα 157 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Βασιλεία – Βαλένθια με την easyJet στα 65 €. Συνήθως η διαδρομή κοστίζει γύρω στα 157 €, άρα είναι 59% φθηνότερα.",
+        "Αναχώρηση την Τετάρτη 12 Μαΐου 2027 και επιστροφή την Παρασκευή 14 Μαΐου 2027 – 2 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Basel – Valencia retour für nur 65 €",
+      "summary": "2 Nächte unterwegs mit easyJet, 12. – 14. Mai 2027: 65 € statt der üblichen 157 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Basel nach Valencia mit easyJet für 65 € gefunden. Normalerweise kostet die Strecke rund 157 € – das sind 59 % weniger.",
+        "Hinflug am Mittwoch, 12. Mai 2027, Rückflug am Freitag, 14. Mai 2027 – 2 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Valence aller-retour pour seulement 65 €",
+      "summary": "Un voyage de 2 nuits avec easyJet, 12 – 14 mai 2027 : 65 € au lieu des 157 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Bâle – Valence avec easyJet à 65 €. D’habitude, cette ligne coûte environ 157 € : c’est 59 % de moins.",
+        "Départ le mercredi 12 mai 2027, retour le vendredi 14 mai 2027 – 2 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Valencia andata e ritorno a soli 65 €",
+      "summary": "Un viaggio di 2 notti con easyJet, 12 – 14 mag 2027: 65 € invece dei soliti 157 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Basilea – Valencia con easyJet a 65 €. Di solito la tratta costa circa 157 €: il 59% in meno.",
+        "Partenza mercoledì 12 maggio 2027, ritorno venerdì 14 maggio 2027 – 2 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Basel to Valencia and back for just €65",
+      "summary": "2 nights away with easyJet, 12 – 14 May 2027: €65 instead of the usual €157.",
+      "paragraphs": [
+        "We found a round trip from Basel to Valencia with easyJet for €65. This route usually costs around €157, so that's 59% less.",
+        "You'd fly out on Wednesday 12 May 2027 and come back on Friday 14 May 2027 – 2 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "VLC",
+      "names": [
+        "Βαλένθια",
+        "Valencia",
+        "Valence",
+        "Valencia",
+        "Valencia"
+      ],
+      "group": "europe",
+      "lat": 39.469807,
+      "lon": -0.376277,
+      "country": "ES"
+    }
+  ]
+}

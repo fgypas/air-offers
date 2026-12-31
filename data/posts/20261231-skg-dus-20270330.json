@@ -1,0 +1,94 @@
+{
+  "id": "20261231-skg-dus-20270330",
+  "written_on": "2026-12-31",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-DUS-20270330",
+    "origin": "SKG",
+    "destination": "DUS",
+    "airline": "Ryanair",
+    "depart": "2027-03-30",
+    "return_date": "2027-04-01",
+    "price_eur": 64,
+    "typical_eur": 195,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/SKG3003DUS01041?t=FR18064281001806435000000175SKGNRN18066126001806625800000160NRNSKG_45e20ef4acf80fd9c288cbfdb7c8f027_5645&search_date=30122026&expected_price_uuid=01a2c866-3472-8030-2443-b318a903d1a9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uKtz9TR0f5R4lotf5nBxCw&expected_price_source=share&expected_price_currency=eur&expected_price=64&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Ντύσσελντορφ: 64 € με επιστροφή, 67% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 2 νύχτες με την Ryanair, 30 Μαρ – 1 Απρ 2027: 64 € αντί για τα συνηθισμένα 195 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για άνοιξη, αυτή η τιμή αξίζει μια ματιά: Θεσσαλονίκη – Ντύσσελντορφ και πίσω με 64 €, ενώ συνήθως κοστίζει περίπου 195 €.",
+        "Αναχώρηση την Τρίτη 30 Μαρτίου 2027 και επιστροφή την Πέμπτη 1 Απριλίου 2027 – 2 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Düsseldorf: 64 € retour, 67 % unter dem üblichen Preis",
+      "summary": "2 Nächte unterwegs mit Ryanair, 30. März – 1. Apr. 2027: 64 € statt der üblichen 195 €.",
+      "paragraphs": [
+        "Falls Sie für den Frühling eine Reise planen, lohnt sich ein Blick: Thessaloniki – Düsseldorf und zurück für 64 €, sonst kostet die Strecke etwa 195 €.",
+        "Hinflug am Dienstag, 30. März 2027, Rückflug am Donnerstag, 1. April 2027 – 2 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Düsseldorf : 64 € aller-retour, 67 % sous le prix habituel",
+      "summary": "Un voyage de 2 nuits avec Ryanair, 30 mars – 1 avr. 2027 : 64 € au lieu des 195 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir ce printemps, ce prix mérite un coup d’œil : Thessalonique – Düsseldorf aller-retour pour 64 €, alors que la ligne coûte d’habitude environ 195 €.",
+        "Départ le mardi 30 mars 2027, retour le jeudi 1 avril 2027 – 2 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Düsseldorf: 64 € andata e ritorno, il 67% sotto il solito prezzo",
+      "summary": "Un viaggio di 2 notti con Ryanair, 30 mar – 1 apr 2027: 64 € invece dei soliti 195 €.",
+      "paragraphs": [
+        "Se pensavi di partire questa primavera, questo prezzo merita un’occhiata: Salonicco – Düsseldorf andata e ritorno a 64 €, mentre di solito la tratta costa circa 195 €.",
+        "Partenza martedì 30 marzo 2027, ritorno giovedì 1 aprile 2027 – 2 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki – Dusseldorf: €64 return, 67% under the usual price",
+      "summary": "2 nights away with Ryanair, 30 Mar – 1 Apr 2027: €64 instead of the usual €195.",
+      "paragraphs": [
+        "If you've been thinking about a trip this spring, this one is worth a look: Thessaloniki to Dusseldorf and back for €64, when the route usually costs about €195.",
+        "You'd fly out on Tuesday 30 March 2027 and come back on Thursday 1 April 2027 – 2 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    },
+    {
+      "code": "DUS",
+      "names": [
+        "Ντύσσελντορφ",
+        "Düsseldorf",
+        "Düsseldorf",
+        "Düsseldorf",
+        "Dusseldorf"
+      ],
+      "group": "europe",
+      "lat": 51.224843,
+      "lon": 6.775613,
+      "country": "DE"
+    }
+  ]
+}

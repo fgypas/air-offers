@@ -1,0 +1,94 @@
+{
+  "id": "20261231-gva-mla-20270501",
+  "written_on": "2026-12-31",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-MLA-20270501",
+    "origin": "GVA",
+    "destination": "MLA",
+    "airline": "easyJet",
+    "depart": "2027-05-01",
+    "return_date": "2027-05-04",
+    "price_eur": 99,
+    "typical_eur": 188,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/GVA0105MLA04051?t=DS18091707001809178500000130GVAMLA18094623001809470700000140MLAGVA_34dc84747362d37a184ae9e094c0f2cd_8753&search_date=31122026&expected_price_uuid=01a2ca5f-7269-8030-2bfd-60f4a3945db8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LdRenWaBDcOCBoUf6CW5Zg&expected_price_source=share&expected_price_currency=eur&expected_price=99&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Φθηνές πτήσεις Γενεύη – Μάλτα από 99 €",
+      "summary": "Ένα μεγάλο Σαββατοκύριακο με την easyJet, 1 – 4 Μαΐ 2027: 99 € αντί για τα συνηθισμένα 188 €.",
+      "paragraphs": [
+        "Η διαδρομή Γενεύη – Μάλτα κοστίζει συνήθως γύρω στα 188 €. Αυτή τη στιγμή η easyJet έχει εισιτήριο με επιστροφή στα 99 € – 47% λιγότερο.",
+        "Αναχώρηση το Σάββατο 1 Μαΐου 2027 και επιστροφή την Τρίτη 4 Μαΐου 2027 – 3 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Günstig von Genf nach Valletta: ab 99 €",
+      "summary": "Ein verlängertes Wochenende mit easyJet, 1. – 4. Mai 2027: 99 € statt der üblichen 188 €.",
+      "paragraphs": [
+        "Die Strecke Genf – Valletta kostet meist um die 188 €. Gerade bietet easyJet einen Hin- und Rückflug für 99 € an – 47 % günstiger.",
+        "Hinflug am Samstag, 1. Mai 2027, Rückflug am Dienstag, 4. Mai 2027 – 3 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Vols pas chers Genève – Malte dès 99 €",
+      "summary": "Un week-end prolongé avec easyJet, 1 – 4 mai 2027 : 99 € au lieu des 188 € habituels.",
+      "paragraphs": [
+        "La ligne Genève – Malte coûte généralement autour de 188 €. En ce moment, easyJet propose un aller-retour à 99 €, soit 47 % de moins.",
+        "Départ le samedi 1 mai 2027, retour le mardi 4 mai 2027 – 3 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Voli economici Ginevra – La Valletta da 99 €",
+      "summary": "Un weekend lungo con easyJet, 1 – 4 mag 2027: 99 € invece dei soliti 188 €.",
+      "paragraphs": [
+        "La tratta Ginevra – La Valletta costa in genere intorno ai 188 €. In questo momento easyJet offre un volo di andata e ritorno a 99 €, il 47% in meno.",
+        "Partenza sabato 1 maggio 2027, ritorno martedì 4 maggio 2027 – 3 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Cheap flights from Geneva to Malta from €99",
+      "summary": "A long weekend with easyJet, 1 – 4 May 2027: €99 instead of the usual €188.",
+      "paragraphs": [
+        "Flights between Geneva and Malta usually cost around €188. Right now easyJet has a round trip for €99 – 47% less.",
+        "You'd fly out on Saturday 1 May 2027 and come back on Tuesday 4 May 2027 – 3 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "MLA",
+      "names": [
+        "Μάλτα",
+        "Valletta",
+        "Malte",
+        "La Valletta",
+        "Malta"
+      ],
+      "group": "europe",
+      "lat": 35.849877,
+      "lon": 14.495359,
+      "country": "MT"
+    }
+  ]
+}

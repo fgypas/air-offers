@@ -1,0 +1,94 @@
+{
+  "id": "20261231-her-bcn-20270412",
+  "written_on": "2026-12-31",
+  "written_by": "template",
+  "fare": {
+    "id": "HER-BCN-20270412",
+    "origin": "HER",
+    "destination": "BCN",
+    "airline": "easyJet",
+    "depart": "2027-04-12",
+    "return_date": "2027-04-17",
+    "price_eur": 161,
+    "typical_eur": 380,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/HER1204BCN17041?t=U218075693001807606200000675HERLTNBCN18079545001808001900000730BCNLTNLGWHER_20221a417893be4a06a52364d231d5cf_14194&search_date=31122026&expected_price_uuid=01a2cbc8-4882-8030-2d5f-913f3ff02e44&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fexSwbrvY-XdPSiUHMsQKQ&expected_price_source=share&expected_price_currency=eur&expected_price=161&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Ηράκλειο – Βαρκελώνη με επιστροφή μόνο 161 €",
+      "summary": "Ταξίδι 5 νύχτες με την easyJet, 12 – 17 Απρ 2027: 161 € αντί για τα συνηθισμένα 380 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Ηράκλειο – Βαρκελώνη με την easyJet στα 161 €. Συνήθως η διαδρομή κοστίζει γύρω στα 380 €, άρα είναι 58% φθηνότερα.",
+        "Αναχώρηση την Δευτέρα 12 Απριλίου 2027 και επιστροφή το Σάββατο 17 Απριλίου 2027 – 5 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Heraklion – Barcelona retour für nur 161 €",
+      "summary": "5 Nächte unterwegs mit easyJet, 12. – 17. Apr. 2027: 161 € statt der üblichen 380 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Heraklion nach Barcelona mit easyJet für 161 € gefunden. Normalerweise kostet die Strecke rund 380 € – das sind 58 % weniger.",
+        "Hinflug am Montag, 12. April 2027, Rückflug am Samstag, 17. April 2027 – 5 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Héraklion – Barcelone aller-retour pour seulement 161 €",
+      "summary": "Un voyage de 5 nuits avec easyJet, 12 – 17 avr. 2027 : 161 € au lieu des 380 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Héraklion – Barcelone avec easyJet à 161 €. D’habitude, cette ligne coûte environ 380 € : c’est 58 % de moins.",
+        "Départ le lundi 12 avril 2027, retour le samedi 17 avril 2027 – 5 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Heraklion – Barcellona andata e ritorno a soli 161 €",
+      "summary": "Un viaggio di 5 notti con easyJet, 12 – 17 apr 2027: 161 € invece dei soliti 380 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Heraklion – Barcellona con easyJet a 161 €. Di solito la tratta costa circa 380 €: il 58% in meno.",
+        "Partenza lunedì 12 aprile 2027, ritorno sabato 17 aprile 2027 – 5 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Heraklion to Barcelona and back for just €161",
+      "summary": "5 nights away with easyJet, 12 – 17 Apr 2027: €161 instead of the usual €380.",
+      "paragraphs": [
+        "We found a round trip from Heraklion to Barcelona with easyJet for €161. This route usually costs around €380, so that's 58% less.",
+        "You'd fly out on Monday 12 April 2027 and come back on Saturday 17 April 2027 – 5 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "HER",
+      "names": [
+        "Ηράκλειο",
+        "Heraklion",
+        "Héraklion",
+        "Heraklion",
+        "Heraklion"
+      ],
+      "group": "gr",
+      "lat": 35.34,
+      "lon": 25.18,
+      "country": "GR"
+    },
+    {
+      "code": "BCN",
+      "names": [
+        "Βαρκελώνη",
+        "Barcelona",
+        "Barcelone",
+        "Barcellona",
+        "Barcelona"
+      ],
+      "group": "europe",
+      "lat": 41.3,
+      "lon": 2.08,
+      "country": "ES"
+    }
+  ]
+}

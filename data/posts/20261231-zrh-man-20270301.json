@@ -1,0 +1,94 @@
+{
+  "id": "20261231-zrh-man-20270301",
+  "written_on": "2026-12-31",
+  "written_by": "template",
+  "fare": {
+    "id": "ZRH-MAN-20270301",
+    "origin": "ZRH",
+    "destination": "MAN",
+    "airline": "easyJet",
+    "depart": "2027-03-01",
+    "return_date": "2027-03-04",
+    "price_eur": 76,
+    "typical_eur": 156,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/ZRH0103MAN04031?t=U218038958001803899400000120ZRHMAN18041796001804190400000120MANZRH_3b80bfb3bd5a75fc3b32097b1737887c_6723&search_date=31122026&expected_price_uuid=01a2cb8f-9305-8030-a593-8d54afb96060&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=O4fzGH2oYGQf1toJTSFIng&expected_price_source=share&expected_price_currency=eur&expected_price=76&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Ζυρίχη – Μάντσεστερ με επιστροφή μόνο 76 €",
+      "summary": "Ταξίδι 3 νύχτες με την easyJet, 1 – 4 Μαρ 2027: 76 € αντί για τα συνηθισμένα 156 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Ζυρίχη – Μάντσεστερ με την easyJet στα 76 €. Συνήθως η διαδρομή κοστίζει γύρω στα 156 €, άρα είναι 51% φθηνότερα.",
+        "Αναχώρηση την Δευτέρα 1 Μαρτίου 2027 και επιστροφή την Πέμπτη 4 Μαρτίου 2027 – 3 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Zürich – Manchester retour für nur 76 €",
+      "summary": "3 Nächte unterwegs mit easyJet, 1. – 4. März 2027: 76 € statt der üblichen 156 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Zürich nach Manchester mit easyJet für 76 € gefunden. Normalerweise kostet die Strecke rund 156 € – das sind 51 % weniger.",
+        "Hinflug am Montag, 1. März 2027, Rückflug am Donnerstag, 4. März 2027 – 3 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Zurich – Manchester aller-retour pour seulement 76 €",
+      "summary": "Un voyage de 3 nuits avec easyJet, 1 – 4 mars 2027 : 76 € au lieu des 156 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Zurich – Manchester avec easyJet à 76 €. D’habitude, cette ligne coûte environ 156 € : c’est 51 % de moins.",
+        "Départ le lundi 1 mars 2027, retour le jeudi 4 mars 2027 – 3 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Zurigo – Manchester andata e ritorno a soli 76 €",
+      "summary": "Un viaggio di 3 notti con easyJet, 1 – 4 mar 2027: 76 € invece dei soliti 156 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Zurigo – Manchester con easyJet a 76 €. Di solito la tratta costa circa 156 €: il 51% in meno.",
+        "Partenza lunedì 1 marzo 2027, ritorno giovedì 4 marzo 2027 – 3 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Zurich to Manchester and back for just €76",
+      "summary": "3 nights away with easyJet, 1 – 4 Mar 2027: €76 instead of the usual €156.",
+      "paragraphs": [
+        "We found a round trip from Zurich to Manchester with easyJet for €76. This route usually costs around €156, so that's 51% less.",
+        "You'd fly out on Monday 1 March 2027 and come back on Thursday 4 March 2027 – 3 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ZRH",
+      "names": [
+        "Ζυρίχη",
+        "Zürich",
+        "Zurich",
+        "Zurigo",
+        "Zurich"
+      ],
+      "group": "ch",
+      "lat": 47.46,
+      "lon": 8.55,
+      "country": "CH"
+    },
+    {
+      "code": "MAN",
+      "names": [
+        "Μάντσεστερ",
+        "Manchester",
+        "Manchester",
+        "Manchester",
+        "Manchester"
+      ],
+      "group": "europe",
+      "lat": 53.480612,
+      "lon": -2.234296,
+      "country": "GB"
+    }
+  ]
+}
