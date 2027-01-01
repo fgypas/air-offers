@@ -1,0 +1,94 @@
+{
+  "id": "20270101-skg-rmo-20270605",
+  "written_on": "2027-01-01",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-RMO-20270605",
+    "origin": "SKG",
+    "destination": "RMO",
+    "airline": "TAROM",
+    "depart": "2027-06-05",
+    "return_date": "2027-06-12",
+    "price_eur": 83,
+    "typical_eur": 225,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/SKG0506RMO12061?t=RO18122052001812239940000579SKGOTPRMO18127764001812806400000500RMOOTPSKG_3afe35660011a8c75574a15b1808490a_7245&search_date=26122026&expected_price_uuid=01a2b1c9-5680-8030-653f-a016412775de&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4ZFR_pyc48Bc5NwZeEYEvw&expected_price_source=share&expected_price_currency=eur&expected_price=83&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Φθηνές πτήσεις Θεσσαλονίκη – Κισινάου από 83 €",
+      "summary": "Ταξίδι 7 νύχτες με την TAROM, 5 – 12 Ιουν 2027: 83 € αντί για τα συνηθισμένα 225 €.",
+      "paragraphs": [
+        "Η διαδρομή Θεσσαλονίκη – Κισινάου κοστίζει συνήθως γύρω στα 225 €. Αυτή τη στιγμή η TAROM έχει εισιτήριο με επιστροφή στα 83 € – 63% λιγότερο.",
+        "Αναχώρηση το Σάββατο 5 Ιουνίου 2027 και επιστροφή το Σάββατο 12 Ιουνίου 2027 – 7 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Günstig von Thessaloniki nach Chișinău: ab 83 €",
+      "summary": "7 Nächte unterwegs mit TAROM, 5. – 12. Juni 2027: 83 € statt der üblichen 225 €.",
+      "paragraphs": [
+        "Die Strecke Thessaloniki – Chișinău kostet meist um die 225 €. Gerade bietet TAROM einen Hin- und Rückflug für 83 € an – 63 % günstiger.",
+        "Hinflug am Samstag, 5. Juni 2027, Rückflug am Samstag, 12. Juni 2027 – 7 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Vols pas chers Thessalonique – Chişinău dès 83 €",
+      "summary": "Un voyage de 7 nuits avec TAROM, 5 – 12 juin 2027 : 83 € au lieu des 225 € habituels.",
+      "paragraphs": [
+        "La ligne Thessalonique – Chişinău coûte généralement autour de 225 €. En ce moment, TAROM propose un aller-retour à 83 €, soit 63 % de moins.",
+        "Départ le samedi 5 juin 2027, retour le samedi 12 juin 2027 – 7 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Voli economici Salonicco – Chişinău da 83 €",
+      "summary": "Un viaggio di 7 notti con TAROM, 5 – 12 giu 2027: 83 € invece dei soliti 225 €.",
+      "paragraphs": [
+        "La tratta Salonicco – Chişinău costa in genere intorno ai 225 €. In questo momento TAROM offre un volo di andata e ritorno a 83 €, il 63% in meno.",
+        "Partenza sabato 5 giugno 2027, ritorno sabato 12 giugno 2027 – 7 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Cheap flights from Thessaloniki to Chisinau from €83",
+      "summary": "7 nights away with TAROM, 5 – 12 Jun 2027: €83 instead of the usual €225.",
+      "paragraphs": [
+        "Flights between Thessaloniki and Chisinau usually cost around €225. Right now TAROM has a round trip for €83 – 63% less.",
+        "You'd fly out on Saturday 5 June 2027 and come back on Saturday 12 June 2027 – 7 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    },
+    {
+      "code": "RMO",
+      "names": [
+        "Κισινάου",
+        "Chișinău",
+        "Chişinău",
+        "Chişinău",
+        "Chisinau"
+      ],
+      "group": "europe",
+      "lat": 47.010353,
+      "lon": 28.863778,
+      "country": "MD"
+    }
+  ]
+}

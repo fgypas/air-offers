@@ -1,0 +1,94 @@
+{
+  "id": "20270101-ath-lys-20270603",
+  "written_on": "2027-01-01",
+  "written_by": "template",
+  "fare": {
+    "id": "ATH-LYS-20270603",
+    "origin": "ATH",
+    "destination": "LYS",
+    "airline": "Volotea",
+    "depart": "2027-06-03",
+    "return_date": "2027-06-17",
+    "price_eur": 69,
+    "typical_eur": 133,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/ATH0306LYS17061?t=V718120399001812047100000180ATHLYS18132336001813247400000170LYSATH_72016c1f6c0605ddee02feb8bff7a3f7_5978&search_date=29122026&expected_price_uuid=01a2c3e4-c86c-8030-a989-9bd3b706178e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_yigNFBtTLZtvl5TPQKcGQ&expected_price_source=share&expected_price_currency=eur&expected_price=69&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Φθηνές πτήσεις Αθήνα – Λυών από 69 €",
+      "summary": "Ταξίδι 14 νύχτες με την Volotea, 3 – 17 Ιουν 2027: 69 € αντί για τα συνηθισμένα 133 €.",
+      "paragraphs": [
+        "Η διαδρομή Αθήνα – Λυών κοστίζει συνήθως γύρω στα 133 €. Αυτή τη στιγμή η Volotea έχει εισιτήριο με επιστροφή στα 69 € – 48% λιγότερο.",
+        "Αναχώρηση την Πέμπτη 3 Ιουνίου 2027 και επιστροφή την Πέμπτη 17 Ιουνίου 2027 – 14 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Günstig von Athen nach Lyon: ab 69 €",
+      "summary": "14 Nächte unterwegs mit Volotea, 3. – 17. Juni 2027: 69 € statt der üblichen 133 €.",
+      "paragraphs": [
+        "Die Strecke Athen – Lyon kostet meist um die 133 €. Gerade bietet Volotea einen Hin- und Rückflug für 69 € an – 48 % günstiger.",
+        "Hinflug am Donnerstag, 3. Juni 2027, Rückflug am Donnerstag, 17. Juni 2027 – 14 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Vols pas chers Athènes – Lyon dès 69 €",
+      "summary": "Un voyage de 14 nuits avec Volotea, 3 – 17 juin 2027 : 69 € au lieu des 133 € habituels.",
+      "paragraphs": [
+        "La ligne Athènes – Lyon coûte généralement autour de 133 €. En ce moment, Volotea propose un aller-retour à 69 €, soit 48 % de moins.",
+        "Départ le jeudi 3 juin 2027, retour le jeudi 17 juin 2027 – 14 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Voli economici Atene – Lione da 69 €",
+      "summary": "Un viaggio di 14 notti con Volotea, 3 – 17 giu 2027: 69 € invece dei soliti 133 €.",
+      "paragraphs": [
+        "La tratta Atene – Lione costa in genere intorno ai 133 €. In questo momento Volotea offre un volo di andata e ritorno a 69 €, il 48% in meno.",
+        "Partenza giovedì 3 giugno 2027, ritorno giovedì 17 giugno 2027 – 14 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Cheap flights from Athens to Lyon from €69",
+      "summary": "14 nights away with Volotea, 3 – 17 Jun 2027: €69 instead of the usual €133.",
+      "paragraphs": [
+        "Flights between Athens and Lyon usually cost around €133. Right now Volotea has a round trip for €69 – 48% less.",
+        "You'd fly out on Thursday 3 June 2027 and come back on Thursday 17 June 2027 – 14 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ATH",
+      "names": [
+        "Αθήνα",
+        "Athen",
+        "Athènes",
+        "Atene",
+        "Athens"
+      ],
+      "group": "gr",
+      "lat": 37.94,
+      "lon": 23.94,
+      "country": "GR"
+    },
+    {
+      "code": "LYS",
+      "names": [
+        "Λυών",
+        "Lyon",
+        "Lyon",
+        "Lione",
+        "Lyon"
+      ],
+      "group": "europe",
+      "lat": 45.764143,
+      "lon": 4.835714,
+      "country": "FR"
+    }
+  ]
+}

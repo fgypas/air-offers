@@ -1,0 +1,94 @@
+{
+  "id": "20270101-mxp-chq-20270628",
+  "written_on": "2027-01-01",
+  "written_by": "template",
+  "fare": {
+    "id": "MXP-CHQ-20270628",
+    "origin": "MXP",
+    "destination": "CHQ",
+    "airline": "easyJet",
+    "depart": "2027-06-28",
+    "return_date": "2027-07-03",
+    "price_eur": 81,
+    "typical_eur": 132,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/MIL2806CHQ03071?t=U218142116001814225100000165MXPCHQ18146112001814617800000170CHQMXP_bf415a6d5ec798263fd74094bb9bbef4_7124&search_date=30122026&expected_price_uuid=01a2c8aa-eace-8030-61c5-b1b7fd4149bf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dYM4gqw7W7TZlEDeHr8VMg&expected_price_source=share&expected_price_currency=eur&expected_price=81&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Μιλάνο – Χανιά με επιστροφή μόνο 81 €",
+      "summary": "Ταξίδι 5 νύχτες με την easyJet, 28 Ιουν – 3 Ιουλ 2027: 81 € αντί για τα συνηθισμένα 132 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Μιλάνο – Χανιά με την easyJet στα 81 €. Συνήθως η διαδρομή κοστίζει γύρω στα 132 €, άρα είναι 39% φθηνότερα.",
+        "Αναχώρηση την Δευτέρα 28 Ιουνίου 2027 και επιστροφή το Σάββατο 3 Ιουλίου 2027 – 5 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Mailand – Chania retour für nur 81 €",
+      "summary": "5 Nächte unterwegs mit easyJet, 28. Juni – 3. Juli 2027: 81 € statt der üblichen 132 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Mailand nach Chania mit easyJet für 81 € gefunden. Normalerweise kostet die Strecke rund 132 € – das sind 39 % weniger.",
+        "Hinflug am Montag, 28. Juni 2027, Rückflug am Samstag, 3. Juli 2027 – 5 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Milan – La Canée aller-retour pour seulement 81 €",
+      "summary": "Un voyage de 5 nuits avec easyJet, 28 juin – 3 juil. 2027 : 81 € au lieu des 132 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Milan – La Canée avec easyJet à 81 €. D’habitude, cette ligne coûte environ 132 € : c’est 39 % de moins.",
+        "Départ le lundi 28 juin 2027, retour le samedi 3 juillet 2027 – 5 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Milano – Chania andata e ritorno a soli 81 €",
+      "summary": "Un viaggio di 5 notti con easyJet, 28 giu – 3 lug 2027: 81 € invece dei soliti 132 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Milano – Chania con easyJet a 81 €. Di solito la tratta costa circa 132 €: il 39% in meno.",
+        "Partenza lunedì 28 giugno 2027, ritorno sabato 3 luglio 2027 – 5 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Milan to Chania and back for just €81",
+      "summary": "5 nights away with easyJet, 28 Jun – 3 Jul 2027: €81 instead of the usual €132.",
+      "paragraphs": [
+        "We found a round trip from Milan to Chania with easyJet for €81. This route usually costs around €132, so that's 39% less.",
+        "You'd fly out on Monday 28 June 2027 and come back on Saturday 3 July 2027 – 5 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "MXP",
+      "names": [
+        "Μιλάνο",
+        "Mailand",
+        "Milan",
+        "Milano",
+        "Milan"
+      ],
+      "group": "europe",
+      "lat": 45.63,
+      "lon": 8.72,
+      "country": "IT"
+    },
+    {
+      "code": "CHQ",
+      "names": [
+        "Χανιά",
+        "Chania",
+        "La Canée",
+        "Chania",
+        "Chania"
+      ],
+      "group": "gr",
+      "lat": 35.53,
+      "lon": 24.15,
+      "country": "GR"
+    }
+  ]
+}

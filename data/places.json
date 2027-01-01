@@ -1,5 +1,19 @@
 [
   {
+    "code": "ABA",
+    "names": [
+      "Αμπακάν",
+      "Abakan",
+      "Abakan",
+      "Abakan",
+      "Abakan"
+    ],
+    "group": "europe",
+    "lat": 53.717664,
+    "lon": 91.429369,
+    "country": "RU"
+  },
+  {
     "code": "ABJ",
     "names": [
       "Αμπιτζάν",
@@ -266,6 +280,20 @@
     "country": "US"
   },
   {
+    "code": "AUA",
+    "names": [
+      "Οράνιεστατ",
+      "Oranjestad",
+      "Oranjestad",
+      "Oranjestad",
+      "Oranjestad"
+    ],
+    "group": "americas",
+    "lat": 12.518682,
+    "lon": -70.035762,
+    "country": "AW"
+  },
+  {
     "code": "AUH",
     "names": [
       "Άμπου Ντάμπι",
@@ -460,6 +488,20 @@
     "lat": 39.904314,
     "lon": 116.407392,
     "country": "CN"
+  },
+  {
+    "code": "BJV",
+    "names": [
+      "Μπόντρουμ",
+      "Bodrum",
+      "Bodrum",
+      "Bodrum",
+      "Bodrum"
+    ],
+    "group": "europe",
+    "lat": 37.038291,
+    "lon": 27.429056,
+    "country": "TR"
   },
   {
     "code": "BKO",
@@ -1134,6 +1176,20 @@
     "country": "US"
   },
   {
+    "code": "DGT",
+    "names": [
+      "Dumaguete",
+      "Dumaguete",
+      "Dumaguete",
+      "Dumaguete",
+      "Dumaguete"
+    ],
+    "group": "asia",
+    "lat": 9.30674,
+    "lon": 123.305438,
+    "country": "PH"
+  },
+  {
     "code": "DJE",
     "names": [
       "Τζέρμπα",
@@ -1160,6 +1216,20 @@
     "lat": 24.555091,
     "lon": 9.485235,
     "country": "DZ"
+  },
+  {
+    "code": "DKR",
+    "names": [
+      "Ντακάρ",
+      "Dakar",
+      "Dakar",
+      "Dakar",
+      "Dakar"
+    ],
+    "group": "africa",
+    "lat": 14.716577,
+    "lon": -17.467689,
+    "country": "SN"
   },
   {
     "code": "DLA",
@@ -1358,6 +1428,20 @@
     "country": "NL"
   },
   {
+    "code": "ENI",
+    "names": [
+      "El Nido",
+      "El Nido",
+      "El Nido",
+      "El Nido",
+      "El Nido"
+    ],
+    "group": "asia",
+    "lat": 11.180025,
+    "lon": 119.389902,
+    "country": "PH"
+  },
+  {
     "code": "ERZ",
     "names": [
       "Ερζερούμ",
@@ -1398,6 +1482,20 @@
     "lat": 62.066566,
     "lon": -7.266741,
     "country": "FO"
+  },
+  {
+    "code": "FAO",
+    "names": [
+      "Φάρο",
+      "Faro",
+      "Faro",
+      "Faro",
+      "Faro"
+    ],
+    "group": "europe",
+    "lat": 37.01526,
+    "lon": -7.935162,
+    "country": "PT"
   },
   {
     "code": "FIH",
@@ -1988,6 +2086,20 @@
     "country": "GR"
   },
   {
+    "code": "JKH",
+    "names": [
+      "Χίος",
+      "Chios",
+      "Chios",
+      "Chio",
+      "Chios"
+    ],
+    "group": "gr",
+    "lat": 38.372418,
+    "lon": 26.13743,
+    "country": "GR"
+  },
+  {
     "code": "JKT",
     "names": [
       "Τζακάρτα",
@@ -2016,6 +2128,20 @@
     "country": "ZA"
   },
   {
+    "code": "JOG",
+    "names": [
+      "Γιογκιακάρτα",
+      "Yogyakarta",
+      "Yogyakarta",
+      "Yogyakarta",
+      "Yogyakarta"
+    ],
+    "group": "asia",
+    "lat": -7.79568,
+    "lon": 110.369444,
+    "country": "ID"
+  },
+  {
     "code": "JRO",
     "names": [
       "Kilimanjaro",
@@ -2028,6 +2154,20 @@
     "lat": -3.424223,
     "lon": 37.065379,
     "country": "TZ"
+  },
+  {
+    "code": "JSI",
+    "names": [
+      "Σκιάθος",
+      "Skiathos",
+      "Skiáthos",
+      "Sciato",
+      "Skiathos"
+    ],
+    "group": "gr",
+    "lat": 39.165293,
+    "lon": 23.489458,
+    "country": "GR"
   },
   {
     "code": "JUB",
@@ -3080,6 +3220,20 @@
     "country": "RU"
   },
   {
+    "code": "OHD",
+    "names": [
+      "Οχρίδα",
+      "Ohrid",
+      "Ohrid",
+      "Ocrida",
+      "Ohrid"
+    ],
+    "group": "europe",
+    "lat": 41.123198,
+    "lon": 20.8017,
+    "country": "MK"
+  },
+  {
     "code": "OMS",
     "names": [
       "Ομσκ",
@@ -3486,6 +3640,20 @@
     "country": "XK"
   },
   {
+    "code": "PSR",
+    "names": [
+      "Πεσκάρα",
+      "Pescara",
+      "Pescara",
+      "Pescara",
+      "Pescara"
+    ],
+    "group": "europe",
+    "lat": 42.46189,
+    "lon": 14.216028,
+    "country": "IT"
+  },
+  {
     "code": "PTY",
     "names": [
       "Πόλη του Παναμά",
@@ -3514,6 +3682,20 @@
     "country": "DO"
   },
   {
+    "code": "PVK",
+    "names": [
+      "Πρέβεζα",
+      "Preveza/Lefkas",
+      "Prévéza",
+      "Prevesa",
+      "Preveza"
+    ],
+    "group": "gr",
+    "lat": 38.926488,
+    "lon": 20.765843,
+    "country": "GR"
+  },
+  {
     "code": "RAI",
     "names": [
       "Πράια",
@@ -3540,6 +3722,20 @@
     "lat": 33.97169,
     "lon": -6.849851,
     "country": "MA"
+  },
+  {
+    "code": "RDU",
+    "names": [
+      "Ράλεϊ",
+      "Raleigh",
+      "Raleigh",
+      "Raleigh",
+      "Raleigh"
+    ],
+    "group": "americas",
+    "lat": 35.77949,
+    "lon": -78.638166,
+    "country": "US"
   },
   {
     "code": "REC",
@@ -4438,6 +4634,20 @@
     "country": "EE"
   },
   {
+    "code": "TLS",
+    "names": [
+      "Τουλούζη",
+      "Toulouse",
+      "Toulouse",
+      "Tolosa",
+      "Toulouse"
+    ],
+    "group": "europe",
+    "lat": 43.604552,
+    "lon": 1.444275,
+    "country": "FR"
+  },
+  {
     "code": "TMS",
     "names": [
       "Sao Tome Island",
@@ -4464,6 +4674,20 @@
     "lat": -18.87929,
     "lon": 47.507858,
     "country": "MG"
+  },
+  {
+    "code": "TOE",
+    "names": [
+      "Tozeur",
+      "Tozeur",
+      "Tozeur",
+      "Tozeur",
+      "Tozeur"
+    ],
+    "group": "africa",
+    "lat": 33.916568,
+    "lon": 8.133345,
+    "country": "TN"
   },
   {
     "code": "TOS",
@@ -4660,6 +4884,20 @@
     "lat": 63.825947,
     "lon": 20.262995,
     "country": "SE"
+  },
+  {
+    "code": "URA",
+    "names": [
+      "Οράλ",
+      "Uralsk",
+      "Uralsk",
+      "Uralsk",
+      "Oral"
+    ],
+    "group": "asia",
+    "lat": 51.227721,
+    "lon": 51.38657,
+    "country": "KZ"
   },
   {
     "code": "USH",

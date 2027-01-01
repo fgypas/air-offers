@@ -1,0 +1,94 @@
+{
+  "id": "20270101-gva-lpa-20270321",
+  "written_on": "2027-01-01",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-LPA-20270321",
+    "origin": "GVA",
+    "destination": "LPA",
+    "airline": "easyJet",
+    "depart": "2027-03-21",
+    "return_date": "2027-03-27",
+    "price_eur": 129,
+    "typical_eur": 272,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/GVA2103LPA27031?t=U218056091001805621100000260GVALPA18061374001806186000000750LPAAGPGVA_826805785064f3a525b2f8523a22d3ea_11439&search_date=31122026&expected_price_uuid=01a2ccff-ca75-8040-25af-91f86027bff2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2Zd__VI9J8uT0FJi75MkZw&expected_price_source=share&expected_price_currency=eur&expected_price=129&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Φθηνές πτήσεις Γενεύη – Λας Πάλμας ντε Γκραν Κανάρια από 129 €",
+      "summary": "Ταξίδι 6 νύχτες με την easyJet, 21 – 27 Μαρ 2027: 129 € αντί για τα συνηθισμένα 272 €.",
+      "paragraphs": [
+        "Η διαδρομή Γενεύη – Λας Πάλμας ντε Γκραν Κανάρια κοστίζει συνήθως γύρω στα 272 €. Αυτή τη στιγμή η easyJet έχει εισιτήριο με επιστροφή στα 129 € – 53% λιγότερο.",
+        "Αναχώρηση την Κυριακή 21 Μαρτίου 2027 και επιστροφή το Σάββατο 27 Μαρτίου 2027 – 6 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Günstig von Genf nach Palmas de Gran Canaria: ab 129 €",
+      "summary": "6 Nächte unterwegs mit easyJet, 21. – 27. März 2027: 129 € statt der üblichen 272 €.",
+      "paragraphs": [
+        "Die Strecke Genf – Palmas de Gran Canaria kostet meist um die 272 €. Gerade bietet easyJet einen Hin- und Rückflug für 129 € an – 53 % günstiger.",
+        "Hinflug am Sonntag, 21. März 2027, Rückflug am Samstag, 27. März 2027 – 6 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Vols pas chers Genève – Palmas de Gran Canaria dès 129 €",
+      "summary": "Un voyage de 6 nuits avec easyJet, 21 – 27 mars 2027 : 129 € au lieu des 272 € habituels.",
+      "paragraphs": [
+        "La ligne Genève – Palmas de Gran Canaria coûte généralement autour de 272 €. En ce moment, easyJet propose un aller-retour à 129 €, soit 53 % de moins.",
+        "Départ le dimanche 21 mars 2027, retour le samedi 27 mars 2027 – 6 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Voli economici Ginevra – Palmas de Gran Canaria da 129 €",
+      "summary": "Un viaggio di 6 notti con easyJet, 21 – 27 mar 2027: 129 € invece dei soliti 272 €.",
+      "paragraphs": [
+        "La tratta Ginevra – Palmas de Gran Canaria costa in genere intorno ai 272 €. In questo momento easyJet offre un volo di andata e ritorno a 129 €, il 53% in meno.",
+        "Partenza domenica 21 marzo 2027, ritorno sabato 27 marzo 2027 – 6 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Cheap flights from Geneva to Las Palmas from €129",
+      "summary": "6 nights away with easyJet, 21 – 27 Mar 2027: €129 instead of the usual €272.",
+      "paragraphs": [
+        "Flights between Geneva and Las Palmas usually cost around €272. Right now easyJet has a round trip for €129 – 53% less.",
+        "You'd fly out on Sunday 21 March 2027 and come back on Saturday 27 March 2027 – 6 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "LPA",
+      "names": [
+        "Λας Πάλμας ντε Γκραν Κανάρια",
+        "Palmas de Gran Canaria",
+        "Palmas de Gran Canaria",
+        "Palmas de Gran Canaria",
+        "Las Palmas"
+      ],
+      "group": "europe",
+      "lat": 28.123446,
+      "lon": -15.436289,
+      "country": "ES"
+    }
+  ]
+}

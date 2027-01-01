@@ -1,0 +1,94 @@
+{
+  "id": "20270101-her-skg-20270611",
+  "written_on": "2027-01-01",
+  "written_by": "template",
+  "fare": {
+    "id": "HER-SKG-20270611",
+    "origin": "HER",
+    "destination": "SKG",
+    "airline": "Ryanair",
+    "depart": "2027-06-11",
+    "return_date": "2027-06-14",
+    "price_eur": 115,
+    "typical_eur": 215,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/HER1106SKG14061?t=FR18127293001812734100000080HERSKG18130074001813012200000080SKGHER_17422a925bbeea45aad6cf9f4a42de4e_10151&search_date=30122026&expected_price_uuid=01a2c772-4f6b-8040-2dab-f388236e0b6a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cFBd8No0qvHwqMqgmv8fJw&expected_price_source=share&expected_price_currency=eur&expected_price=115&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Ηράκλειο – Θεσσαλονίκη: 115 € με επιστροφή, 47% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ένα μεγάλο Σαββατοκύριακο με την Ryanair, 11 – 14 Ιουν 2027: 115 € αντί για τα συνηθισμένα 215 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για καλοκαίρι, αυτή η τιμή αξίζει μια ματιά: Ηράκλειο – Θεσσαλονίκη και πίσω με 115 €, ενώ συνήθως κοστίζει περίπου 215 €.",
+        "Αναχώρηση την Παρασκευή 11 Ιουνίου 2027 και επιστροφή την Δευτέρα 14 Ιουνίου 2027 – 3 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Heraklion – Thessaloniki: 115 € retour, 47 % unter dem üblichen Preis",
+      "summary": "Ein verlängertes Wochenende mit Ryanair, 11. – 14. Juni 2027: 115 € statt der üblichen 215 €.",
+      "paragraphs": [
+        "Falls Sie für den Sommer eine Reise planen, lohnt sich ein Blick: Heraklion – Thessaloniki und zurück für 115 €, sonst kostet die Strecke etwa 215 €.",
+        "Hinflug am Freitag, 11. Juni 2027, Rückflug am Montag, 14. Juni 2027 – 3 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Héraklion – Thessalonique : 115 € aller-retour, 47 % sous le prix habituel",
+      "summary": "Un week-end prolongé avec Ryanair, 11 – 14 juin 2027 : 115 € au lieu des 215 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir cet été, ce prix mérite un coup d’œil : Héraklion – Thessalonique aller-retour pour 115 €, alors que la ligne coûte d’habitude environ 215 €.",
+        "Départ le vendredi 11 juin 2027, retour le lundi 14 juin 2027 – 3 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Heraklion – Salonicco: 115 € andata e ritorno, il 47% sotto il solito prezzo",
+      "summary": "Un weekend lungo con Ryanair, 11 – 14 giu 2027: 115 € invece dei soliti 215 €.",
+      "paragraphs": [
+        "Se pensavi di partire quest’estate, questo prezzo merita un’occhiata: Heraklion – Salonicco andata e ritorno a 115 €, mentre di solito la tratta costa circa 215 €.",
+        "Partenza venerdì 11 giugno 2027, ritorno lunedì 14 giugno 2027 – 3 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Heraklion – Thessaloniki: €115 return, 47% under the usual price",
+      "summary": "A long weekend with Ryanair, 11 – 14 Jun 2027: €115 instead of the usual €215.",
+      "paragraphs": [
+        "If you've been thinking about a trip this summer, this one is worth a look: Heraklion to Thessaloniki and back for €115, when the route usually costs about €215.",
+        "You'd fly out on Friday 11 June 2027 and come back on Monday 14 June 2027 – 3 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "HER",
+      "names": [
+        "Ηράκλειο",
+        "Heraklion",
+        "Héraklion",
+        "Heraklion",
+        "Heraklion"
+      ],
+      "group": "gr",
+      "lat": 35.34,
+      "lon": 25.18,
+      "country": "GR"
+    },
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    }
+  ]
+}
