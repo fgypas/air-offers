@@ -1,0 +1,94 @@
+{
+  "id": "20270102-gva-aga-20270217",
+  "written_on": "2027-01-02",
+  "written_by": "template",
+  "fare": {
+    "id": "GVA-AGA-20270217",
+    "origin": "GVA",
+    "destination": "AGA",
+    "airline": "easyJet",
+    "depart": "2027-02-17",
+    "return_date": "2027-03-01",
+    "price_eur": 99,
+    "typical_eur": 279,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/GVA1702AGA01031?t=U218028488001802857500000205GVAAGA18039288001803980700000805AGALTNGVA_2aea9c3c40d239534f4f2429f0167761_8587&search_date=29122026&expected_price_uuid=01a2c104-6b41-8030-6c01-548ef6f85395&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LyzuUI7UOpjVPJP-DuWzWA&expected_price_source=share&expected_price_currency=eur&expected_price=99&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Γενεύη – Αγαδίρ: 99 € με επιστροφή, 65% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 12 νύχτες με την easyJet, 17 Φεβ – 1 Μαρ 2027: 99 € αντί για τα συνηθισμένα 279 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για χειμώνα, αυτή η τιμή αξίζει μια ματιά: Γενεύη – Αγαδίρ και πίσω με 99 €, ενώ συνήθως κοστίζει περίπου 279 €.",
+        "Αναχώρηση την Τετάρτη 17 Φεβρουαρίου 2027 και επιστροφή την Δευτέρα 1 Μαρτίου 2027 – 12 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Genf – Agadir: 99 € retour, 65 % unter dem üblichen Preis",
+      "summary": "12 Nächte unterwegs mit easyJet, 17. Feb. – 1. März 2027: 99 € statt der üblichen 279 €.",
+      "paragraphs": [
+        "Falls Sie für den Winter eine Reise planen, lohnt sich ein Blick: Genf – Agadir und zurück für 99 €, sonst kostet die Strecke etwa 279 €.",
+        "Hinflug am Mittwoch, 17. Februar 2027, Rückflug am Montag, 1. März 2027 – 12 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Genève – Agadir : 99 € aller-retour, 65 % sous le prix habituel",
+      "summary": "Un voyage de 12 nuits avec easyJet, 17 févr. – 1 mars 2027 : 99 € au lieu des 279 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir cet hiver, ce prix mérite un coup d’œil : Genève – Agadir aller-retour pour 99 €, alors que la ligne coûte d’habitude environ 279 €.",
+        "Départ le mercredi 17 février 2027, retour le lundi 1 mars 2027 – 12 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Ginevra – Agadir: 99 € andata e ritorno, il 65% sotto il solito prezzo",
+      "summary": "Un viaggio di 12 notti con easyJet, 17 feb – 1 mar 2027: 99 € invece dei soliti 279 €.",
+      "paragraphs": [
+        "Se pensavi di partire quest’inverno, questo prezzo merita un’occhiata: Ginevra – Agadir andata e ritorno a 99 €, mentre di solito la tratta costa circa 279 €.",
+        "Partenza mercoledì 17 febbraio 2027, ritorno lunedì 1 marzo 2027 – 12 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Geneva – Agadir: €99 return, 65% under the usual price",
+      "summary": "12 nights away with easyJet, 17 Feb – 1 Mar 2027: €99 instead of the usual €279.",
+      "paragraphs": [
+        "If you've been thinking about a trip this winter, this one is worth a look: Geneva to Agadir and back for €99, when the route usually costs about €279.",
+        "You'd fly out on Wednesday 17 February 2027 and come back on Monday 1 March 2027 – 12 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "GVA",
+      "names": [
+        "Γενεύη",
+        "Genf",
+        "Genève",
+        "Ginevra",
+        "Geneva"
+      ],
+      "group": "ch",
+      "lat": 46.24,
+      "lon": 6.11,
+      "country": "CH"
+    },
+    {
+      "code": "AGA",
+      "names": [
+        "Αγαδίρ",
+        "Agadir",
+        "Agadir",
+        "Agadir",
+        "Agadir"
+      ],
+      "group": "africa",
+      "lat": 30.427655,
+      "lon": -9.598079,
+      "country": "MA"
+    }
+  ]
+}

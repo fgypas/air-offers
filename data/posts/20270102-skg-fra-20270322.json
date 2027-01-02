@@ -1,0 +1,94 @@
+{
+  "id": "20270102-skg-fra-20270322",
+  "written_on": "2027-01-02",
+  "written_by": "template",
+  "fare": {
+    "id": "SKG-FRA-20270322",
+    "origin": "SKG",
+    "destination": "FRA",
+    "airline": "Air Serbia",
+    "depart": "2027-03-22",
+    "return_date": "2027-03-31",
+    "price_eur": 112,
+    "typical_eur": 255,
+    "stops": 1,
+    "booking_url": "https://www.aviasales.com/search/SKG2203FRA31031?t=FR18057315001805744400000275SKGBEGFRA18064743001806486900000150HHNSKG_ffec595f9d767b8e158228e03b21936b_9946&search_date=01012027&expected_price_uuid=01a2d0c7-9f02-8031-2cce-abc30d0a9614&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xUsd9vKTxGMtRY2EVCyXIw&expected_price_source=share&expected_price_currency=eur&expected_price=112&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Θεσσαλονίκη – Φρανκφούρτη: 112 € με επιστροφή, 56% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 9 νύχτες με την Air Serbia, 22 – 31 Μαρ 2027: 112 € αντί για τα συνηθισμένα 255 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για άνοιξη, αυτή η τιμή αξίζει μια ματιά: Θεσσαλονίκη – Φρανκφούρτη και πίσω με 112 €, ενώ συνήθως κοστίζει περίπου 255 €.",
+        "Αναχώρηση την Δευτέρα 22 Μαρτίου 2027 και επιστροφή την Τετάρτη 31 Μαρτίου 2027 – 9 νύχτες. Έχει μία ενδιάμεση στάση.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Thessaloniki – Frankfurt am Main: 112 € retour, 56 % unter dem üblichen Preis",
+      "summary": "9 Nächte unterwegs mit Air Serbia, 22. – 31. März 2027: 112 € statt der üblichen 255 €.",
+      "paragraphs": [
+        "Falls Sie für den Frühling eine Reise planen, lohnt sich ein Blick: Thessaloniki – Frankfurt am Main und zurück für 112 €, sonst kostet die Strecke etwa 255 €.",
+        "Hinflug am Montag, 22. März 2027, Rückflug am Mittwoch, 31. März 2027 – 9 Nächte. Unterwegs gibt es einen Zwischenstopp.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Thessalonique – Francfort : 112 € aller-retour, 56 % sous le prix habituel",
+      "summary": "Un voyage de 9 nuits avec Air Serbia, 22 – 31 mars 2027 : 112 € au lieu des 255 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir ce printemps, ce prix mérite un coup d’œil : Thessalonique – Francfort aller-retour pour 112 €, alors que la ligne coûte d’habitude environ 255 €.",
+        "Départ le lundi 22 mars 2027, retour le mercredi 31 mars 2027 – 9 nuits. Il y a une escale.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Salonicco – Francoforte: 112 € andata e ritorno, il 56% sotto il solito prezzo",
+      "summary": "Un viaggio di 9 notti con Air Serbia, 22 – 31 mar 2027: 112 € invece dei soliti 255 €.",
+      "paragraphs": [
+        "Se pensavi di partire questa primavera, questo prezzo merita un’occhiata: Salonicco – Francoforte andata e ritorno a 112 €, mentre di solito la tratta costa circa 255 €.",
+        "Partenza lunedì 22 marzo 2027, ritorno mercoledì 31 marzo 2027 – 9 notti. C’è uno scalo.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Thessaloniki – Frankfurt: €112 return, 56% under the usual price",
+      "summary": "9 nights away with Air Serbia, 22 – 31 Mar 2027: €112 instead of the usual €255.",
+      "paragraphs": [
+        "If you've been thinking about a trip this spring, this one is worth a look: Thessaloniki to Frankfurt and back for €112, when the route usually costs about €255.",
+        "You'd fly out on Monday 22 March 2027 and come back on Wednesday 31 March 2027 – 9 nights. There's one stop on the way.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "SKG",
+      "names": [
+        "Θεσσαλονίκη",
+        "Thessaloniki",
+        "Thessalonique",
+        "Salonicco",
+        "Thessaloniki"
+      ],
+      "group": "gr",
+      "lat": 40.52,
+      "lon": 22.97,
+      "country": "GR"
+    },
+    {
+      "code": "FRA",
+      "names": [
+        "Φρανκφούρτη",
+        "Frankfurt am Main",
+        "Francfort",
+        "Francoforte",
+        "Frankfurt"
+      ],
+      "group": "europe",
+      "lat": 50.110472,
+      "lon": 8.682291,
+      "country": "DE"
+    }
+  ]
+}

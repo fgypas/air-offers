@@ -1,0 +1,94 @@
+{
+  "id": "20270102-zrh-pmi-20270412",
+  "written_on": "2027-01-02",
+  "written_by": "template",
+  "fare": {
+    "id": "ZRH-PMI-20270412",
+    "origin": "ZRH",
+    "destination": "PMI",
+    "airline": "Vueling",
+    "depart": "2027-04-12",
+    "return_date": "2027-04-22",
+    "price_eur": 84,
+    "typical_eur": 172,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/ZRH1204PMI22041?t=VY18075396001807546500000115ZRHPMI18083910001808398200000120PMIZRH_38b169c9fc0c6e28c8a368d26e14b410_7458&search_date=01012027&expected_price_uuid=01a2d1f1-46b9-8031-6d17-8326f8fa8981&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tQOy4InSRLt_xm3GhrJEmQ&expected_price_source=share&expected_price_currency=eur&expected_price=84&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Ζυρίχη – Πάλμα ντε Μαγιόρκα: 84 € με επιστροφή, 51% κάτω από τη συνηθισμένη τιμή",
+      "summary": "Ταξίδι 10 νύχτες με την Vueling, 12 – 22 Απρ 2027: 84 € αντί για τα συνηθισμένα 172 €.",
+      "paragraphs": [
+        "Αν σκεφτόσασταν ένα ταξίδι για άνοιξη, αυτή η τιμή αξίζει μια ματιά: Ζυρίχη – Πάλμα ντε Μαγιόρκα και πίσω με 84 €, ενώ συνήθως κοστίζει περίπου 172 €.",
+        "Αναχώρηση την Δευτέρα 12 Απριλίου 2027 και επιστροφή την Πέμπτη 22 Απριλίου 2027 – 10 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Zürich – Palma de Mallorca: 84 € retour, 51 % unter dem üblichen Preis",
+      "summary": "10 Nächte unterwegs mit Vueling, 12. – 22. Apr. 2027: 84 € statt der üblichen 172 €.",
+      "paragraphs": [
+        "Falls Sie für den Frühling eine Reise planen, lohnt sich ein Blick: Zürich – Palma de Mallorca und zurück für 84 €, sonst kostet die Strecke etwa 172 €.",
+        "Hinflug am Montag, 12. April 2027, Rückflug am Donnerstag, 22. April 2027 – 10 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Zurich – Palma de Mallorca : 84 € aller-retour, 51 % sous le prix habituel",
+      "summary": "Un voyage de 10 nuits avec Vueling, 12 – 22 avr. 2027 : 84 € au lieu des 172 € habituels.",
+      "paragraphs": [
+        "Si vous pensez partir ce printemps, ce prix mérite un coup d’œil : Zurich – Palma de Mallorca aller-retour pour 84 €, alors que la ligne coûte d’habitude environ 172 €.",
+        "Départ le lundi 12 avril 2027, retour le jeudi 22 avril 2027 – 10 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Zurigo – Palma de Mallorca: 84 € andata e ritorno, il 51% sotto il solito prezzo",
+      "summary": "Un viaggio di 10 notti con Vueling, 12 – 22 apr 2027: 84 € invece dei soliti 172 €.",
+      "paragraphs": [
+        "Se pensavi di partire questa primavera, questo prezzo merita un’occhiata: Zurigo – Palma de Mallorca andata e ritorno a 84 €, mentre di solito la tratta costa circa 172 €.",
+        "Partenza lunedì 12 aprile 2027, ritorno giovedì 22 aprile 2027 – 10 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Zurich – Palma: €84 return, 51% under the usual price",
+      "summary": "10 nights away with Vueling, 12 – 22 Apr 2027: €84 instead of the usual €172.",
+      "paragraphs": [
+        "If you've been thinking about a trip this spring, this one is worth a look: Zurich to Palma and back for €84, when the route usually costs about €172.",
+        "You'd fly out on Monday 12 April 2027 and come back on Thursday 22 April 2027 – 10 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "ZRH",
+      "names": [
+        "Ζυρίχη",
+        "Zürich",
+        "Zurich",
+        "Zurigo",
+        "Zurich"
+      ],
+      "group": "ch",
+      "lat": 47.46,
+      "lon": 8.55,
+      "country": "CH"
+    },
+    {
+      "code": "PMI",
+      "names": [
+        "Πάλμα ντε Μαγιόρκα",
+        "Palma de Mallorca",
+        "Palma de Mallorca",
+        "Palma de Mallorca",
+        "Palma"
+      ],
+      "group": "europe",
+      "lat": 39.5697,
+      "lon": 2.650101,
+      "country": "ES"
+    }
+  ]
+}

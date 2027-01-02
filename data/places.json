@@ -84,6 +84,20 @@
     "country": "RU"
   },
   {
+    "code": "AES",
+    "names": [
+      "Aalesund",
+      "Aalesund",
+      "Alesund",
+      "Alesund",
+      "Aalesund"
+    ],
+    "group": "europe",
+    "lat": 62.472179,
+    "lon": 6.155069,
+    "country": "NO"
+  },
+  {
     "code": "AEY",
     "names": [
       "Άκουρεϊρι",
@@ -250,6 +264,20 @@
     "lat": 35.507506,
     "lon": 27.213489,
     "country": "GR"
+  },
+  {
+    "code": "ARH",
+    "names": [
+      "Αρχάνγκελσκ",
+      "Archangelsk",
+      "Arkhangelsk",
+      "Arcangelo",
+      "Arkhangelsk"
+    ],
+    "group": "europe",
+    "lat": 64.547351,
+    "lon": 40.560186,
+    "country": "RU"
   },
   {
     "code": "ASR",
@@ -446,6 +474,20 @@
     "lat": 33.315341,
     "lon": 44.366087,
     "country": "IQ"
+  },
+  {
+    "code": "BHK",
+    "names": [
+      "Μπουχάρα",
+      "Buchara",
+      "Boukhara",
+      "Bukhara",
+      "Bukhara"
+    ],
+    "group": "asia",
+    "lat": 39.768183,
+    "lon": 64.455576,
+    "country": "UZ"
   },
   {
     "code": "BHX",
@@ -2814,6 +2856,20 @@
     "country": "KE"
   },
   {
+    "code": "MBJ",
+    "names": [
+      "Μοντέγκο Μπέι",
+      "Montego Bay",
+      "Montego Bay",
+      "Montego Bay",
+      "Montego Bay"
+    ],
+    "group": "americas",
+    "lat": 18.476123,
+    "lon": -77.893915,
+    "country": "JM"
+  },
+  {
     "code": "MCT",
     "names": [
       "Μουσκάτ",
@@ -2840,6 +2896,20 @@
     "lat": 42.966531,
     "lon": 47.512621,
     "country": "RU"
+  },
+  {
+    "code": "MDZ",
+    "names": [
+      "Μεντόσα",
+      "Mendoza",
+      "Mendoza",
+      "Mendoza",
+      "Mendoza"
+    ],
+    "group": "americas",
+    "lat": -32.889359,
+    "lon": -68.845828,
+    "country": "AR"
   },
   {
     "code": "MED",
@@ -3108,6 +3178,20 @@
     "country": "IT"
   },
   {
+    "code": "NBE",
+    "names": [
+      "Enfidha",
+      "Dar-el-Bey",
+      "Enfida",
+      "Enfida",
+      "Enfidha"
+    ],
+    "group": "africa",
+    "lat": 36.135197,
+    "lon": 10.380944,
+    "country": "TN"
+  },
+  {
     "code": "NBO",
     "names": [
       "Ναϊρόμπι",
@@ -3148,6 +3232,20 @@
     "lat": 54.978152,
     "lon": -1.61778,
     "country": "GB"
+  },
+  {
+    "code": "NGO",
+    "names": [
+      "Ναγκόγια",
+      "Nagoya",
+      "Nagoya",
+      "Nagoya",
+      "Nagoya"
+    ],
+    "group": "asia",
+    "lat": 35.181551,
+    "lon": 136.906523,
+    "country": "JP"
   },
   {
     "code": "NHA",
@@ -3204,6 +3302,20 @@
     "lat": 49.45042,
     "lon": 11.080421,
     "country": "DE"
+  },
+  {
+    "code": "OCJ",
+    "names": [
+      "Ότσο Ρίος",
+      "Ocho Rios",
+      "Ocho Rios",
+      "Ocho Rios",
+      "Ocho Rios"
+    ],
+    "group": "americas",
+    "lat": 18.399403,
+    "lon": -77.102961,
+    "country": "JM"
   },
   {
     "code": "OGZ",
@@ -3512,6 +3624,20 @@
     "lat": 34.776183,
     "lon": 32.426409,
     "country": "CY"
+  },
+  {
+    "code": "PHL",
+    "names": [
+      "Φιλαδέλφεια",
+      "Philadelphia",
+      "Philadelphie",
+      "Filadelfia",
+      "Philadelphia"
+    ],
+    "group": "americas",
+    "lat": 39.952435,
+    "lon": -75.163808,
+    "country": "US"
   },
   {
     "code": "PMI",
@@ -4060,6 +4186,20 @@
     "country": "SC"
   },
   {
+    "code": "SFO",
+    "names": [
+      "Σαν Φρανσίσκο",
+      "San Francisco",
+      "San Francisco",
+      "San Francisco",
+      "San Francisco"
+    ],
+    "group": "americas",
+    "lat": 37.774829,
+    "lon": -122.419446,
+    "country": "US"
+  },
+  {
     "code": "SGN",
     "names": [
       "Χο Τσι Μινχ",
@@ -4410,6 +4550,20 @@
     "country": "IT"
   },
   {
+    "code": "SVG",
+    "names": [
+      "Σταβάνγκερ",
+      "Stavanger",
+      "Stavanger",
+      "Stavanger",
+      "Stavanger"
+    ],
+    "group": "europe",
+    "lat": 58.970076,
+    "lon": 5.733053,
+    "country": "NO"
+  },
+  {
     "code": "SVQ",
     "names": [
       "Sevilla",
@@ -4660,6 +4814,20 @@
     "lat": 0.260157,
     "lon": 6.621078,
     "country": "ST"
+  },
+  {
+    "code": "TNG",
+    "names": [
+      "Ταγγέρη",
+      "Tanger",
+      "Tanger",
+      "Tangeri",
+      "Tangier"
+    ],
+    "group": "africa",
+    "lat": 35.759365,
+    "lon": -5.833976,
+    "country": "MA"
   },
   {
     "code": "TNR",

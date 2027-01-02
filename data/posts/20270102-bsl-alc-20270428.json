@@ -1,0 +1,94 @@
+{
+  "id": "20270102-bsl-alc-20270428",
+  "written_on": "2027-01-02",
+  "written_by": "template",
+  "fare": {
+    "id": "BSL-ALC-20270428",
+    "origin": "BSL",
+    "destination": "ALC",
+    "airline": "easyJet",
+    "depart": "2027-04-28",
+    "return_date": "2027-05-05",
+    "price_eur": 75,
+    "typical_eur": 122,
+    "stops": 0,
+    "booking_url": "https://www.aviasales.com/search/BSL2804ALC05051?t=U218089493001808957700000140BSLALC18095019001809510000000135ALCBSL_ed6709fb0fbabeb016195a036a121d32_6600&search_date=01012027&expected_price_uuid=01a2d123-ee72-8040-afc7-79cd982c11c8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mmT8og0_6--9a14phxGOsA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=eur&expected_price=75&marker=829064"
+  },
+  "texts": {
+    "el": {
+      "title": "Βασιλεία – Αλικάντε με επιστροφή μόνο 75 €",
+      "summary": "Ταξίδι 7 νύχτες με την easyJet, 28 Απρ – 5 Μαΐ 2027: 75 € αντί για τα συνηθισμένα 122 €.",
+      "paragraphs": [
+        "Βρήκαμε εισιτήριο με επιστροφή Βασιλεία – Αλικάντε με την easyJet στα 75 €. Συνήθως η διαδρομή κοστίζει γύρω στα 122 €, άρα είναι 39% φθηνότερα.",
+        "Αναχώρηση την Τετάρτη 28 Απριλίου 2027 και επιστροφή την Τετάρτη 5 Μαΐου 2027 – 7 νύχτες. Η πτήση είναι απευθείας.",
+        "Οι φθηνές θέσεις συνήθως εξαντλούνται γρήγορα και η τιμή μπορεί να αλλάξει ανά πάσα στιγμή. Πατήστε «Δείτε διαθεσιμότητα» για να δείτε την τρέχουσα τιμή στο Aviasales πριν αποφασίσετε."
+      ]
+    },
+    "de": {
+      "title": "Basel – Alicante retour für nur 75 €",
+      "summary": "7 Nächte unterwegs mit easyJet, 28. Apr. – 5. Mai 2027: 75 € statt der üblichen 122 €.",
+      "paragraphs": [
+        "Wir haben einen Hin- und Rückflug von Basel nach Alicante mit easyJet für 75 € gefunden. Normalerweise kostet die Strecke rund 122 € – das sind 39 % weniger.",
+        "Hinflug am Mittwoch, 28. April 2027, Rückflug am Mittwoch, 5. Mai 2027 – 7 Nächte. Es ist ein Direktflug.",
+        "Günstige Plätze sind meist schnell weg, und der Preis kann sich jederzeit ändern. Mit «Verfügbarkeit prüfen» sehen Sie den aktuellen Preis bei Aviasales, bevor Sie sich entscheiden."
+      ]
+    },
+    "fr": {
+      "title": "Bâle – Alicante aller-retour pour seulement 75 €",
+      "summary": "Un voyage de 7 nuits avec easyJet, 28 avr. – 5 mai 2027 : 75 € au lieu des 122 € habituels.",
+      "paragraphs": [
+        "Nous avons trouvé un aller-retour Bâle – Alicante avec easyJet à 75 €. D’habitude, cette ligne coûte environ 122 € : c’est 39 % de moins.",
+        "Départ le mercredi 28 avril 2027, retour le mercredi 5 mai 2027 – 7 nuits. C’est un vol direct.",
+        "Les places à petit prix partent souvent vite, et le tarif peut changer à tout moment. Cliquez sur « Voir la disponibilité » pour connaître le prix actuel sur Aviasales avant de vous décider."
+      ]
+    },
+    "it": {
+      "title": "Basilea – Alicante andata e ritorno a soli 75 €",
+      "summary": "Un viaggio di 7 notti con easyJet, 28 apr – 5 mag 2027: 75 € invece dei soliti 122 €.",
+      "paragraphs": [
+        "Abbiamo trovato un volo di andata e ritorno Basilea – Alicante con easyJet a 75 €. Di solito la tratta costa circa 122 €: il 39% in meno.",
+        "Partenza mercoledì 28 aprile 2027, ritorno mercoledì 5 maggio 2027 – 7 notti. È un volo diretto.",
+        "I posti economici di solito finiscono in fretta e il prezzo può cambiare in qualsiasi momento. Clicca su «Verifica disponibilità» per vedere il prezzo attuale su Aviasales prima di decidere."
+      ]
+    },
+    "en": {
+      "title": "Basel to Alicante and back for just €75",
+      "summary": "7 nights away with easyJet, 28 Apr – 5 May 2027: €75 instead of the usual €122.",
+      "paragraphs": [
+        "We found a round trip from Basel to Alicante with easyJet for €75. This route usually costs around €122, so that's 39% less.",
+        "You'd fly out on Wednesday 28 April 2027 and come back on Wednesday 5 May 2027 – 7 nights. It's a direct flight.",
+        "Cheap seats like these tend to go quickly, and the price can change at any time. Click \"Check availability\" to see the current price on Aviasales before you decide."
+      ]
+    }
+  },
+  "places": [
+    {
+      "code": "BSL",
+      "names": [
+        "Βασιλεία",
+        "Basel",
+        "Bâle",
+        "Basilea",
+        "Basel"
+      ],
+      "group": "ch",
+      "lat": 47.59,
+      "lon": 7.53,
+      "country": "CH"
+    },
+    {
+      "code": "ALC",
+      "names": [
+        "Αλικάντε",
+        "Alicante",
+        "Alicante",
+        "Alicante",
+        "Alicante"
+      ],
+      "group": "europe",
+      "lat": 38.34511,
+      "lon": -0.481036,
+      "country": "ES"
+    }
+  ]
+}
